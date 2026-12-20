@@ -1,0 +1,74 @@
+[
+  {
+    "acceptance": "Original suites pass and engineering artifacts verify",
+    "evidence_relative_to_bundle_evidence": "baseline/tests.json",
+    "implementation": "3.0.0-alpha.1",
+    "number": 1,
+    "phase": "Audit",
+    "status": "VERIFIED",
+    "finding": "168 prior inventory entries and 138 regression tests verified. Engineering projects intact."
+  },
+  {
+    "acceptance": "Input, roles, budget, tamper and restart tests pass",
+    "evidence_relative_to_bundle_evidence": "enterprise/tests.json",
+    "implementation": "enterprise/core.py",
+    "number": 2,
+    "phase": "Shared runtime",
+    "status": "TESTED",
+    "finding": "Normalized capabilities, bounded proposals, signed report review and durable retry checks passed."
+  },
+  {
+    "acceptance": "100 expected states with zero duplicate orders and false closures",
+    "evidence_relative_to_bundle_evidence": "../demonstrations/maintenance/benchmark.json",
+    "implementation": "enterprise/maintenance.py",
+    "number": 3,
+    "phase": "Maintenance",
+    "status": "SIMULATION",
+    "finding": "100 trials, zero false closures or duplicate orders. Original comparison model missed alarm budget. Challenger offline."
+  },
+  {
+    "acceptance": "20 paired shifts. Guardrails met. Report misses and adverse outcomes",
+    "evidence_relative_to_bundle_evidence": "../demonstrations/benchmark/summary.json",
+    "implementation": "enterprise/warehouse.py",
+    "number": 4,
+    "phase": "Warehouse",
+    "status": "SIMULATION",
+    "finding": "20 held-out pairs cleared guardrails and lowered lateness. Mean recovery time increased."
+  },
+  {
+    "acceptance": "Retention, transfer, refusal, recovery and rollback pass",
+    "evidence_relative_to_bundle_evidence": "../demonstrations/assembly/summary.json",
+    "implementation": "enterprise/assembly.py",
+    "number": 5,
+    "phase": "Learning",
+    "status": "SIMULATION",
+    "finding": "Correction and rollback verified. Assisted retry, synthetic demonstrations, no physical transfer."
+  },
+  {
+    "acceptance": "25 nominal and 200 negative fixtures match expected decisions",
+    "evidence_relative_to_bundle_evidence": "../demonstrations/contracts.json",
+    "implementation": "enterprise/opportunities.json",
+    "number": 6,
+    "phase": "Coverage",
+    "status": "CONTRACTS",
+    "finding": "25 nominal and 200 negative outcome checks. 22 additional cases have contract coverage only."
+  },
+  {
+    "acceptance": "No skipped or failed tests. Separate recorded simulation holds",
+    "evidence_relative_to_bundle_evidence": "enterprise/tests.json",
+    "implementation": "tools/check.py",
+    "number": 7,
+    "phase": "Integration",
+    "status": "TESTED",
+    "finding": "234 tests, 15 additional checks and 12 HTTP socket checks passed. No live tenant or cluster."
+  },
+  {
+    "acceptance": "Identical source archive rebuilds and matching repeated workflow evidence",
+    "evidence_relative_to_bundle_evidence": "enterprise/reproduction.json",
+    "implementation": "tools/archive.py",
+    "number": 8,
+    "phase": "Release",
+    "status": "LOCAL_RELEASE",
+    "finding": "Byte-identical source rebuild and repeatable simulation evidence. Physical production remains on hold."
+  }
+]

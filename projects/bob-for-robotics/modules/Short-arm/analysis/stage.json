@@ -1,0 +1,44 @@
+{
+  "diagnosis": {
+    "next": "Inspect residuals against the previous revision. Verify real clearances and stiffness separately.",
+    "observed": "task passed",
+    "pairs": [],
+    "phase": "retract",
+    "restart": false,
+    "scope": "simulation",
+    "status": "REVIEW"
+  },
+  "gates": {
+    "fabrication": "HOLD",
+    "hil": "BLOCKED",
+    "installed_bob": "UNOBSERVED",
+    "physical": "BLOCKED",
+    "production": "HOLD"
+  },
+  "goal_error_mm": 0.016105139549991095,
+  "legacy_compare_passes": 548,
+  "max_tracking_error_SI": {
+    "elbow": 0.005386153000000116,
+    "gripper": 0.0028960689999999976,
+    "lift": 0.0005392159999999986,
+    "shoulder": 0.015104952999999997
+  },
+  "peak_lift_mm": 31.951256380865356,
+  "phase_history": [
+    "approach",
+    "descend",
+    "grip",
+    "raise",
+    "transfer",
+    "lower",
+    "release",
+    "retract"
+  ],
+  "recommendations": [
+    "Check printed fit samples and measured structural compliance against stand-off before design release.",
+    "Repeat held-out rollouts at new poses. Maintain the 0.5 mm maximum prediction error.",
+    "Investigate triggered faults independently. Preserve the previous candidate until a new review."
+  ],
+  "samples": 548,
+  "versus_analytic_mm": -0.0013987966447909991
+}

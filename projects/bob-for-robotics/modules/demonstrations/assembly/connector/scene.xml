@@ -1,0 +1,80 @@
+<mujoco model="PicoSCARA">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="20" solver="Newton" iterations="60" />
+  <default>
+    <geom friction=".95 .002 .0001" condim="4" solref=".005 1" solimp=".95 .99 .001" />
+  </default>
+  <worldbody>
+    <light pos=".1 .1 .6" dir="0 0 -1" />
+    <geom name="desk" type="plane" size=".32 .32 .01" rgba=".25 .32 .4 1" />
+    <body name="base_link" pos="0 0 0">
+      <geom name="foot" type="box" mass="0.08" pos="0 0 0.004" size="0.04 0.04 0.004" rgba="0.09 0.17 0.24 1" />
+      <geom name="post" type="cylinder" mass="0.07" pos="0 0 0.0405" size="0.024 0.0325" rgba="0.65 0.78 0.85 1" />
+      <geom name="shoulder_case" type="cylinder" mass="0.08" pos="0 0 0.089" size="0.018 0.016" rgba="0.09 0.17 0.24 1" />
+      <body name="upper" pos="0 0 0.11">
+        <joint name="shoulder" type="hinge" range="-2.6 2.6" axis="0 0 1" armature=".002" />
+        <geom name="first" type="box" mass="0.0528" pos="0.06 0 0" size="0.06 0.02 0.005" rgba="0.09 0.34 0.61 1" />
+        <geom name="first_hub" type="cylinder" mass="0.01" pos="0 0 0" size="0.02 0.005" rgba="0.09 0.34 0.61 1" />
+        <geom name="first_end" type="cylinder" mass="0.01" pos="0.12 0 0" size="0.02 0.005" rgba="0.09 0.34 0.61 1" />
+        <geom name="elbow_case" type="cylinder" mass="0.08" pos="0.12 0 0.021" size="0.018 0.016" rgba="0.09 0.17 0.24 1" />
+        <body name="forearm" pos="0.12 0 0.042">
+          <joint name="elbow" type="hinge" range="0.15 2.75" axis="0 0 1" armature=".002" />
+          <geom name="second" type="box" mass="0.044000000000000004" pos="0.05 0 0" size="0.05 0.02 0.005" rgba="0.65 0.78 0.85 1" />
+          <geom name="second_hub" type="cylinder" mass="0.01" pos="0 0 0" size="0.02 0.005" rgba="0.65 0.78 0.85 1" />
+          <geom name="second_end" type="cylinder" mass="0.01" pos="0.1 0 0" size="0.02 0.005" rgba="0.65 0.78 0.85 1" />
+          <geom name="lift_case" type="cylinder" mass="0.1" pos="0.1 0 -0.0355" size="0.018 0.0305" rgba="0.09 0.17 0.24 1" />
+          <body name="carriage" pos="0.1 0 -0.152" gravcomp="1">
+            <joint name="lift" type="slide" range="0 0.04" axis="0 0 1" armature=".015" />
+            <site name="tcp" pos="0 0 .002" size=".001" />
+            <geom name="rod" type="cylinder" mass="0.012" pos="0 0 0.064" size="0.006 0.022" rgba="0.65 0.78 0.85 1" />
+            <geom name="palm" type="box" mass="0.058" pos="0 0 0.034" size="0.014 0.026 0.008" rgba="0.09 0.34 0.61 1" />
+            <body name="jaw_left_pad" pos="0 0.003 0.014" gravcomp="1">
+              <joint name="jaw_left" type="slide" range="0 0.016" axis="0 1 0" armature=".012" />
+              <geom name="jaw_left_face" type="box" mass="0.003" pos="0 0 0" size="0.008 0.003 0.012" rgba="0.99 0.64 0.16 1" />
+            </body>
+            <body name="jaw_right_pad" pos="0 -0.003 0.014" gravcomp="1">
+              <joint name="jaw_right" type="slide" range="0 0.016" axis="0 -1 0" armature=".012" />
+              <geom name="jaw_right_face" type="box" mass="0.003" pos="0 0 0" size="0.008 0.003 0.012" rgba="0.99 0.64 0.16 1" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="payload" pos="0.138 0.046 0.01" quat="0.80250865374181 0 0 0.59664047857107">
+      <freejoint name="block" />
+      <geom type="box" size=".01 .01 .007" mass="0.009000000000000001" name="cube" rgba=".10 .84 .55 1" pos="0 0 .003" />
+    <geom name="pin" type="box" pos="0 0 -.007" size="0.0045 0.003 0.003" mass="0.001" /></body>
+  <body name="socket" pos="0.102 0.128 0" euler="0 0 1.7156165172568"><geom type="box" name="wallx-1" pos="-0.0062 0 0.00265" size="0.001 0.0057 0.00265" /><geom type="box" name="wally-1" pos="0 -0.0047 0.00265" size="0.0052 0.001 0.00265" /><geom type="box" name="wallx1" pos="0.0062 0 0.00265" size="0.001 0.0057 0.00265" /><geom type="box" name="wally1" pos="0 0.0047 0.00265" size="0.0052 0.001 0.00265" /></body></worldbody>
+  <actuator>
+    <position name="shoulder_servo" joint="shoulder" kp="40" kv=".8" ctrlrange="-2.6 2.6" forcerange="-0.3 0.3" />
+    <position name="elbow_servo" joint="elbow" kp="40" kv=".8" ctrlrange="0.15 2.75" forcerange="-0.3 0.3" />
+    <position name="lift_servo" joint="lift" kp="2000" kv="23" ctrlrange="0 0.04" forcerange="-8 8" />
+    <position name="jaw_left_servo" joint="jaw_left" kp="600" kv="14" ctrlrange="0 0.016" forcerange="-2 2" />
+    <position name="jaw_right_servo" joint="jaw_right" kp="600" kv="14" ctrlrange="0 0.016" forcerange="-2 2" />
+  </actuator>
+  <sensor>
+    <jointpos name="shoulder_encoder" joint="shoulder" />
+    <jointvel name="shoulder_speed" joint="shoulder" />
+    <actuatorfrc name="shoulder_effort" actuator="shoulder_servo" />
+    <jointpos name="elbow_encoder" joint="elbow" />
+    <jointvel name="elbow_speed" joint="elbow" />
+    <actuatorfrc name="elbow_effort" actuator="elbow_servo" />
+    <jointpos name="lift_encoder" joint="lift" />
+    <jointvel name="lift_speed" joint="lift" />
+    <actuatorfrc name="lift_effort" actuator="lift_servo" />
+    <jointpos name="jaw_left_encoder" joint="jaw_left" />
+    <jointvel name="jaw_left_speed" joint="jaw_left" />
+    <actuatorfrc name="jaw_left_effort" actuator="jaw_left_servo" />
+    <jointpos name="jaw_right_encoder" joint="jaw_right" />
+    <jointvel name="jaw_right_speed" joint="jaw_right" />
+    <actuatorfrc name="jaw_right_effort" actuator="jaw_right_servo" />
+    <framepos name="tcp_position" objtype="site" objname="tcp" />
+    <framepos name="block_position" objtype="body" objname="payload" />
+  </sensor>
+  <contact>
+    <exclude body1="base_link" body2="upper" />
+  </contact>
+  <keyframe>
+    <key name="ready" qpos="0 1.45 0.033 0.0155 0.0155 0.138 0.046 0.01 0.80250865374181 0 0 0.59664047857107" ctrl="0 1.45 0.033 0.0155 0.0155" />
+  </keyframe>
+</mujoco>

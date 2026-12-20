@@ -1,0 +1,8 @@
+allow:
+- reports/case.md
+deny:
+- ../case.md
+- reports/nested/case.md
+- modules/run.py
+- reports/try.sh
+scope: reviewer edit

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "roboticsbob": {
+      "alwaysAllow": [],
+      "args": [
+        "-B",
+        "server.py"
+      ],
+      "command": "python3",
+      "disabled": true
+    }
+  }
+}

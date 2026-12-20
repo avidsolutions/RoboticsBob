@@ -1,0 +1,117 @@
+{
+  "angles_rad": {
+    "pick": [
+      -0.4315356744336667,
+      1.6188697612898495
+    ],
+    "place": [
+      0.3135075109605292,
+      1.3563416330080722
+    ]
+  },
+  "assembly_solids": 11,
+  "cadquery": "2.8.0",
+  "estimated_usd": 1032.39,
+  "exact_interference_poses": [
+    "pick",
+    "place"
+  ],
+  "fabrication_authorized": false,
+  "loads": {
+    "bending_MPa": 1.846,
+    "fit_print_proxy_at_1800_MPa_mm": 3.0766,
+    "floor_margin_after_proxy_mm": 1.4462,
+    "frame_power_budget_W": 48,
+    "gravity_moments_Nm": [
+      0.70914,
+      0.23803
+    ],
+    "lift_required_N": 1.716,
+    "physical_fit": "HOLD until stiffness, deflection, friction, stop behaviour and tolerances are measured",
+    "pinch_per_finger_N": 0.2749,
+    "required_effective_E_MPa": 10000,
+    "screen_only": {
+      "bending_MPa": true,
+      "lift_N": true,
+      "pinch_per_finger_N": true,
+      "tip_proxy_mm": true,
+      "yaw_Nm": true
+    },
+    "tip_proxy_mm": 0.5538,
+    "yaw_required_Nm": [
+      0.06038,
+      0.03259
+    ]
+  },
+  "mounting_ligament_mm": 1.6,
+  "parts": {
+    "column": {
+      "dims_mm": [
+        48,
+        48,
+        65
+      ],
+      "mass_g": 143.718,
+      "triangles": 3172,
+      "units": 1,
+      "volume_mm3": 114974.751
+    },
+    "finger": {
+      "dims_mm": [
+        16,
+        6,
+        24
+      ],
+      "mass_g": 2.609,
+      "triangles": 1284,
+      "units": 2,
+      "volume_mm3": 2086.853
+    },
+    "foot": {
+      "dims_mm": [
+        80,
+        80,
+        8
+      ],
+      "mass_g": 62.608,
+      "triangles": 5100,
+      "units": 1,
+      "volume_mm3": 50086.117
+    },
+    "forearm": {
+      "dims_mm": [
+        135.0,
+        40,
+        10
+      ],
+      "mass_g": 62.19,
+      "triangles": 5724,
+      "units": 1,
+      "volume_mm3": 49752.07
+    },
+    "upper": {
+      "dims_mm": [
+        155.0,
+        40,
+        10
+      ],
+      "mass_g": 72.19,
+      "triangles": 5724,
+      "units": 1,
+      "volume_mm3": 57752.07
+    }
+  },
+  "payload_g": 8.0,
+  "sampled_clearance_lower_bound_mm": 56.89,
+  "scope": "digital mechanism and purchased envelopes",
+  "xy_targets_mm": {
+    "pick": [
+      140,
+      40
+    ],
+    "place": [
+      100,
+      130
+    ]
+  }
+}

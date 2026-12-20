@@ -1,0 +1,67 @@
+{
+  "scope": "RoboticsBob 3.1 enterprise alpha, macOS arm64, CPython 3.12.13. The original simulation evidence is preserved. Source checks, trial plan and regression results cover the IBM Bob Assets edition with native onboarding and governance.",
+  "source_files_verified": 258,
+  "tests_passed": 234,
+  "suites": {
+    ".": 33,
+    "tests": 12,
+    "lab": 5,
+    "rb_tests": 88,
+    "enterprise_tests": 96
+  },
+  "other_checks_passed": 15,
+  "unscored_bob_cases": 18,
+  "bob_cli": "1.0.6, roboticsbob listed in help, no authenticated observations",
+  "seed": 42,
+  "report_revision": "788103c8a6c73f737bb93e8ce43a6cb1a9b65ed4738605960a0baea763dbe820",
+  "recorded_wall_seconds": [
+    {
+      "assembly": 8.45032,
+      "maintenance": 0.35665,
+      "paired": 7.56905,
+      "warehouse": 0.49509
+    },
+    {
+      "assembly": 9.22679,
+      "maintenance": 0.3776,
+      "paired": 7.64329,
+      "warehouse": 0.48999
+    }
+  ],
+  "demo_files_with_matching_bytes": 121,
+  "total_measured_files": 123,
+  "wall_clock_dependent_files": [
+    "index.html",
+    "report.json"
+  ],
+  "reports_match_after_removing_elapsed_wall_s": true,
+  "event_tip": "1cf40bd9a17f2be61b53885d03daeb0d74cfc1f32d8f693f101fbc4b1bf9fd5a",
+  "outcome_checks": 225,
+  "http_socket_checks": 12,
+  "template": "oc kustomize with KUBECONFIG=/dev/null, rendered locally. No image build or deployment.",
+  "browser": {
+    "name": "local Chromium",
+    "widths_px": [
+      1300,
+      850,
+      390
+    ],
+    "enterprise_views": 6,
+    "unique_enterprise_links": 30,
+    "engineering_links": 37,
+    "extra_pages": [
+      "teaching pendant",
+      "insertion comparison",
+      "recovered grasp",
+      "engineering arm replay",
+      "four engineering fault replays"
+    ],
+    "status": "PASS"
+  },
+  "simulation_only": true,
+  "field_evidence": false,
+  "production_authorized": false,
+  "original_alpha_source_zip_sha256": "988379b395a6bf01f3a1a5d8b3d75f628f937fc2921c07a8c1c3eba7324cbc35",
+  "original_alpha_archives_identical": true,
+  "native_source_manifest_sha256": "7d6888828e8aff6c2620136f74ce3176ea7036c19bd7d274b91951d56029eae2"
+}

@@ -1,0 +1,25 @@
+{
+  "bin_error_mm": 0.3252612094058515,
+  "marker": {
+    "cloud_points": 1681,
+    "glare_fraction": 0.0,
+    "route": "matte",
+    "xy_m": [
+      0.09400000000000001,
+      0.15100000000000002
+    ]
+  },
+  "miss_duration_s": 3.64,
+  "observed": {
+    "cloud_points": 1669,
+    "glare_fraction": 0.5925704014379868,
+    "route": "reflective",
+    "xy_m": [
+      0.144,
+      0.05200000000000002
+    ]
+  },
+  "retry_duration_s": 11.32,
+  "route": "reflective",
+  "verified": true
+}

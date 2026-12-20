@@ -1,0 +1,33 @@
+{
+  "pass_all": true,
+  "results": {
+    "-1": {
+      "actions": 1,
+      "success": true
+    },
+    "-4": {
+      "actions": 4,
+      "success": true
+    },
+    "-7": {
+      "actions": 7,
+      "success": true
+    },
+    "1": {
+      "actions": 1,
+      "success": true
+    },
+    "4": {
+      "actions": 4,
+      "success": true
+    },
+    "7": {
+      "actions": 7,
+      "success": true
+    }
+  },
+  "sb3": "2.9.2",
+  "scope": "1D synthetic alignment only, no robot trajectory",
+  "seed": 41,
+  "timesteps": 4096
+}

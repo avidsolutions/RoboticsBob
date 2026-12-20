@@ -1,0 +1,17 @@
+{
+  "command": "python3 -m unittest discover -s tests -v",
+  "cases": [
+    "occlusion preserves uncertainty",
+    "beginner and expert plans",
+    "evidence hash, expiration and context",
+    "Tripo error envelopes",
+    "Onshape ID mismatch",
+    "STEP dimensions",
+    "lost reply and stale inspection",
+    "disrupted warehouse shift and damage hold",
+    "camera shift, retention and connector contact",
+    "approval, receipt and event integrity"
+  ],
+  "full_suite": "python -B tools/check.py ../regression",
+  "enterprise_demo": "python -B -m enterprise demo ../operations --benchmark"
+}

@@ -1,0 +1,8 @@
+enabled: false
+exporters: []
+local_review_fields:
+- project
+- revision
+- case_id
+- decision
+- elapsed_ms

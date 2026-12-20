@@ -1,0 +1,1282 @@
+[
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.14,
+      0.04
+    ],
+    "pick_m": [
+      0.14,
+      0.04
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.0,
+      "steps": 11000,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.14,
+        0.04
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09999794026965805,
+        0.13001466437342307,
+        0.009996670847454293
+      ],
+      "final_error_m": 1.4808319856510948e-05,
+      "peak_lift_m": 0.03193984491281219,
+      "peak_speed": [
+        0.7910010813692031,
+        0.4035686009697643,
+        0.047614278558314044,
+        0.016310875310508614,
+        0.016310875310508614
+      ],
+      "peak_effort": [
+        0.03630645796100396,
+        0.014747191600193332,
+        0.19451982024012437,
+        0.8768268826104757,
+        0.8764856255972022
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4800,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "e69251f523c4dd772fbaefa9fd4af7a19a2e2113f92abdc3b0a8f59f472cb44b",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.14,
+      0.04
+    ],
+    "pick_m": [
+      0.1405,
+      0.04
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.98,
+      "steps": 10980,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1405,
+        0.04
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10002634688302237,
+        0.12983885026205,
+        0.009996670847454293
+      ],
+      "final_error_m": 0.00016328930242471342,
+      "peak_lift_m": 0.03191405924404206,
+      "peak_speed": [
+        0.798680776395132,
+        0.39421253019500535,
+        0.04761427856520994,
+        0.016783654022629938,
+        0.016310875310508597
+      ],
+      "peak_effort": [
+        0.03623014050325857,
+        0.018854921765708355,
+        0.19451982221314168,
+        0.9334187310857844,
+        0.8772422066910472
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4780,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "a332465b4c5994b3df0f0853839744bf24e3150d2d5de168fcce468ad6dabbb2",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.14,
+      0.04
+    ],
+    "pick_m": [
+      0.1395,
+      0.04
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.0,
+      "steps": 11000,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1395,
+        0.04
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.0999766683710584,
+        0.1301449095878179,
+        0.009996670847454304
+      ],
+      "final_error_m": 0.00014677586160749922,
+      "peak_lift_m": 0.03189709077907205,
+      "peak_speed": [
+        0.7924860845649853,
+        0.41289872491472024,
+        0.0476142785305165,
+        0.016310875310508607,
+        0.01838150443992279
+      ],
+      "peak_effort": [
+        0.03638167964316352,
+        0.020526639261021273,
+        0.19451982026076564,
+        0.8776521403231499,
+        0.9369619297823366
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4800,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "51206b057d38f81f7a0d16a866cfcfb90f2567ae4bfddf91b07e898849fdd471",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.14,
+      0.04
+    ],
+    "pick_m": [
+      0.14,
+      0.0405
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.98,
+      "steps": 10980,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.14,
+        0.0405
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.1000739096307273,
+        0.12953787058599292,
+        0.009996670847454295
+      ],
+      "final_error_m": 0.000468002381195627,
+      "peak_lift_m": 0.03192565192050431,
+      "peak_speed": [
+        0.7958822687208463,
+        0.400886388526758,
+        0.04761427849557235,
+        0.01631087531050859,
+        0.016310875310508614
+      ],
+      "peak_effort": [
+        0.03599724887120104,
+        0.014663501903982024,
+        0.1945198201272973,
+        0.8776867575551481,
+        0.8865147382992964
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4780,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "17b6f3d79dc2ee2b85bb4369bd03a93a8b267659cc803841a4b0cfd6b9b88103",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.14,
+      0.04
+    ],
+    "pick_m": [
+      0.14,
+      0.0395
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.0,
+      "steps": 11000,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.14,
+        0.0395
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09992532481274109,
+        0.1304659689357904,
+        0.009996670847454316
+      ],
+      "final_error_m": 0.00047191464558094854,
+      "peak_lift_m": 0.031935524210023145,
+      "peak_speed": [
+        0.7952824289096361,
+        0.40621805160398067,
+        0.04761427877750368,
+        0.016310875310508607,
+        0.016310875310508614
+      ],
+      "peak_effort": [
+        0.03661560881061732,
+        0.015153078970598699,
+        0.19451981979864996,
+        0.8985320839888002,
+        0.8760203287952368
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4800,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "0f35e6b1acdaa83c58645eec819a93a11d3bfff80eb0b9af3899577c05e86d48",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 110,
+      "link2_mm": 90,
+      "payload_g": 1,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.055
+    ],
+    "pick_m": [
+      0.15,
+      0.055
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.3,
+      "steps": 10300,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.055
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10000025371456146,
+        0.12999157419643073,
+        0.009996670847454309
+      ],
+      "final_error_m": 8.429622581507996e-06,
+      "peak_lift_m": 0.032008106048604504,
+      "peak_speed": [
+        0.7964614552267326,
+        0.3462149579212168,
+        0.047612121668879855,
+        0.01631087531050859,
+        0.016310875310508607
+      ],
+      "peak_effort": [
+        0.03726365162256151,
+        0.018071996062808182,
+        0.10601996383131151,
+        0.7573535009579864,
+        0.7573535009632621
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4460,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "ad23892fb9f93d7f8ba519d231e50dcc582ea688c711be17c7742973f3db7a53",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 110,
+      "link2_mm": 90,
+      "payload_g": 1,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.055
+    ],
+    "pick_m": [
+      0.1505,
+      0.055
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.28,
+      "steps": 10280,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1505,
+        0.055
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10000881033230513,
+        0.12967608682501955,
+        0.009996670847454306
+      ],
+      "final_error_m": 0.00032403297190447474,
+      "peak_lift_m": 0.03204005234075839,
+      "peak_speed": [
+        0.7934504996689286,
+        0.37329614091121543,
+        0.047612121616969344,
+        0.016310875310508604,
+        0.01631087531050859
+      ],
+      "peak_effort": [
+        0.03718083050036114,
+        0.019465290535265467,
+        0.10601996257111068,
+        0.7529648459658951,
+        0.7533725222445362
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4460,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "0c23b3dc886fb3bf608e54a68e8b3a17fca0dbab34506c63a492a0eaa3ce6751",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 110,
+      "link2_mm": 90,
+      "payload_g": 1,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.055
+    ],
+    "pick_m": [
+      0.1495,
+      0.055
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.3,
+      "steps": 10300,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1495,
+        0.055
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.0999959746900885,
+        0.13014584084054148,
+        0.009996670847454314
+      ],
+      "final_error_m": 0.00014589638066013992,
+      "peak_lift_m": 0.03204126957675456,
+      "peak_speed": [
+        0.7994418637366473,
+        0.32832552802235554,
+        0.04761212166994224,
+        0.016310875310508607,
+        0.016310875310508607
+      ],
+      "peak_effort": [
+        0.037338834727716375,
+        0.017331165205597188,
+        0.1060199638273609,
+        0.752558471085722,
+        0.7536980716270802
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4460,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "597dceb897fb97bf8d6531f6a6db5df5cbe2b3ac85522cfc4717666c003ea054",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 110,
+      "link2_mm": 90,
+      "payload_g": 1,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.055
+    ],
+    "pick_m": [
+      0.15,
+      0.0555
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.28,
+      "steps": 10280,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.0555
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10001373028293843,
+        0.12949570373658778,
+        0.009996670847454309
+      ],
+      "final_error_m": 0.0005044831433864766,
+      "peak_lift_m": 0.03203970200190925,
+      "peak_speed": [
+        0.7908950119702756,
+        0.3616245897695836,
+        0.04761212161837264,
+        0.016310875310508614,
+        0.01631087531050859
+      ],
+      "peak_effort": [
+        0.0370189984807876,
+        0.018921651176050602,
+        0.10601996260314195,
+        0.75014462727255,
+        0.7510643847614107
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4460,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "92688c7ef07318fa2d9f6f581f92b9d52dffd744b6db0742b6ea83fffca27bc8",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 110,
+      "link2_mm": 90,
+      "payload_g": 1,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.055
+    ],
+    "pick_m": [
+      0.15,
+      0.0545
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 10.32,
+      "steps": 10320,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.0545
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09999004196764458,
+        0.130366365208831,
+        0.009996670847454316
+      ],
+      "final_error_m": 0.00036650051657557725,
+      "peak_lift_m": 0.03205816002419441,
+      "peak_speed": [
+        0.7907204074897666,
+        0.3396793921756059,
+        0.04761212167249054,
+        0.01631087531050859,
+        0.01631087531050859
+      ],
+      "peak_effort": [
+        0.03683542510132298,
+        0.017856532014050686,
+        0.10601996130990088,
+        0.742254468819147,
+        0.7423023623093519
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4480,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "d98654ae570539057ff858b10950a034e5f263f58f347606dd75486a461bab85",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 110,
+      "payload_g": 20,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.13,
+      0.025
+    ],
+    "pick_m": [
+      0.13,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.7,
+      "steps": 11700,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.13,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10000266264491167,
+        0.12998949446064664,
+        0.009996670847454306
+      ],
+      "final_error_m": 1.083771355178986e-05,
+      "peak_lift_m": 0.03188544799005786,
+      "peak_speed": [
+        0.795980517436782,
+        0.6247955322991603,
+        0.0476166754680955,
+        0.016310875310508597,
+        0.016310875310508597
+      ],
+      "peak_effort": [
+        0.036449699021577686,
+        0.023367944665210416,
+        0.2928743967336622,
+        0.8867705501390715,
+        0.8855757085113076
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 5080,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "65c0f9a76642f4d86d470266b4183228e3bbbfc794162730b0086980ee2f77f9",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 110,
+      "payload_g": 20,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.13,
+      0.025
+    ],
+    "pick_m": [
+      0.1305,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.68,
+      "steps": 11680,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1305,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10004166470975616,
+        0.12984057131080898,
+        0.009996670847454306
+      ],
+      "final_error_m": 0.00016478305427510906,
+      "peak_lift_m": 0.031858660359377546,
+      "peak_speed": [
+        0.7998487198397485,
+        0.6267978483315508,
+        0.04761667613106651,
+        0.016926479573959163,
+        0.016310875310508607
+      ],
+      "peak_effort": [
+        0.03695367072337419,
+        0.03387202765517827,
+        0.29287439713025165,
+        0.976495041877433,
+        0.8895388880903017
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 5080,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "7ac4d9e97392df90cff8d23317fde159430e31b402f72b4c092391dba850dc7a",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 110,
+      "payload_g": 20,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.13,
+      0.025
+    ],
+    "pick_m": [
+      0.1295,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.7,
+      "steps": 11700,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1295,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09997443953595112,
+        0.130098004975878,
+        0.009996670847454316
+      ],
+      "final_error_m": 0.00010128332843682818,
+      "peak_lift_m": 0.03186158787943481,
+      "peak_speed": [
+        0.7969810069898232,
+        0.6306036589668101,
+        0.04761667636207899,
+        0.016310875310508607,
+        0.018732033301562537
+      ],
+      "peak_effort": [
+        0.036496758368738114,
+        0.031472006305676814,
+        0.2928743970871075,
+        0.8895697301506926,
+        0.9620289423623252
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 5080,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "2517182e04db3f103e346acbfd51c161cb39a857e7ff62255a62ed6fed9c57ef",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 110,
+      "payload_g": 20,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.13,
+      0.025
+    ],
+    "pick_m": [
+      0.13,
+      0.025500000000000002
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.68,
+      "steps": 11680,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.13,
+        0.025500000000000002
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.1001269661071418,
+        0.12951446751517293,
+        0.009996670847454293
+      ],
+      "final_error_m": 0.0005018587313030398,
+      "peak_lift_m": 0.031875784601929004,
+      "peak_speed": [
+        0.7963307509201963,
+        0.6315478178149918,
+        0.047616677302163346,
+        0.01631087531050859,
+        0.01631087531050859
+      ],
+      "peak_effort": [
+        0.03677005366391839,
+        0.024047500776035236,
+        0.29287439734258314,
+        0.8874246559063206,
+        0.9212819632900056
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 5080,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "3ca2365d62f539c7aecbe4acaccedc283f80498d60b3529a7fc2a254c8238648",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 110,
+      "payload_g": 20,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.13,
+      0.025
+    ],
+    "pick_m": [
+      0.13,
+      0.0245
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.7,
+      "steps": 11700,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.13,
+        0.0245
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09988605267627487,
+        0.1304351350441255,
+        0.009996670847454309
+      ],
+      "final_error_m": 0.0004498071800340757,
+      "peak_lift_m": 0.031875721268920174,
+      "peak_speed": [
+        0.7997444073997726,
+        0.6259008809310431,
+        0.04761667747822662,
+        0.01631087531050859,
+        0.016310875310508614
+      ],
+      "peak_effort": [
+        0.03667797813800533,
+        0.024486789175469426,
+        0.29287439677673177,
+        0.9181952052236424,
+        0.8869313481952599
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 5080,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "00db22124ebab1620a4a218393f80f51921bb92a98f02c32569e1eeb43f4e5ac",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 90,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.025
+    ],
+    "pick_m": [
+      0.15,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.14,
+      "steps": 11140,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09999260175825157,
+        0.13002945490907045,
+        0.009996670847454309
+      ],
+      "final_error_m": 3.036981477250501e-05,
+      "peak_lift_m": 0.031939842920242656,
+      "peak_speed": [
+        0.7918401521849865,
+        0.32412504742267867,
+        0.047614278553511434,
+        0.016310875310508614,
+        0.016310875310508597
+      ],
+      "peak_effort": [
+        0.037873544161525885,
+        0.01160181508971192,
+        0.1945198204297185,
+        0.8772548240877418,
+        0.8764542836468179
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4960,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "c1ab1b26590625099cac36cef63c63f152d9d9810869a257bef0f49f234326ea",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 90,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.025
+    ],
+    "pick_m": [
+      0.1505,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.12,
+      "steps": 11120,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1505,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10005237912897008,
+        0.1297992196575363,
+        0.009996670847454314
+      ],
+      "final_error_m": 0.00020750016643730104,
+      "peak_lift_m": 0.03189245753878991,
+      "peak_speed": [
+        0.7988157878323385,
+        0.31372749411195067,
+        0.04761427854156178,
+        0.017633693934375617,
+        0.01631087531050859
+      ],
+      "peak_effort": [
+        0.0377913934374714,
+        0.020200050898253608,
+        0.19451982116381572,
+        0.9435468771741862,
+        0.8779261170604595
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4940,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "f3b7e51d17be1b8f29e3fa08a927e5c1fd3d5fc547e305e87b6f31e7a53c124e",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 90,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.025
+    ],
+    "pick_m": [
+      0.1495,
+      0.025
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.16,
+      "steps": 11160,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.1495,
+        0.025
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09995540254477703,
+        0.1301731316202163,
+        0.009996670847454295
+      ],
+      "final_error_m": 0.00017878336312722866,
+      "peak_lift_m": 0.03191254698841546,
+      "peak_speed": [
+        0.7932629338369267,
+        0.32885059986014414,
+        0.047614278510897355,
+        0.016310875310508614,
+        0.016502294432066335
+      ],
+      "peak_effort": [
+        0.03710480246637182,
+        0.01680525452132997,
+        0.19451981978975041,
+        0.8774156249455469,
+        0.9231864839548622
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4960,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "5295620c1f488be08f97d694ecfaf1e313d414f66e5c7a7807bfd80397010ab5",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 90,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.025
+    ],
+    "pick_m": [
+      0.15,
+      0.025500000000000002
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.12,
+      "steps": 11120,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.025500000000000002
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.10011242938497095,
+        0.12956741712676492,
+        0.009996670847454292
+      ],
+      "final_error_m": 0.0004469544818225491,
+      "peak_lift_m": 0.03192544867760157,
+      "peak_speed": [
+        0.7966993289381716,
+        0.32238034379224867,
+        0.04761428022810293,
+        0.01631087531050859,
+        0.0163108753105086
+      ],
+      "peak_effort": [
+        0.037580830091977546,
+        0.012886699824349535,
+        0.19451982101649534,
+        0.8771414875115511,
+        0.9075707837471523
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4940,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "c9b7bfaf1efaa342ae6a5cfb90514f825a6db0597a3a88f2b002430f96f399fa",
+    "status": "PASS"
+  },
+  {
+    "spec": {
+      "name": "PicoSCARA",
+      "link1_mm": 130,
+      "link2_mm": 90,
+      "payload_g": 10,
+      "cube_mm": 20
+    },
+    "cube_m": [
+      0.15,
+      0.025
+    ],
+    "pick_m": [
+      0.15,
+      0.0245
+    ],
+    "expected": "successful grasp, simulated lift at least 24 mm, final XY error at most 3 mm, zero unexpected contacts",
+    "actual": {
+      "success": true,
+      "reason": null,
+      "engine": "MuJoCo 3.6.0",
+      "duration_s": 11.16,
+      "steps": 11160,
+      "telemetry": "telemetry.csv",
+      "pick_m": [
+        0.15,
+        0.0245
+      ],
+      "place_m": [
+        0.1,
+        0.13
+      ],
+      "final_xyz_m": [
+        0.09988222212908571,
+        0.1304529791673509,
+        0.009996670847454318
+      ],
+      "final_error_m": 0.0004680403325900693,
+      "peak_lift_m": 0.03190833321947847,
+      "peak_speed": [
+        0.7953690336858565,
+        0.32033902761658734,
+        0.04761427852844248,
+        0.01631087531050859,
+        0.016310875310508607
+      ],
+      "peak_effort": [
+        0.03731053992840394,
+        0.012852972794050288,
+        0.1945198201968985,
+        0.8965185462097827,
+        0.8764206820584715
+      ],
+      "unexpected_contacts": 0,
+      "contact_pairs": [],
+      "bilateral_transport_steps": 4960,
+      "last_phase": "retract",
+      "fault": null,
+      "scope": "headless rigid-body simulation only",
+      "replay": "replay.html"
+    },
+    "telemetry_sha256": "4331e83ac5882f643c60bb0af20c5eed46ff20c68e28726df3fb8d45ab5fb14a",
+    "status": "PASS"
+  }
+]

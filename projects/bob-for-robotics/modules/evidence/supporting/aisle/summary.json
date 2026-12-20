@@ -1,0 +1,17 @@
+{
+  "duration_ticks": 15,
+  "fused_rmse_m": 0.006606028907567565,
+  "incorrect_known_cells": 0,
+  "independent_route_conflict_ticks": [
+    6
+  ],
+  "known_cells": 223,
+  "minimum_disc_clearance_m": 0.021421356237309536,
+  "odometry_rmse_m": 0.13206690223771683,
+  "physical_authorized": false,
+  "scans": 45,
+  "scope": "synthetic planar lab only",
+  "status": "PASS",
+  "unknown_cells": 24,
+  "wall_clearance_lower_bound_m": 0.04000000000000001
+}

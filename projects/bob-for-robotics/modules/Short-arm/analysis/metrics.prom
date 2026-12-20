@@ -1,0 +1,5 @@
+# Measured in simulation only
+roboticsbob_max_tracking_error{axis="shoulder"} 0.0151049530
+roboticsbob_max_tracking_error{axis="elbow"} 0.0053861530
+roboticsbob_max_tracking_error{axis="lift"} 0.0005392160
+roboticsbob_max_tracking_error{axis="gripper"} 0.0028960690

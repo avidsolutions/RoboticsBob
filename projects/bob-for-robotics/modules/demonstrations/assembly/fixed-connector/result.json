@@ -1,0 +1,21 @@
+{
+  "axis_error_mm": 2.826257947261118,
+  "depth_mm": 0.014287793959421258,
+  "duration_s": 7.847,
+  "engine": "3.6.0",
+  "last_phase": "lower",
+  "lateral_margin_mm": -1.6085829089246566,
+  "peak_lift_mm": 31.92984545890197,
+  "reason": "unexpected contact",
+  "release_settled": false,
+  "rim_contact": true,
+  "scope": "MuJoCo free carrier and mechanical socket only",
+  "steps": 7847,
+  "success": false,
+  "tip_floor_min_mm": 5.284979820296416,
+  "transport_ticks": 4126,
+  "unexpected_pairs": [
+    "pin/wallx1",
+    "pin/wally1"
+  ]
+}

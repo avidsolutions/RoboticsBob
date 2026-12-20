@@ -1,0 +1,12 @@
+{
+  "repository": "Generic public documentation and synthetic fixtures",
+  "local_private": [
+    "tokens",
+    "device identities",
+    "CAD",
+    "video",
+    "telemetry",
+    "evidence journal"
+  ],
+  "export": "Owner selects specific redacted artifacts."
+}

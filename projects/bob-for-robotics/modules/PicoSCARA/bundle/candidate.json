@@ -1,0 +1,39 @@
+{
+  "files": {
+    "acceptance.json": "f2803f1333e3806725fba61518d43937d12a985e1bbb205f8270f2ad6ecedd1c",
+    "monitor.json": "701294fb832a2bb34ae4c4d928d3b5399ae487972b2c43884e0dd690405b9451",
+    "pick.onnx": "a82d57eb8dfec79de4eb0edfe91a0640338e264a7b64252682d1f2cb3cb0188d",
+    "picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+    "place.onnx": "fecb4c12b3998003e04a2a6b50014de0b7b3dc17aaa7bd296df89a08c9158511",
+    "policy.json": "549263e2c7cb31e38831f95d2a4d36bba189e0147ed8fd3eb296f17665e938d2",
+    "portable.json": "685efc6c804b16054c4e580fa8eb532a2149bc0773458eccad0d9116ef803860",
+    "requirements.json": "e3c2c82d1e78ddce4fe50f2ee2ed4705b351e6783af35d8533f99db04bdbe4b3",
+    "scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5"
+  },
+  "robot": {
+    "cube_mm": 20,
+    "link1_mm": 120,
+    "link2_mm": 100,
+    "name": "PicoSCARA",
+    "payload_g": 10
+  },
+  "scope": "local data-only package",
+  "software": {
+    "engine_sha256": "b11fd8640922e157d3c2b8e6291df6da84ef38308921de2152b75d924d7bfe27",
+    "packages": {
+      "cadquery": "2.8.0",
+      "cryptography": "51.0.1",
+      "jsonschema": "4.26.0",
+      "mujoco": "3.6.0",
+      "numpy": "2.4.6",
+      "onnx": "1.21.0",
+      "onnxruntime": "1.25.1",
+      "opencv-python-headless": "5.1.0.95",
+      "pyarrow": "23.0.1",
+      "torch": "2.10.0"
+    },
+    "python": "3.12.13",
+    "release": "3.0.0-alpha.1"
+  },
+  "target": "simulation"
+}

@@ -1,0 +1,44 @@
+{
+  "success": true,
+  "reason": null,
+  "engine": "MuJoCo 3.6.0",
+  "duration_s": 11.16,
+  "steps": 11160,
+  "telemetry": "telemetry.csv",
+  "pick_m": [
+    0.1360004937747588,
+    0.03200073832741252
+  ],
+  "place_m": [
+    0.09600074640897838,
+    0.12600096252888712
+  ],
+  "final_xyz_m": [
+    0.09599825393542198,
+    0.12601442626039683,
+    0.009996670847454306
+  ],
+  "final_error_m": 1.3692497602510648e-05,
+  "peak_lift_m": 0.03195145842756021,
+  "peak_speed": [
+    0.7987066554380018,
+    0.3773737201926543,
+    0.04761379918893291,
+    0.0163108753105086,
+    0.0163108753105086
+  ],
+  "peak_effort": [
+    0.03712191062817105,
+    0.013704407411751163,
+    0.17485161623274337,
+    0.8732332232411455,
+    0.8720901605737152
+  ],
+  "unexpected_contacts": 0,
+  "contact_pairs": [],
+  "bilateral_transport_steps": 4920,
+  "last_phase": "retract",
+  "fault": null,
+  "scope": "headless rigid-body simulation only",
+  "replay": "replay.html"
+}

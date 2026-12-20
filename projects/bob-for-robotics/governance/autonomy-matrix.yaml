@@ -1,0 +1,5 @@
+read: local authorized inputs
+execute: operator starts lab
+draft: reviewer only
+external_write: disabled
+approval: human

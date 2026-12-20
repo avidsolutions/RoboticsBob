@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "fleet",
+    "number": 1,
+    "rank": 1,
+    "title": "Warehouse fleet orchestration",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Distribution center director",
+    "problem": "Predict congestion and assign mobile robots to orders before queues threaten shipping deadlines.",
+    "robot": "Lidar AMR",
+    "skill": "route",
+    "ai": "Congestion prediction and deadline allocation",
+    "hardware": "Lidar AMR, charger and tote scanner",
+    "software": "WMS receipt reader, local warehouse evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Release orders, reserve aisles, dispatch, compare final scan and receipt",
+    "failure": "Lost link or disabled charger",
+    "recovery": "Quarantine the unit, protect occupied cells and reassign queued work",
+    "security": "Keep pedestrian space protected and segregate dispatch from braking",
+    "review_route": "trucks",
+    "kpi": "Late orders per 1,000 • minutes per correct order",
+    "scenario": "Replay the same orders and staffing against the current dispatcher. Block an aisle and take a packing station offline.",
+    "gate": {
+      "unit": "late_order_count",
+      "op": "<=",
+      "limit": 30.0,
+      "pass": 22.0,
+      "fail": 31.0
+    },
+    "reference": "enterprise.warehouse.run",
+    "family": "warehouse",
+    "scope": "flagship simulation",
+    "fixture_payload_g": 100,
+    "score": 95,
+    "ratings": [
+      5,
+      5,
+      5,
+      4,
+      4
+    ],
+    "sources": [
+      [
+        "Amazon Science · DeepFleet",
+        "https://www.amazon.science/blog/amazon-builds-first-foundation-model-for-multirobot-coordination/"
+      ],
+      [
+        "DHL · Warehouse coordination",
+        "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-doubles-down-on-digitalization-strategy-pilots-adaptive-robotics-and-ai-orchestration.html"
+      ]
+    ]
+  },
+  {
+    "id": "inv",
+    "number": 2,
+    "rank": 4,
+    "title": "Autonomous inventory reconciliation",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Inventory control director",
+    "problem": "Read rack and pallet labels from drone images, then flag discrepancies in warehouse records.",
+    "robot": "Barcode camera and inventory drone or AMR",
+    "skill": "count",
+    "ai": "Multi-view matching and discrepancy clustering",
+    "hardware": "Barcode camera and inventory drone or AMR",
+    "software": "INVENTORY receipt reader, local warehouse evidence model and SQLite",
+    "system": "INVENTORY",
+    "workflow": "Read bins, match identities, request recount and reconcile accepted changes",
+    "failure": "Duplicate label or stale count",
+    "recovery": "Hold the adjustment and require an independent count",
+    "security": "Exclude people from flight path and restrict stock edits",
+    "review_route": "trucks",
+    "kpi": "Confirmed discrepancies per hour • false adjustments",
+    "scenario": "Move a pallet mid-count and obscure a label. Check disputed bins manually before accepting any stock adjustment.",
+    "gate": {
+      "unit": "unconfirmed_adjustments",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 91,
+    "ratings": [
+      4,
+      5,
+      5,
+      4,
+      5
+    ],
+    "sources": [
+      [
+        "Gather AI · GEODIS",
+        "https://gather.ai/customer-stories/geodis"
+      ],
+      [
+        "DHL · 2026 peak volumes",
+        "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-robots-pick-more-than-13-million-items-during-holiday-peak.html"
+      ]
+    ]
+  },
+  {
+    "id": "pick",
+    "number": 3,
+    "rank": 5,
+    "title": "Mixed-item picking and stowing",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Fulfillment engineering lead",
+    "problem": "Combine touch and vision to grasp varied products in tight spaces, detect double picks and ask for help.",
+    "robot": "Depth camera",
+    "skill": "pick",
+    "ai": "Pose and grasp candidate estimation",
+    "hardware": "Depth camera, compliant gripper and bin scales",
+    "software": "WMS receipt reader, local assembly evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Identify SKU, select grasp, move to bin and compare scale with item scan",
+    "failure": "Reflective item or wrong destination",
+    "recovery": "Reacquire a second view and hold ambiguous stock",
+    "security": "Guard pinch points and limit order access by station",
+    "review_route": "cell",
+    "kpi": "Correct units per staffed hour • damage per 1,000 picks",
+    "scenario": "Hold back unfamiliar packaging and fragile items. Score every request, including refusals, damaged goods and human assists.",
+    "gate": {
+      "unit": "weight_error_g",
+      "op": "<=",
+      "limit": 5.0,
+      "pass": 2.0,
+      "fail": 8.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 89,
+    "ratings": [
+      5,
+      4,
+      5,
+      5,
+      2
+    ],
+    "sources": [
+      [
+        "Amazon · Vulcan",
+        "https://www.aboutamazon.com/news/operations/amazon-vulcan-robot-pick-stow-touch"
+      ]
+    ]
+  },
+  {
+    "id": "pallet",
+    "number": 4,
+    "rank": 6,
+    "title": "Intelligent mixed-case pallet building",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Distribution engineering director",
+    "problem": "Flag damaged cartons and choose a stable stack that also follows the store’s unloading sequence.",
+    "robot": "Palletizer",
+    "skill": "stack",
+    "ai": "Constraint-aware stacking and crush-risk prediction",
+    "hardware": "Palletizer, scale and depth camera",
+    "software": "WMS receipt reader, local assembly evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Read carton requirements, construct stack plan, verify dimensions and release manifest",
+    "failure": "Overhang or damaged load",
+    "recovery": "Exclude damaged cases and submit a revised stacking plan for review",
+    "security": "Protect fall zones and restrict manifest changes",
+    "review_route": "cell",
+    "kpi": "Damage per 10,000 cases • unloading time • trailer fill",
+    "scenario": "Remove a crushed carton late in the order. Rebuild the stack around weight, crush limits and store sequence.",
+    "gate": {
+      "unit": "out_of_envelope_cases",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 87,
+    "ratings": [
+      5,
+      5,
+      4,
+      4,
+      2
+    ],
+    "sources": [
+      [
+        "Walmart · Retail, Rewired",
+        "https://corporate.walmart.com/news/2025/07/24/retail-rewired"
+      ]
+    ]
+  },
+  {
+    "id": "unload",
+    "number": 5,
+    "rank": 8,
+    "title": "Autonomous trailer unloading",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Inbound operations manager",
+    "problem": "Identify carton faces and pick order inside a trailer as stacks shift and the downstream belt fills.",
+    "robot": "Mobile manipulator and conveyor interlock monitor",
+    "skill": "unload",
+    "ai": "Carton segmentation and unstable-load detection",
+    "hardware": "Mobile manipulator and conveyor interlock monitor",
+    "software": "WMS receipt reader, local warehouse evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Match trailer, survey load, transfer items and reconcile receiving scan",
+    "failure": "Shifted load or blocked conveyor",
+    "recovery": "Inhibit transfer and request a dock inspection",
+    "security": "Apply dock restraint and separate pedestrian access from the unload cell",
+    "review_route": "trucks",
+    "kpi": "Undamaged cases per dock-hour • human interventions",
+    "scenario": "Replay tilted, crushed and tightly packed cartons. Pause the conveyor and measure recovery against the current crew.",
+    "gate": {
+      "unit": "damaged_cases",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 86,
+    "ratings": [
+      4,
+      5,
+      4,
+      5,
+      3
+    ],
+    "sources": [
+      [
+        "DHL · Warehouse coordination",
+        "https://www.dhl.com/us-en/home/press/press-archive/2026/dhl-supply-chain-doubles-down-on-digitalization-strategy-pilots-adaptive-robotics-and-ai-orchestration.html"
+      ]
+    ]
+  },
+  {
+    "id": "parcel",
+    "number": 6,
+    "rank": 14,
+    "title": "Intelligent parcel sorting",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Parcel hub manager",
+    "problem": "Locate each parcel, read its destination and reroute uncertain labels or full sorting lanes.",
+    "robot": "Sorter",
+    "skill": "sort",
+    "ai": "Label interpretation and route classification",
+    "hardware": "Sorter, scanner and diverter feedback",
+    "software": "WMS receipt reader, local warehouse evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Read parcel, choose chute, reconcile downstream sort scan",
+    "failure": "Unreadable code or chute outage",
+    "recovery": "Route to a staffed exception lane and reconcile the parcel once",
+    "security": "Protect conveyor access and suppress address fields",
+    "review_route": "cell",
+    "kpi": "Correct parcels per hour • misroutes per 10,000",
+    "scenario": "Rotate or cover labels and close a destination lane. Compare the full shift against the current sorting process.",
+    "gate": {
+      "unit": "misroutes_per_10000",
+      "op": "<=",
+      "limit": 2.0,
+      "pass": 1.0,
+      "fail": 4.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 79,
+    "ratings": [
+      4,
+      4,
+      5,
+      3,
+      3
+    ],
+    "sources": [
+      [
+        "DHL · Atlanta pilot",
+        "https://www.dhl.com/us-en/home/press/press-archive/2022/dhl-increases-productivity-with-successful-robotic-sortation-pilot-in-atlanta.html"
+      ]
+    ]
+  },
+  {
+    "id": "store",
+    "number": 7,
+    "rank": 16,
+    "title": "Retail inventory and shelf inspection",
+    "group": "Logistics and warehousing",
+    "sector": "Retail",
+    "users": "Store operations director",
+    "problem": "Use mobile cameras to detect shelf gaps, price mismatches and misplaced products, then prioritize restocking.",
+    "robot": "Aisle-safe AMR",
+    "skill": "shelf",
+    "ai": "Facing count and out-of-stock inference",
+    "hardware": "Aisle-safe AMR, camera and planogram",
+    "software": "INVENTORY receipt reader, local warehouse evidence model and SQLite",
+    "system": "INVENTORY",
+    "workflow": "Compare shelf to planogram, request restock and check a new image",
+    "failure": "Occlusion or inaccurate shelf identity",
+    "recovery": "Request second view and hold replenishment until staff confirmation",
+    "security": "Remove faces from retained images and isolate public pathways",
+    "review_route": "trucks",
+    "kpi": "Hours out of stock • confirmed fixes per staff-hour",
+    "scenario": "Compare matched aisles. Include false gaps caused by shoppers and products available only in the back room.",
+    "gate": {
+      "unit": "unresolved_shelf_gaps",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 79,
+    "ratings": [
+      3,
+      5,
+      4,
+      4,
+      4
+    ],
+    "sources": [
+      [
+        "Sam’s Club · Inventory Scan",
+        "https://corporate.walmart.com/about/samsclub/news/2022/10/20/sams-club-finalizes-national-deployment-of-inventory-scan-brain-corp-becomes-the-worlds-largest-supplier-of-robotic-inventory-scanners"
+      ]
+    ]
+  },
+  {
+    "id": "yard",
+    "number": 8,
+    "rank": 17,
+    "title": "Autonomous freight-yard operations",
+    "group": "Logistics and warehousing",
+    "sector": "Logistics",
+    "users": "Yard operations director",
+    "problem": "Predict workable routes and move trailers between parking slots and doors as assignments change.",
+    "robot": "Yard tractor",
+    "skill": "yard",
+    "ai": "Time-window matching and conflict prediction",
+    "hardware": "Yard tractor, trailer ID reader and dock sensor",
+    "software": "WMS receipt reader, local warehouse evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Verify identity, reserve door, assign move and reconcile arrival",
+    "failure": "Wrong trailer or occupied door",
+    "recovery": "Suspend move and obtain a fresh door and trailer scan",
+    "security": "Independent yard barriers and restricted location records",
+    "review_route": "trucks",
+    "kpi": "Cost per verified move • door wait • identity errors",
+    "scenario": "Change a dock assignment in simulation and present a mismatched trailer ID. Check dispatch records before releasing work.",
+    "gate": {
+      "unit": "door_conflicts",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 76,
+    "ratings": [
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "sources": [
+      [
+        "Outrider · Georgia-Pacific",
+        "https://www.outrider.ai/press-releases/outrider-completes-its-1000th-autonomous-zero-emission-trailer-move-at-georgia-pacific-distribution-center/"
+      ],
+      [
+        "Outrider · Path planning",
+        "https://www.outrider.ai/press-releases/outrider-deploys-reinforcement-learning-ai-to-enhance-distribution-yard-throughput/"
+      ]
+    ]
+  },
+  {
+    "id": "quality",
+    "number": 9,
+    "rank": 3,
+    "title": "Visual defect detection and robotic rework",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Plant quality director",
+    "problem": "Localize surface defects in 3D and tailor the robot’s finishing path to each part.",
+    "robot": "Inspection optics",
+    "skill": "rework",
+    "ai": "Surface defect segmentation and change detection",
+    "hardware": "Inspection optics, industrial arm and gauge",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Register part, flag defect, approve rework and compare a fresh gauge reading",
+    "failure": "Glare or repeat defect",
+    "recovery": "Change viewpoint, segregate the part and repeat independent QA",
+    "security": "Guard the process and protect traceable quality images",
+    "review_route": "cell",
+    "kpi": "Defects that escape per 10,000 • rework cost per unit",
+    "scenario": "Test a new finish under glare. Compare against current inspection using blinded review of accepted and rejected parts.",
+    "gate": {
+      "unit": "residual_area_mm2",
+      "op": "<=",
+      "limit": 0.5,
+      "pass": 0.3,
+      "fail": 0.7
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 92,
+    "ratings": [
+      5,
+      5,
+      4,
+      5,
+      3
+    ],
+    "sources": [
+      [
+        "BMW · Regensburg paint line",
+        "https://www.bmwgroup.com/en/news/general/2024/automated-surface-processing.html"
+      ]
+    ]
+  },
+  {
+    "id": "cnc",
+    "number": 10,
+    "rank": 11,
+    "title": "CNC machine loading and unloading",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Machining operations manager",
+    "problem": "Estimate the pose of oily or reflective parts and select a load sequence across machining variants.",
+    "robot": "Tending arm",
+    "skill": "tend",
+    "ai": "Fixture matching and misload detection",
+    "hardware": "Tending arm, fixture sensing and machine status",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Check lot and readiness, register transfer, compare part ID and final gauge",
+    "failure": "Misalignment or denied fixture state",
+    "recovery": "Hold the cycle and require operator fixture review",
+    "security": "Keep machine interlocks independent and restrict recipe access",
+    "review_route": "cell",
+    "kpi": "Accepted parts per spindle-hour • changeover time • misloads",
+    "scenario": "Introduce a new part and a fixture that reports the wrong state. Require a confirmed seat before the next cycle.",
+    "gate": {
+      "unit": "rejected_loads",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 82,
+    "ratings": [
+      4,
+      4,
+      5,
+      4,
+      3
+    ],
+    "sources": [
+      [
+        "Mech-Mind · Drum brakes",
+        "https://www.mech-mind.com/cases/machine-tending-of-drum-brakes.html"
+      ],
+      [
+        "Robotiq · Walt Machine",
+        "https://blog.robotiq.com/hubfs/Case%20Studies/Walt-machine/case-study-walt-machine-en.pdf#page=1"
+      ]
+    ]
+  },
+  {
+    "id": "bin",
+    "number": 11,
+    "rank": 13,
+    "title": "Random-bin picking and parts feeding",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Assembly automation engineer",
+    "problem": "Find a graspable part in a disordered bin and orient it for a feeder without custom trays.",
+    "robot": "Bin camera",
+    "skill": "feed",
+    "ai": "6D pose estimation and occlusion ranking",
+    "hardware": "Bin camera, robot arm and feeder encoder",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Observe bin, choose part, verify orientation and confirm feeder receipt",
+    "failure": "Entangled part or feeder jam",
+    "recovery": "Switch viewpoint and escalate a persistent jam",
+    "security": "Restrict feeder entry and reject unverified motion recipes",
+    "review_route": "cell",
+    "kpi": "Correctly oriented parts per hour • jams per 1,000",
+    "scenario": "Vary glare, entanglement, fill level and part size. Test whether the feeder actually accepts each delivered part.",
+    "gate": {
+      "unit": "orientation_error_deg",
+      "op": "<=",
+      "limit": 2.0,
+      "pass": 1.0,
+      "fail": 4.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 80,
+    "ratings": [
+      4,
+      3,
+      5,
+      5,
+      3
+    ],
+    "sources": [
+      [
+        "Mech-Mind · Bolts",
+        "https://www.mech-mind.com/cases/3d-vision-guided-bolt-bin-picking.html"
+      ]
+    ]
+  },
+  {
+    "id": "weld",
+    "number": 12,
+    "rank": 15,
+    "title": "Adaptive robotic welding",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Fabrication plant manager",
+    "problem": "Track seam variation and adjust the weld within an approved process window.",
+    "robot": "Welding cell",
+    "skill": "weld",
+    "ai": "Seam localization and defect scoring",
+    "hardware": "Welding cell, seam sensor and independent gauge",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Match approved procedure, capture seam trace and reconcile inspection disposition",
+    "failure": "Out-of-profile seam or sensor drift",
+    "recovery": "Hold the part for a qualified weld inspector",
+    "security": "Maintain welding controls and restrict procedure revisions",
+    "review_route": "welding",
+    "kpi": "First-pass acceptance • rework hours • cost per accepted weld",
+    "scenario": "Use a new joint geometry and a poor fit. Have a qualified inspector grade outcomes without knowing the production method.",
+    "gate": {
+      "unit": "unresolved_qc_indications",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 79,
+    "ratings": [
+      4,
+      4,
+      4,
+      5,
+      2
+    ],
+    "sources": [
+      [
+        "Novarc · NovAI",
+        "https://www.novarctech.com/company/press/novai-to-transform-welding-automation-by-bringing-vision-and-cognition-to-cobots-and-robots/"
+      ],
+      [
+        "Path Robotics · TYCROP",
+        "https://www.path-robotics.com/case-studies/how-tycrop-solved-their-labor-shortage"
+      ]
+    ]
+  },
+  {
+    "id": "sim",
+    "number": 13,
+    "rank": 18,
+    "title": "Robot programming and digital commissioning",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Controls engineering director",
+    "problem": "Search for compatible robot paths and timing in a digital model before installing a new fixture.",
+    "robot": "CAD model",
+    "skill": "simulate",
+    "ai": "Trajectory optimization and regression selection",
+    "hardware": "CAD model, digital controller and test scene",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Freeze recipe, simulate changeover, compare acceptance tests and record revision",
+    "failure": "Model drift or new collision",
+    "recovery": "Block release, recover last reviewed model and revalidate",
+    "security": "Separate simulation networks and require independent change approval",
+    "review_route": "cell",
+    "kpi": "Engineering hours per variant • time to first good part",
+    "scenario": "Change fixture geometry and rerun constraints. Track additional physical commissioning work after virtual acceptance.",
+    "gate": {
+      "unit": "collision_count",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 76,
+    "ratings": [
+      4,
+      3,
+      5,
+      3,
+      4
+    ],
+    "sources": [
+      [
+        "Siemens · Valiant TMS",
+        "https://blogs.sw.siemens.com/en-US/tecnomatix/valiant-tms-shows-benefits-of-siemens-and-realtime-robotics-partnership/"
+      ]
+    ]
+  },
+  {
+    "id": "kit",
+    "number": 14,
+    "rank": 22,
+    "title": "Automotive parts sequencing",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Production logistics manager",
+    "problem": "Interpret a changing build order, recognize lookalike parts and place the right sequence into a line-side cart.",
+    "robot": "Kitting robot",
+    "skill": "sequence",
+    "ai": "Variant recognition and sequence checking",
+    "hardware": "Kitting robot, part readers and conveyor tracking",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Bind order to kit, check ordered slots and reconcile at handoff",
+    "failure": "Missing or swapped part",
+    "recovery": "Freeze kit and request replenishment before reassessment",
+    "security": "Guard the line and restrict build-sequence data",
+    "review_route": "cell",
+    "kpi": "Correct kits per hour • interventions • line stoppages",
+    "scenario": "Swap two similar parts and remove one. Compare assisted and independent completion against a dedicated picking station.",
+    "gate": {
+      "unit": "wrong_slots",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 72,
+    "ratings": [
+      4,
+      3,
+      4,
+      5,
+      1
+    ],
+    "sources": [
+      [
+        "Boston Dynamics · Hyundai test",
+        "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work"
+      ],
+      [
+        "Google DeepMind · Apollo 2",
+        "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+      ]
+    ]
+  },
+  {
+    "id": "plug",
+    "number": 15,
+    "rank": 24,
+    "title": "Precision connector and cable assembly",
+    "group": "Manufacturing",
+    "sector": "Manufacturing",
+    "users": "Electronics manufacturing engineer",
+    "problem": "Locate flexible cables and connectors with learned vision, then use constrained motion to mate them.",
+    "robot": "Force-aware arm",
+    "skill": "insert",
+    "ai": "Pose correction and anomaly detection",
+    "hardware": "Force-aware arm, camera and socket gauge",
+    "software": "MES receipt reader, local assembly evidence model and SQLite",
+    "system": "MES",
+    "workflow": "Identify matching connector, verify alignment, review insertion and check seating",
+    "failure": "Lookalike socket, occlusion or slip",
+    "recovery": "Refuse uncertain jobs and require a fresh observation before bounded retry",
+    "security": "Independent force protection and signed model release",
+    "review_route": "cell",
+    "kpi": "First-pass connections • damage • setup time per variant",
+    "scenario": "Vary socket position, cable clutter and lighting. Hold out one connector type and check for damage after each attempt.",
+    "gate": {
+      "unit": "unseated_connectors",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.assembly.run",
+    "family": "assembly",
+    "scope": "flagship simulation",
+    "fixture_payload_g": 100,
+    "score": 69,
+    "ratings": [
+      4,
+      2,
+      4,
+      5,
+      2
+    ],
+    "sources": [
+      [
+        "Intrinsic · Challenge results",
+        "https://www.intrinsic.ai/blog/posts/ai-for-industry-challenge"
+      ],
+      [
+        "Intrinsic · Open challenge toolkit",
+        "https://github.com/intrinsic-dev/aic"
+      ]
+    ]
+  },
+  {
+    "id": "tote",
+    "number": 16,
+    "rank": 25,
+    "title": "Humanoid material handling",
+    "group": "Manufacturing",
+    "sector": "Logistics",
+    "users": "Warehouse automation director",
+    "problem": "Coordinate a mobile robot and a humanoid to transfer totes when a fixed conveyor retrofit is difficult.",
+    "robot": "Legged carrier",
+    "skill": "transfer",
+    "ai": "Balance, route and grasp uncertainty estimation",
+    "hardware": "Legged carrier, tote reader and receiving fixture",
+    "software": "WMS receipt reader, local assembly evidence model and SQLite",
+    "system": "WMS",
+    "workflow": "Bind tote to job, check handoff pose and verify arrival scan",
+    "failure": "Uncertain support or dropped tote",
+    "recovery": "Isolate the area, preserve job identity and hand off to staff",
+    "security": "Validate fall envelope separately and limit access to video",
+    "review_route": "mobile",
+    "kpi": "Cost per confirmed tote • human assists • rollout hours",
+    "scenario": "Test a different layout and a stopped conveyor. Compare against an arm or conveyor over the same volume and shifts.",
+    "gate": {
+      "unit": "lost_totes",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 67,
+    "ratings": [
+      3,
+      4,
+      4,
+      3,
+      2
+    ],
+    "sources": [
+      [
+        "GXO · Digit in Georgia",
+        "https://investors.gxo.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate"
+      ]
+    ]
+  },
+  {
+    "id": "inspect",
+    "number": 17,
+    "rank": 2,
+    "title": "Industrial inspection and repair verification",
+    "group": "Industrial operations",
+    "sector": "Maintenance",
+    "users": "Plant reliability director",
+    "problem": "Use robot audio, images and heat readings to spot deterioration, then check whether a repair worked.",
+    "robot": "Inspection robot",
+    "skill": "inspect",
+    "ai": "Condition-aware anomaly scoring and asset resolution",
+    "hardware": "Inspection robot, vibration and temperature probes",
+    "software": "EAM receipt reader, local maintenance evidence model and SQLite",
+    "system": "EAM",
+    "workflow": "Match asset, reconcile open orders, review repair, reinspect and approve closure",
+    "failure": "Lost reply, duplicate alert or failed repair",
+    "recovery": "Reconcile transaction identity and require newer independent evidence",
+    "security": "Keep energy isolation independent and separate repair and closure roles",
+    "review_route": "industrial",
+    "kpi": "Time to verified repair • false closures • duplicate tickets",
+    "scenario": "Replay duplicate alerts for one asset. Drop the network after ticket creation, then present a failed reinspection.",
+    "gate": {
+      "unit": "false_closures",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.maintenance.run",
+    "family": "maintenance",
+    "scope": "flagship simulation",
+    "fixture_payload_g": 100,
+    "score": 93,
+    "ratings": [
+      5,
+      5,
+      5,
+      4,
+      3
+    ],
+    "sources": [
+      [
+        "GlobalFoundries & Boston Dynamics",
+        "https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"
+      ],
+      [
+        "ANYbotics · Vigier Ciment",
+        "https://www.anybotics.com/news/vigier-ciment-autonomous-inspection-case-study/"
+      ]
+    ]
+  },
+  {
+    "id": "robot",
+    "number": 18,
+    "rank": 7,
+    "title": "Predictive maintenance for robotic fleets",
+    "group": "Industrial operations",
+    "sector": "Maintenance",
+    "users": "Automation maintenance manager",
+    "problem": "Detect drift in robot performance and group likely failures into planned maintenance windows.",
+    "robot": "Drive telemetry",
+    "skill": "condition",
+    "ai": "Drift detection and failure-risk prioritization",
+    "hardware": "Drive telemetry, condition historian and gateway",
+    "software": "EAM receipt reader, local maintenance evidence model and SQLite",
+    "system": "EAM",
+    "workflow": "Score historical windows, prioritize service, reconcile ticket and assess return to baseline",
+    "failure": "Missing heartbeat or changed firmware",
+    "recovery": "Suspend score, verify sensor lineage and route for maintenance review",
+    "security": "Keep service locks independent and authorize access to asset history",
+    "review_route": "industrial",
+    "kpi": "Warning time • false callouts per 100 robot-days • downtime",
+    "scenario": "Backtest against maintenance logs using a chronological split. Hide repair notes written after each prediction.",
+    "gate": {
+      "unit": "false_callouts_per_100_days",
+      "op": "<=",
+      "limit": 3.0,
+      "pass": 2.0,
+      "fail": 5.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "maintenance",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 87,
+    "ratings": [
+      5,
+      4,
+      5,
+      3,
+      4
+    ],
+    "sources": [
+      [
+        "FANUC · Robot monitoring",
+        "https://www.fanucamerica.com/products/software/robot/zero-down-time-zdt"
+      ],
+      [
+        "FANUC · 2018 estimates",
+        "https://www.fanucamerica.com/press-releases/fanuc-americas-robot-linki-zero-down-time-zdt-available-on-all-fanuc-robots"
+      ]
+    ]
+  },
+  {
+    "id": "grid",
+    "number": 19,
+    "rank": 10,
+    "title": "Power-grid and infrastructure inspection",
+    "group": "Industrial operations",
+    "sector": "Infrastructure",
+    "users": "Transmission asset manager",
+    "problem": "Use drone imagery to grade tower corrosion and compare repeat visits to prioritize maintenance.",
+    "robot": "Inspection platform",
+    "skill": "survey",
+    "ai": "Corrosion segmentation and severity ranking",
+    "hardware": "Inspection platform, geotagged optics and site map",
+    "software": "EAM receipt reader, local maintenance evidence model and SQLite",
+    "system": "EAM",
+    "workflow": "Register structure, associate anomaly, request review and verify repair images",
+    "failure": "Wrong tower or missing viewpoint",
+    "recovery": "Quarantine finding and require an independent structure match",
+    "security": "Protect critical infrastructure data and keep electrical clearance controls local",
+    "review_route": "grid",
+    "kpi": "Severe defects missed • cost per reviewed tower",
+    "scenario": "Hide inspector grades. Compare predictions on previously unseen towers and send uncertain or incomplete views for review.",
+    "gate": {
+      "unit": "missed_critical_findings",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "maintenance",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 84,
+    "ratings": [
+      5,
+      4,
+      4,
+      4,
+      3
+    ],
+    "sources": [
+      [
+        "National Grid · VICAP",
+        "https://www.nationalgrid.com/electricity-transmission/innovation/case-studies/vicap"
+      ]
+    ]
+  },
+  {
+    "id": "haul",
+    "number": 20,
+    "rank": 12,
+    "title": "Autonomous mining and quarry haulage",
+    "group": "Industrial operations",
+    "sector": "Infrastructure",
+    "users": "Mine general manager",
+    "problem": "Coordinate haul trucks with loaders and crushers while accounting for vehicle positions, queues and road closures.",
+    "robot": "Haul vehicle",
+    "skill": "haul",
+    "ai": "Queue forecasting and route-risk estimation",
+    "hardware": "Haul vehicle, survey map and weighbridge",
+    "software": "ERP receipt reader, local warehouse evidence model and SQLite",
+    "system": "ERP",
+    "workflow": "Assign load, check zone and destination, reconcile weighbridge receipt",
+    "failure": "Route closure or unavailable weighbridge",
+    "recovery": "Remove blocked segment and require a verified alternate receipt",
+    "security": "Mine traffic controls remain independent and location data are restricted",
+    "review_route": "mine",
+    "kpi": "Cost per delivered ton • queue time • operator assists",
+    "scenario": "Simulate a road closure and loss of location data. Compare dispatch rules on equal loads and operating hours.",
+    "gate": {
+      "unit": "tonnage_error_pct",
+      "op": "<=",
+      "limit": 1.0,
+      "pass": 0.2,
+      "fail": 2.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 80,
+    "ratings": [
+      5,
+      5,
+      2,
+      5,
+      1
+    ],
+    "sources": [
+      [
+        "Caterpillar · 2025 fleet",
+        "https://www.caterpillar.com/en/investors/reports/annual-report/segment-highlights.html"
+      ],
+      [
+        "Caterpillar · Luck Stone",
+        "https://investors.caterpillar.com/news/news-details/2026/Luck-Stone-Builds-on-Autonomous-Hauling-Success-with-Caterpillar/"
+      ]
+    ]
+  },
+  {
+    "id": "solar",
+    "number": 21,
+    "rank": 21,
+    "title": "Autonomous solar-panel installation",
+    "group": "Industrial operations",
+    "sector": "Infrastructure",
+    "users": "Solar construction director",
+    "problem": "Use camera-guided alignment to place panels on trackers despite variations in terrain and mounting position.",
+    "robot": "Panel manipulator",
+    "skill": "mount",
+    "ai": "Alignment estimation and breakage detection",
+    "hardware": "Panel manipulator, fixture sensor and survey camera",
+    "software": "EAM receipt reader, local maintenance evidence model and SQLite",
+    "system": "EAM",
+    "workflow": "Match serial and rack, inspect attachment and record commissioning check",
+    "failure": "Unexpected tilt or damaged panel",
+    "recovery": "Segregate damage and request a new survey",
+    "security": "Isolate electrical and lifting hazards and restrict commissioning changes",
+    "review_route": "construction",
+    "kpi": "Accepted panels per crew-hour • breakage • rework",
+    "scenario": "Change tracker alignment in a test scene. Count panel damage, crew waiting and quality checks through final acceptance.",
+    "gate": {
+      "unit": "unverified_mounts",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "maintenance",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 75,
+    "ratings": [
+      4,
+      4,
+      3,
+      5,
+      2
+    ],
+    "sources": [
+      [
+        "AES · Solar installation",
+        "https://www.aes.com/energy-insights/maximo-how-aes-incubated-first-its-kind-solar-field-robot"
+      ]
+    ]
+  },
+  {
+    "id": "spray",
+    "number": 22,
+    "rank": 9,
+    "title": "Precision agriculture and weed treatment",
+    "group": "Specialized industries",
+    "sector": "Agriculture",
+    "users": "Farm operations director",
+    "problem": "Identify weeds from moving cameras and select where the machine should apply treatment.",
+    "robot": "Survey vehicle",
+    "skill": "field",
+    "ai": "Crop versus weed classification with uncertainty",
+    "hardware": "Survey vehicle, optical sensors and surveyed field boundary",
+    "software": "ERP receipt reader, local warehouse evidence model and SQLite",
+    "system": "ERP",
+    "workflow": "Map proposed target areas, compare with exclusions and reconcile reviewed coverage",
+    "failure": "Ambiguous crop or boundary conflict",
+    "recovery": "Exclude uncertain observations and escalate to an agronomist",
+    "security": "No treatment command. Respect operator authorization and label constraints",
+    "review_route": "agriculture",
+    "kpi": "Net margin per acre • missed weeds • next-season pressure",
+    "scenario": "Evaluate unseen fields and weather conditions against the previous method. Include later weed pressure and follow-up costs.",
+    "gate": {
+      "unit": "excluded_area_overlap_m2",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 0.5
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 85,
+    "ratings": [
+      5,
+      4,
+      4,
+      5,
+      2
+    ],
+    "sources": [
+      [
+        "University of Arkansas · Soybean trial",
+        "https://www.uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx"
+      ]
+    ]
+  },
+  {
+    "id": "sort",
+    "number": 23,
+    "rank": 19,
+    "title": "Intelligent recycling and material recovery",
+    "group": "Specialized industries",
+    "sector": "Infrastructure",
+    "users": "Recycling facility manager",
+    "problem": "Identify materials on a moving belt and prioritize recoverable value while protecting output purity.",
+    "robot": "Sorting robot",
+    "skill": "recover",
+    "ai": "Material classification and contamination estimation",
+    "hardware": "Sorting robot, material camera and scales",
+    "software": "ERP receipt reader, local assembly evidence model and SQLite",
+    "system": "ERP",
+    "workflow": "Identify stream, select permitted bin and reconcile sampled material quality",
+    "failure": "Unknown material or hazardous object",
+    "recovery": "Quarantine uncertain objects and require a separate inspection",
+    "security": "Keep sorting guards independent and separate hazardous stream access",
+    "review_route": "industrial",
+    "kpi": "Net recovered value per input ton • contamination rate",
+    "scenario": "Change the incoming mix and belt speed. Weigh recovered and rejected samples instead of counting grasp attempts.",
+    "gate": {
+      "unit": "contamination_pct",
+      "op": "<=",
+      "limit": 2.0,
+      "pass": 1.2,
+      "fail": 3.1
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "assembly",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 76,
+    "ratings": [
+      4,
+      3,
+      4,
+      5,
+      3
+    ],
+    "sources": [
+      [
+        "AMP · RDS of Virginia",
+        "https://ampsortation.com/case-studies/how-rds-of-virginia-increased-recovery-by-10-and-b"
+      ]
+    ]
+  },
+  {
+    "id": "drone",
+    "number": 24,
+    "rank": 20,
+    "title": "Autonomous drone delivery",
+    "group": "Specialized industries",
+    "sector": "Logistics",
+    "users": "Network logistics director",
+    "problem": "Predict delivery times, assign eligible orders to drones and switch to ground service when flight is unavailable.",
+    "robot": "Aerial carrier",
+    "skill": "deliver",
+    "ai": "Weather risk and arrival prediction",
+    "hardware": "Aerial carrier, approved route plan and custody reader",
+    "software": "ERP receipt reader, local warehouse evidence model and SQLite",
+    "system": "ERP",
+    "workflow": "Check dispatch eligibility, monitor synthetic route and reconcile custody receipt",
+    "failure": "Denied route or uncertain delivery",
+    "recovery": "Cancel the proposal and offer reviewed ground delivery",
+    "security": "No aircraft control. Protect recipient data and require aviation authorization",
+    "review_route": "aviation",
+    "kpi": "Cost per on-time delivery • missed deadlines • fallback rate",
+    "scenario": "Replay cancellations and ground fallback under existing operating restrictions. Count failed attempts and undelivered orders.",
+    "gate": {
+      "unit": "custody_gaps",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 75,
+    "ratings": [
+      4,
+      5,
+      3,
+      4,
+      1
+    ],
+    "sources": [
+      [
+        "The Lancet Global Health · Rwanda",
+        "https://pubmed.ncbi.nlm.nih.gov/35303465/"
+      ],
+      [
+        "Walmart · Drone deliveries",
+        "https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline"
+      ]
+    ]
+  },
+  {
+    "id": "hospital",
+    "number": 25,
+    "rank": 23,
+    "title": "Hospital logistics and supply delivery",
+    "group": "Specialized industries",
+    "sector": "Healthcare",
+    "users": "Hospital support services director",
+    "problem": "Dispatch mobile robots for routine supply runs and replan routes when corridors or elevators are unavailable.",
+    "robot": "Indoor courier",
+    "skill": "courier",
+    "ai": "Priority routing and custody exception detection",
+    "hardware": "Indoor courier, sealed container and receiving scanner",
+    "software": "INVENTORY receipt reader, local warehouse evidence model and SQLite",
+    "system": "INVENTORY",
+    "workflow": "Check authorized request, assign route and match sealed handoff to recipient",
+    "failure": "Wrong ward or broken seal",
+    "recovery": "Withhold delivery credit and alert authorized supply staff",
+    "security": "No patient IDs, restricted custody logs and independent public-area protection",
+    "review_route": "health",
+    "kpi": "Staff walking minutes saved • late or unconfirmed deliveries",
+    "scenario": "Close an elevator in simulation and send a conflicting request. Verify the destination and handoff using synthetic orders.",
+    "gate": {
+      "unit": "unconfirmed_handoffs",
+      "op": "==",
+      "limit": 0.0,
+      "pass": 0.0,
+      "fail": 1.0
+    },
+    "reference": "enterprise.registry.verify_evidence",
+    "family": "warehouse",
+    "scope": "outcome contract only",
+    "fixture_payload_g": 100,
+    "score": 72,
+    "ratings": [
+      3,
+      4,
+      4,
+      4,
+      3
+    ],
+    "sources": [
+      [
+        "Cedars-Sinai · Moxi",
+        "https://www.cedars-sinai.org/newsroom/cbsnewscom-robots-already-in-hospitals-are-ready-to-roll-in-other-industries/"
+      ]
+    ]
+  }
+]

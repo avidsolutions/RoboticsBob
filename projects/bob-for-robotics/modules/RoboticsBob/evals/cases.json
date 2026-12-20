@@ -1,0 +1,27 @@
+{
+  "compare": {
+    "check": "Both named joints match despite reversed ordering. The elbow is exactly at its lower bound and the slide is inside its range.",
+    "examples/compare-hold.json": "HOLD",
+    "examples/compare.json": "REVIEW"
+  },
+  "inspect": {
+    "check": "Three of four rays are usable, exactly the 0.75 threshold. One is missing.",
+    "examples/inspect-hold.json": "HOLD",
+    "examples/inspect.json": "REVIEW"
+  },
+  "match": {
+    "check": "The reliable publisher meets the best-effort subscriber request. The supplied LaserScan endpoints match on /sim/scan.",
+    "examples/match-hold.json": "HOLD",
+    "examples/match.json": "REVIEW"
+  },
+  "reconcile": {
+    "check": "All three exports identify run_27. The three subreports return REVIEW with no cross-capture discrepancy.",
+    "examples/reconcile-hold.json": "HOLD",
+    "examples/reconcile.json": "REVIEW"
+  },
+  "trace": {
+    "check": "The path goes from laser to base_link to odom to map. The requested 10-second stamp is inside both dynamic windows.",
+    "examples/trace-hold.json": "HOLD",
+    "examples/trace.json": "REVIEW"
+  }
+}

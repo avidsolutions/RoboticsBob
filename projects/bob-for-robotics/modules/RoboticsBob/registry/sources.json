@@ -1,0 +1,32 @@
+{
+  "domain": "partners/roboticsbob",
+  "edition": "personal-partners-v2.0.1",
+  "root": "packages/unpacked/RoboticsBob",
+  "sha256": {
+    ".bob/skills/robotics-data/SKILL.md": "86984cb2a6206d8f3ca4fb138c9193d66eb3c2f0c80221a69402d4e78709c5a5",
+    ".bob/skills/robotics-design/SKILL.md": "6018963ea702afd81bab259e8a20967b079fbebfdd0535248190c6a2530474ce",
+    ".bob/skills/robotics-fabrication/SKILL.md": "339e3d18eddd7088962327383726bd3992425199e6638d0f41dd25673f504c3c",
+    ".bob/skills/robotics-hardware/SKILL.md": "8020c5a0a95f97f983311090a990f35a7baa5a23ccf12f44749eb82688c85b5d",
+    ".bob/skills/robotics-learning/SKILL.md": "671e5d9570b848b1c20612011021475c0c8690a34b1e2f3ee3856ebe7c3111d5",
+    ".bob/skills/robotics-operations/SKILL.md": "98883832bba865aa5d25a2fe7cea068d39ddb88f24f90f86bd2caed928bbdcaf",
+    ".bob/skills/robotics-perception/SKILL.md": "d8503e0bee0b2defd19833a7212f0fd34a031b23dee282a67ab339f8ff79d9c3",
+    ".bob/skills/robotics-runtime/SKILL.md": "1353cfab785a26731945cb709410c9339f5a774e0f28dfbee39ce7cc26e308ef",
+    ".bob/skills/robotics-setup/SKILL.md": "f0645fbe4d4c62b79409775571569a268ebd7f32492f95698173e62094ca44bb",
+    ".bob/skills/robotics-simulation/SKILL.md": "c7f2ea7695b3b508b02657aa0ced62c97ac706f040bd54bea9d90707bbf8a1ab",
+    ".bob/skills/robotics-task/SKILL.md": "bd988d7f28ae3e8e9941aa923f2a555670ecc9e1417ce82d1afef1c6c38dc071",
+    "OPERATIONS.md": "c228387e77bd61292b98fe88058db34821305ea8fdf5390fa3f80df94b488a1e",
+    "examples/blender_glb_check.py": "65283bfc46406926bf08c93981491eab3d1d58daf6c621a58840a608df73bf28",
+    "examples/kicad_track_check.py": "e766840fe166997241f1a55dad3b6d95fce88d57ac45fa97694dbf81a4b73181",
+    "integrations/README.md": "7e63359ce2df37e8d94bb1d9724a095465608d4dd651bd2c8ccaa524d9d1a894",
+    "integrations/catalog.json": "8b63998a46dbab214b5256c8164ad83a5fabc7ed6fd5f4e706fe4abbbe4d0170",
+    "integrations/reference-reviews.json": "1a04c8f8f1a39d01cf42b0a8df93c34d805903fbb78289d9b76fc8d1b329a7b0",
+    "providers.py": "8c79595616a290bad7976aade0dab44b6de7889a5d57955a724aebdc34b64c5f",
+    "robotics.py": "376efa40e7947178ab85f3fb8a10a73a57f0498747efbde1f637f9c00ab99bf7",
+    "setup_workspace.py": "b97f784e9337b5e9eb6a44803ae7019fcb2051376eab96904001a55d76583a51",
+    "task_routes.py": "e1b288c27a2507f90345768e4a0eba38fad35f5a104681f524c0e33298c61d24",
+    "tests/test_kicad_fixture.py": "e7279a3acf1946054f50b8c68794be421ed4a5b2d61e6a527ff79650fa3db465",
+    "tests/test_setup.py": "7a1c78466052ee64c7bf643b3b524199ef8c36e5f2522b18f884eb490f58b2d4",
+    "tests/test_task_routes.py": "807c3384ab4cea9bfa2d234bcc1bd4e6439b60181c9437d7eed6651d1b327f76"
+  },
+  "shared": "partners/shared"
+}

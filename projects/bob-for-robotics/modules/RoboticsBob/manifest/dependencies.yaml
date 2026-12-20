@@ -1,0 +1,17 @@
+{
+  "required": [
+    "Python 3.10+ standard library for the native onboarding demo"
+  ],
+  "optional": [
+    "CadQuery for local STEP export/import",
+    "Tripo v3 account",
+    "Onshape OAuth read access"
+  ],
+  "hardware": "Selected and qualified by the adopting lab.",
+  "enterprise": {
+    "python": "3.12",
+    "direct": "requirements.txt",
+    "macos_arm64_lock": "requirements-macos-arm64.lock",
+    "installation": "docs/quickstart.md"
+  }
+}

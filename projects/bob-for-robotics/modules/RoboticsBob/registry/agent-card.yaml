@@ -1,0 +1,19 @@
+{
+  "name": "RoboticsBob",
+  "purpose": "Robotics engineering, simulation and business outcome verification with offline approval checks.",
+  "entry": "AGENTS.md",
+  "skills_directory": ".bob/skills",
+  "direct_adapters": [
+    "tripo",
+    "onshape",
+    "cadquery"
+  ],
+  "decision": "Does the evidence confirm the work and its downstream business outcome?",
+  "commands_directory": ".bob/commands",
+  "capability_registry": "registry/enterprise.json",
+  "offline_profiles": [
+    "maintenance",
+    "warehouse",
+    "assembly"
+  ]
+}

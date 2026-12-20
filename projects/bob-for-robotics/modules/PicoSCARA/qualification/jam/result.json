@@ -1,0 +1,44 @@
+{
+  "success": false,
+  "reason": "no bilateral grip",
+  "engine": "MuJoCo 3.6.0",
+  "duration_s": 3.78,
+  "steps": 3780,
+  "telemetry": "telemetry.csv",
+  "pick_m": [
+    0.14,
+    0.04
+  ],
+  "place_m": [
+    0.1,
+    0.13
+  ],
+  "final_xyz_m": [
+    0.14,
+    0.04,
+    0.009996670847454323
+  ],
+  "final_error_m": 0.09848857801796104,
+  "peak_lift_m": 0.0,
+  "peak_speed": [
+    0.7475195284538236,
+    0.4035686009697643,
+    0.047611881978493406,
+    4.3824057403120984e-06,
+    4.3818155674205954e-06
+  ],
+  "peak_effort": [
+    0.03630645796100396,
+    0.014747191600193332,
+    0.09618790336635641,
+    0.00031937395898928855,
+    0.0003179949339529031
+  ],
+  "unexpected_contacts": 0,
+  "contact_pairs": [],
+  "bilateral_transport_steps": 0,
+  "last_phase": "grip",
+  "fault": "jam",
+  "scope": "headless rigid-body simulation only",
+  "replay": "replay.html"
+}

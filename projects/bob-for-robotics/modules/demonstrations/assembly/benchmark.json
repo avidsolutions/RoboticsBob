@@ -1,0 +1,6728 @@
+{
+  "legacy_targets": [
+    {
+      "action_rad": [
+        -0.4388257169165383,
+        1.7273652056470772
+      ],
+      "observation_m": [
+        0.13648253448115746,
+        0.04505772169361175
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4028086274228624,
+        1.6143092288014849
+      ],
+      "observation_m": [
+        0.145557137549697,
+        0.046574022518321365
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5016756400387701,
+        1.7153745734408734
+      ],
+      "observation_m": [
+        0.14016897955457958,
+        0.03598409404347959
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4699509519561753,
+        1.626304557503273
+      ],
+      "observation_m": [
+        0.14725884932946853,
+        0.037192980138059994
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4931669212218327,
+        1.668330798871978
+      ],
+      "observation_m": [
+        0.14423974618316268,
+        0.035465164563985116
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4349576578925862,
+        1.7911953780913465
+      ],
+      "observation_m": [
+        0.1301181638464653,
+        0.04714240665399588
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.45204039385296124,
+        1.5961930840204326
+      ],
+      "observation_m": [
+        0.14932869138608446,
+        0.03861975241437358
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5282228387776939,
+        1.6992870306193175
+      ],
+      "observation_m": [
+        0.14256165544428476,
+        0.031636623680347635
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4652469155175314,
+        1.7665436271369293
+      ],
+      "observation_m": [
+        0.13387021259607343,
+        0.042553206064064104
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.571386759845651,
+        1.690213203714387
+      ],
+      "observation_m": [
+        0.1446120655386076,
+        0.025062967193267248
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4835224217092843,
+        1.6083159333530366
+      ],
+      "observation_m": [
+        0.14937982263349434,
+        0.03442977325301818
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5186033214983374,
+        1.8082839797907722
+      ],
+      "observation_m": [
+        0.13196424734229042,
+        0.03659454119077038
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5344767676747793,
+        1.7704295227273688
+      ],
+      "observation_m": [
+        0.136126376557242,
+        0.033319270770140415
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5951163291201628,
+        1.7744563284894475
+      ],
+      "observation_m": [
+        0.13752349296035937,
+        0.02516282942316942
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.47398691093963224,
+        1.6813702046616659
+      ],
+      "observation_m": [
+        0.14231731298133987,
+        0.03869643154806249
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5673916269200708,
+        1.8293090471510705
+      ],
+      "observation_m": [
+        0.13159575955989367,
+        0.030775390218361273
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5268023299061388,
+        1.6869198954092848
+      ],
+      "observation_m": [
+        0.14365347647902707,
+        0.03135239042128459
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.46916899994790895,
+        1.6247514831853047
+      ],
+      "observation_m": [
+        0.1473718807499995,
+        0.03724557970454068
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.36976795586899225,
+        1.6504231210637013
+      ],
+      "observation_m": [
+        0.14049809669865293,
+        0.0524524603120672
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.51177292486616,
+        1.6780850801740272
+      ],
+      "observation_m": [
+        0.14397977706131682,
+        0.03316369738583228
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4195669889740191,
+        1.7250494406289305
+      ],
+      "observation_m": [
+        0.1358130677160027,
+        0.04761722018161886
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.46029974982416466,
+        1.658253958142085
+      ],
+      "observation_m": [
+        0.14393670133614284,
+        0.03982358132754661
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5662002749453747,
+        1.7456120568933453
+      ],
+      "observation_m": [
+        0.13942030435900685,
+        0.028066678325212913
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.42894030805175787,
+        1.718560977070754
+      ],
+      "observation_m": [
+        0.13687737222553928,
+        0.04616410607132441
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4092832569921365,
+        1.7555495181418348
+      ],
+      "observation_m": [
+        0.1323535793476366,
+        0.0497356581913464
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.3760226789253345,
+        1.5601077623734774
+      ],
+      "observation_m": [
+        0.14933036311625142,
+        0.04854856654148284
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.37418262499155686,
+        1.6633235845487013
+      ],
+      "observation_m": [
+        0.13949142005476828,
+        0.05219824519017026
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.501850591968064,
+        1.6313128925627447
+      ],
+      "observation_m": [
+        0.14791786544711927,
+        0.03269241271518867
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.35107749809147853,
+        1.6284921413903828
+      ],
+      "observation_m": [
+        0.14159942964400324,
+        0.054457966169124496
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4635260307582502,
+        1.7148665651836612
+      ],
+      "observation_m": [
+        0.13874277999014828,
+        0.04128806478620134
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5444082489567773,
+        1.8227081187191692
+      ],
+      "observation_m": [
+        0.13148642447992676,
+        0.03360326500211581
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.3412742494936616,
+        1.5428916843149938
+      ],
+      "observation_m": [
+        0.14916445140854273,
+        0.05309982057372424
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.45491340406593345,
+        1.7401617992803837
+      ],
+      "observation_m": [
+        0.13596421345413248,
+        0.04322460218727968
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.46628581868654156,
+        1.6889971679499793
+      ],
+      "observation_m": [
+        0.1412991343695999,
+        0.040054157948012814
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4058271366792489,
+        1.5733064251720463
+      ],
+      "observation_m": [
+        0.1495002799484299,
+        0.04460295951559627
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.42545810378662063,
+        1.7520952646626444
+      ],
+      "observation_m": [
+        0.13347602165998065,
+        0.04750552251195803
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.44916347759083697,
+        1.7982437516206997
+      ],
+      "observation_m": [
+        0.1300876767258695,
+        0.045446695363894396
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.3827239244633221,
+        1.740911548569156
+      ],
+      "observation_m": [
+        0.13241915782119798,
+        0.052934533448997644
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4315944147358711,
+        1.6391679532166947
+      ],
+      "observation_m": [
+        0.14452485115444375,
+        0.04327732116920947
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.46861261387015657,
+        1.6691855787844687
+      ],
+      "observation_m": [
+        0.14324585790294952,
+        0.039026787072794715
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.46300820945096494,
+        1.7285252196531162
+      ],
+      "observation_m": [
+        0.13742151363528302,
+        0.04177931091601066
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5325662727351312,
+        1.818468245114402
+      ],
+      "observation_m": [
+        0.13148643389805037,
+        0.03503963034932995
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.44872397651090584,
+        1.7711092542999403
+      ],
+      "observation_m": [
+        0.13270657676728062,
+        0.0448724884786439
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4026197905733676,
+        1.603374203447575
+      ],
+      "observation_m": [
+        0.1465699677032796,
+        0.046211619993353256
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5602937351801466,
+        1.8000652972766298
+      ],
+      "observation_m": [
+        0.134153118454601,
+        0.03079877266291584
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5303375059354363,
+        1.7712988781242203
+      ],
+      "observation_m": [
+        0.13590505650990872,
+        0.03391063945554689
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.3538973372817099,
+        1.5971413878002592
+      ],
+      "observation_m": [
+        0.14473614420754968,
+        0.05309651809405845
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.45504029371319615,
+        1.5903439093299525
+      ],
+      "observation_m": [
+        0.14997491590609485,
+        0.03792640893489606
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5368866873265736,
+        1.6802707968872508
+      ],
+      "observation_m": [
+        0.14456834290811774,
+        0.029628564928281868
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.38015954448197065,
+        1.6020863190386287
+      ],
+      "observation_m": [
+        0.14561622113362682,
+        0.04944773869942071
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.44333401612751167,
+        1.679757021112434
+      ],
+      "observation_m": [
+        0.14121691220336316,
+        0.0429871898060581
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5342859918176148,
+        1.7864737739268217
+      ],
+      "observation_m": [
+        0.13460043666099772,
+        0.03386001995076218
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4838186888274214,
+        1.7316021908911634
+      ],
+      "observation_m": [
+        0.1379695091168696,
+        0.03900878278543622
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5369383822977982,
+        1.6852523629292093
+      ],
+      "observation_m": [
+        0.14411602935142492,
+        0.029826479345346713
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.35652981633993114,
+        1.5605045002138735
+      ],
+      "observation_m": [
+        0.14831867121076756,
+        0.05146427156512605
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5173217151380346,
+        1.6548529121084592
+      ],
+      "observation_m": [
+        0.14628126887298717,
+        0.031413485968601204
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.38361966147428095,
+        1.5614579309128975
+      ],
+      "observation_m": [
+        0.14957018198268934,
+        0.04746450152908281
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5101665920806802,
+        1.8046914480586063
+      ],
+      "observation_m": [
+        0.13199662155688463,
+        0.03760919968512093
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.450295787361463,
+        1.699550054049059
+      ],
+      "observation_m": [
+        0.1396412050883155,
+        0.04264709819710699
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.47350976536527767,
+        1.7575226350489004
+      ],
+      "observation_m": [
+        0.13508364492389566,
+        0.04119434724282219
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5428827163262416,
+        1.782685287927196
+      ],
+      "observation_m": [
+        0.13524506164078648,
+        0.03257921976468123
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.5171184580546366,
+        1.6414390796404008
+      ],
+      "observation_m": [
+        0.14748862253128028,
+        0.03087215485962093
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4181134032511402,
+        1.6927940515000488
+      ],
+      "observation_m": [
+        0.13884350659137892,
+        0.04692326573364668
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        -0.4863287889623856,
+        1.6453425049757213
+      ],
+      "observation_m": [
+        0.14611091741455268,
+        0.03555486081519874
+      ],
+      "source": "analytic-expert",
+      "stage": "pick"
+    },
+    {
+      "action_rad": [
+        0.25306097337498856,
+        1.3992766653294513
+      ],
+      "observation_m": [
+        0.10803297234109938,
+        0.12971196817199163
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2953505182577053,
+        1.3619462163418323
+      ],
+      "observation_m": [
+        0.10616476311797296,
+        0.13455514225077508
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.32610186464046154,
+        1.3846010112134992
+      ],
+      "observation_m": [
+        0.0997307401963296,
+        0.13746523618866066
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.295840714317153,
+        1.4393935115872374
+      ],
+      "observation_m": [
+        0.09841710116379809,
+        0.1336363499339206
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.26836029485977975,
+        1.5516228577439075
+      ],
+      "observation_m": [
+        0.09104323707896128,
+        0.12872942183345792
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.32814480690042724,
+        1.3886181885913709
+      ],
+      "observation_m": [
+        0.09905213666334164,
+        0.13761106239099696
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.33918369989483554,
+        1.4451608488285181
+      ],
+      "observation_m": [
+        0.09197030412737607,
+        0.1376545990111206
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2104810525172902,
+        1.5159872869201165
+      ],
+      "observation_m": [
+        0.10184726050638626,
+        0.12386239942398376
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2646635758462359,
+        1.400857816236455
+      ],
+      "observation_m": [
+        0.10636332005912612,
+        0.13094184221465063
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2105391207108651,
+        1.4524124129439284
+      ],
+      "observation_m": [
+        0.1081477242097241,
+        0.12465412887359614
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2943242042259814,
+        1.342350368881942
+      ],
+      "observation_m": [
+        0.10825674801560632,
+        0.13459426301397012
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.31759309788813095,
+        1.3167927417445546
+      ],
+      "observation_m": [
+        0.10764410923403625,
+        0.13727159900288052
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.21097895345091056,
+        1.5633918124600998
+      ],
+      "observation_m": [
+        0.09712204057966081,
+        0.12306508828184387
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.24967023640378472,
+        1.5739672509750615
+      ],
+      "observation_m": [
+        0.09126369518289437,
+        0.12647069181739795
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.23617980477649347,
+        1.5852421998449446
+      ],
+      "observation_m": [
+        0.09186766085402572,
+        0.12495456772095043
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2407923537880764,
+        1.5733057974083335
+      ],
+      "observation_m": [
+        0.09244706781504163,
+        0.1256714463229081
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.32668250834408474,
+        1.4340172440825696
+      ],
+      "observation_m": [
+        0.09477705171238247,
+        0.1367105785551344
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.17397053343126978,
+        1.4883654531397887
+      ],
+      "observation_m": [
+        0.10904744362643651,
+        0.12035263331547719
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2967238907561305,
+        1.4112661808590277
+      ],
+      "observation_m": [
+        0.10107956504734683,
+        0.13414702978784382
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.28800196415070367,
+        1.5016177756602382
+      ],
+      "observation_m": [
+        0.09334947221903532,
+        0.1316997999888174
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.1950559531763998,
+        1.5159859153231046
+      ],
+      "observation_m": [
+        0.10374579416340572,
+        0.1222767415579187
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2986119589084639,
+        1.3263134844871711
+      ],
+      "observation_m": [
+        0.10927922276867334,
+        0.13515680283488027
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.22549440623069095,
+        1.5420534645285624
+      ],
+      "observation_m": [
+        0.09741358343322812,
+        0.12490127091869532
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.35393075047500266,
+        1.4104655152883243
+      ],
+      "observation_m": [
+        0.09332283174029647,
+        0.13972230993233556
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2574388519104104,
+        1.4951255369476848
+      ],
+      "observation_m": [
+        0.09796854857259331,
+        0.12890511921012446
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2125478339084843,
+        1.5620718987849305
+      ],
+      "observation_m": [
+        0.09705808817264822,
+        0.12324411197399214
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2781053575038366,
+        1.4854066202998362
+      ],
+      "observation_m": [
+        0.09623677937651062,
+        0.1310928896477729
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2469548946927017,
+        1.5086399588417299
+      ],
+      "observation_m": [
+        0.09798450649252732,
+        0.12763161426807965
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.21446794750812936,
+        1.5382716365192333
+      ],
+      "observation_m": [
+        0.09915666259772593,
+        0.12388870493587714
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.27208875412482125,
+        1.5435365727691182
+      ],
+      "observation_m": [
+        0.09134635617051648,
+        0.12926715084559953
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.3231529242192468,
+        1.4682092588359998
+      ],
+      "observation_m": [
+        0.09191048706773888,
+        0.1356843237848008
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.20275976153494535,
+        1.6426963303530093
+      ],
+      "observation_m": [
+        0.09041980089978945,
+        0.1204165516681493
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.29147050256870133,
+        1.441838612376684
+      ],
+      "observation_m": [
+        0.09875884213207181,
+        0.13316570527796898
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.25596700552997687,
+        1.5733781189212415
+      ],
+      "observation_m": [
+        0.09052248504299208,
+        0.12705792678714017
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2909586609740126,
+        1.4528958562695142
+      ],
+      "observation_m": [
+        0.09773675056374352,
+        0.13293076365067386
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.23653457560658708,
+        1.5534802794413245
+      ],
+      "observation_m": [
+        0.09491201372137488,
+        0.12572698206668056
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.3393939554098435,
+        1.4304919598048746
+      ],
+      "observation_m": [
+        0.09337709358951769,
+        0.1379745857993135
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.20696927600587856,
+        1.4765530156797448
+      ],
+      "observation_m": [
+        0.10619024686866878,
+        0.124024691983991
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.17377749267198916,
+        1.5059771138694682
+      ],
+      "observation_m": [
+        0.107318356451122,
+        0.12015549237592511
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2170600888881502,
+        1.569998236835391
+      ],
+      "observation_m": [
+        0.09572615668262793,
+        0.1235137930911675
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2465621393297256,
+        1.572161532164687
+      ],
+      "observation_m": [
+        0.09183134737645478,
+        0.12623089447646216
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.19811737718563915,
+        1.6133862672765444
+      ],
+      "observation_m": [
+        0.09381370208517671,
+        0.12073582615602338
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2665862436411951,
+        1.4365610063487517
+      ],
+      "observation_m": [
+        0.10256461338778367,
+        0.13073821657976983
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.23678213043691165,
+        1.4569572445686907
+      ],
+      "observation_m": [
+        0.1043883840455573,
+        0.12739429326455556
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2508805729287247,
+        1.5404192617678987
+      ],
+      "observation_m": [
+        0.09437120591556399,
+        0.1273695918819026
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.22682154821222122,
+        1.526428572495751
+      ],
+      "observation_m": [
+        0.09878201276262533,
+        0.1253259380210339
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.22804960317501344,
+        1.4323812353021466
+      ],
+      "observation_m": [
+        0.10794164931963421,
+        0.12672791823807392
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.34883030673077076,
+        1.4462235684434472
+      ],
+      "observation_m": [
+        0.09053452232345251,
+        0.13851180382956446
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.265264804733211,
+        1.5333997840667766
+      ],
+      "observation_m": [
+        0.0932126329218749,
+        0.1288747954698809
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.3202901683346736,
+        1.3435596518390773
+      ],
+      "observation_m": [
+        0.10460536604977584,
+        0.1373484029360108
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.24941834835961807,
+        1.4634990709955031
+      ],
+      "observation_m": [
+        0.10212242539174168,
+        0.12861262025889383
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.22498225925295867,
+        1.6029965502840757
+      ],
+      "observation_m": [
+        0.09154009633373839,
+        0.12348173524986997
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.3398199379628003,
+        1.2936089688953312
+      ],
+      "observation_m": [
+        0.1068785999836935,
+        0.13980200199600717
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.23247213289492474,
+        1.5539401848265089
+      ],
+      "observation_m": [
+        0.09537705991317824,
+        0.12533054173872077
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.24379757290440385,
+        1.5859831835032054
+      ],
+      "observation_m": [
+        0.09084149534045372,
+        0.12563181195052997
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2636477764749344,
+        1.4845924915991613
+      ],
+      "observation_m": [
+        0.09820207048944686,
+        0.12970228984284887
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2782749371680455,
+        1.4332104417066407
+      ],
+      "observation_m": [
+        0.10136114948947038,
+        0.1319756437283266
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.27277263879467817,
+        1.4631760577288155
+      ],
+      "observation_m": [
+        0.09912305420754992,
+        0.13096764327204663
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2818067620895346,
+        1.3555977854676147
+      ],
+      "observation_m": [
+        0.10861064945162123,
+        0.1331492406607244
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.1855664515439741,
+        1.5058540059915684
+      ],
+      "observation_m": [
+        0.10590664490485592,
+        0.12141376741138066
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.3519082046763832,
+        1.3972382959237015
+      ],
+      "observation_m": [
+        0.09490538611489616,
+        0.1397765358339842
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.25941843184668256,
+        1.54450328124923
+      ],
+      "observation_m": [
+        0.09288277007252431,
+        0.12807713071108534
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2096966592565629,
+        1.4400055364031852
+      ],
+      "observation_m": [
+        0.10948889103580559,
+        0.12466844031550746
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    },
+    {
+      "action_rad": [
+        0.2558482760608166,
+        1.52423477054822
+      ],
+      "observation_m": [
+        0.09531765317812914,
+        0.12818587523001795
+      ],
+      "source": "analytic-expert",
+      "stage": "place"
+    }
+  ],
+  "limit_mm": 0.5,
+  "scores": {
+    "legacy_after": {
+      "held_out": 128,
+      "limit_mm": 0.5,
+      "max_mm": 0.005205437278998265,
+      "mean_mm": 0.0008397069658649148,
+      "pass": true
+    },
+    "legacy_before": {
+      "held_out": 128,
+      "limit_mm": 0.5,
+      "max_mm": 0.005205437278998265,
+      "mean_mm": 0.0008397069658649148,
+      "pass": true
+    },
+    "retention_after": {
+      "max_error_mm": 0.17988456176927267,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "retention_before": {
+      "max_error_mm": 0.17988456176927267,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "transfer_after": {
+      "max_error_mm": 0.22269846019663142,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "transfer_before": {
+      "max_error_mm": 22.478717109282748,
+      "passed": 0,
+      "rate": 0.0,
+      "refused": 59,
+      "total": 64
+    }
+  },
+  "seed": 42,
+  "trials": [
+    {
+      "after": {
+        "error_mm": 0.04942514550183419,
+        "pass_case": true,
+        "predicted_m": [
+          0.14190529541047567,
+          0.03004146914362474
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.04942514550183419,
+        "pass_case": true,
+        "predicted_m": [
+          0.14190529541047567,
+          0.03004146914362474
+        ],
+        "refused": false
+      },
+      "case": 0,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.39026689930018216,
+        "light": 0.8100117273476477,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1656,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14190519323671497,
+          0.03004136473429954
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14195197517841038,
+        0.030025225859676007
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.03281913817667317,
+        "pass_case": true,
+        "predicted_m": [
+          0.14193785375153128,
+          0.029995600175995153
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 22.401433367729805,
+        "pass_case": false,
+        "predicted_m": [
+          0.14578153756842308,
+          0.05209689704311471
+        ],
+        "refused": false
+      },
+      "case": 0,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.39026689930018216,
+        "light": 0.8100117273476477,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14578123132098028,
+          0.05209653317393905
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14195197517841038,
+        0.030025225859676007
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11956355586612422,
+        "pass_case": true,
+        "predicted_m": [
+          0.10331004848122756,
+          0.13235423052626646
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.11956355586612422,
+        "pass_case": true,
+        "predicted_m": [
+          0.10331004848122756,
+          0.13235423052626646
+        ],
+        "refused": false
+      },
+      "case": 1,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3534734848099424,
+        "light": 1.0568718270819382,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1685,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10331008902077153,
+          0.13235459940652822
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10331059699829617,
+        0.13247379282392077
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08590639315320986,
+        "pass_case": true,
+        "predicted_m": [
+          0.10322773215244563,
+          0.1324511361316035
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 1,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3534734848099424,
+        "light": 1.0568718270819382,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1645,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10438145896656537,
+          0.15344528875379942
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10331059699829617,
+        0.13247379282392077
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.13817732276470263,
+        "pass_case": true,
+        "predicted_m": [
+          0.13903918095040915,
+          0.030085789495754744
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.13817732276470263,
+        "pass_case": true,
+        "predicted_m": [
+          0.13903918095040915,
+          0.030085789495754744
+        ],
+        "refused": false
+      },
+      "case": 2,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.46644592778790783,
+        "light": 0.7874551899214414,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.45746579417013683,
+        "route": "reflective",
+        "xy_m": [
+          0.13903896490184414,
+          0.03008566329565737
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1389069054755938,
+        0.03012574160819948
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.13359680686323913,
+        "pass_case": true,
+        "predicted_m": [
+          0.1387994187523955,
+          0.030046402392548327
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 22.253454477796378,
+        "pass_case": false,
+        "predicted_m": [
+          0.14263141840826227,
+          0.05206530039158756
+        ],
+        "refused": false
+      },
+      "case": 2,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.46644592778790783,
+        "light": 0.7874551899214414,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1692,
+        "glare_fraction": 0.45271867612293143,
+        "route": "reflective",
+        "xy_m": [
+          0.1426306146572104,
+          0.05206589834515368
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1389069054755938,
+        0.03012574160819948
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1332531274838007,
+        "pass_case": true,
+        "predicted_m": [
+          0.09350063360423794,
+          0.12575083589982247
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1332531274838007,
+        "pass_case": true,
+        "predicted_m": [
+          0.09350063360423794,
+          0.12575083589982247
+        ],
+        "refused": false
+      },
+      "case": 3,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4771341997628685,
+        "light": 0.9599537751118093,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1690,
+        "glare_fraction": 0.46272189349112425,
+        "route": "reflective",
+        "xy_m": [
+          0.0935,
+          0.12575000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0933715035755741,
+        0.12578372710961308
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.04848935140738228,
+        "pass_case": true,
+        "predicted_m": [
+          0.0933231467211495,
+          0.12578014495522408
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 3,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4771341997628685,
+        "light": 0.9599537751118093,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1666,
+        "glare_fraction": 0.4561824729891957,
+        "route": "reflective",
+        "xy_m": [
+          0.09460864345738297,
+          0.1465231092436975
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0933715035755741,
+        0.12578372710961308
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.020329273960655155,
+        "pass_case": true,
+        "predicted_m": [
+          0.13606871580289714,
+          0.041864154608958176
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.020329273960655155,
+        "pass_case": true,
+        "predicted_m": [
+          0.13606871580289714,
+          0.041864154608958176
+        ],
+        "refused": false
+      },
+      "case": 4,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3317546651130765,
+        "light": 1.0237721826711308,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1693,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13606910809214412,
+          0.041864146485528664
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13608616870856977,
+        0.04187457936139408
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06851256235777715,
+        "pass_case": true,
+        "predicted_m": [
+          0.13604326067474365,
+          0.04192799164307166
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 4,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3317546651130765,
+        "light": 1.0237721826711308,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1693,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13956910809214412,
+          0.06386414648552867
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13608616870856977,
+        0.04187457936139408
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06066646541205715,
+        "pass_case": true,
+        "predicted_m": [
+          0.10425376305623435,
+          0.13271998143091368
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06066646541205715,
+        "pass_case": true,
+        "predicted_m": [
+          0.10425376305623435,
+          0.13271998143091368
+        ],
+        "refused": false
+      },
+      "case": 5,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.37197946494918105,
+        "light": 0.8361002066071967,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1711,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10425365283459967,
+          0.1327200467562829
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10428146952565931,
+        0.13277395152983518
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1388129447787723,
+        "pass_case": true,
+        "predicted_m": [
+          0.10440839212972561,
+          0.13283016261606542
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 5,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.37197946494918105,
+        "light": 0.8361002066071967,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1680,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10555654761904763,
+          0.15385416666666668
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10428146952565931,
+        0.13277395152983518
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12277177798008257,
+        "pass_case": true,
+        "predicted_m": [
+          0.1462813148787746,
+          0.03659591622612227
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.12277177798008257,
+        "pass_case": true,
+        "predicted_m": [
+          0.1462813148787746,
+          0.03659591622612227
+        ],
+        "refused": false
+      },
+      "case": 6,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3561134217450353,
+        "light": 0.7370983373520591,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.28631201434548714,
+        "route": "reflective",
+        "xy_m": [
+          0.14628123132098028,
+          0.03659653317393905
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14640098301089494,
+        0.036568485447365164
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.0996738880191092,
+        "pass_case": true,
+        "predicted_m": [
+          0.14630495314300387,
+          0.03654178060837162
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 6,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3561134217450353,
+        "light": 0.7370983373520591,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1662,
+        "glare_fraction": 0.29663056558363415,
+        "route": "reflective",
+        "xy_m": [
+          0.15,
+          0.05875000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14640098301089494,
+        0.036568485447365164
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.02019439766208831,
+        "pass_case": true,
+        "predicted_m": [
+          0.10488427603694277,
+          0.1314464023882677
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.02019439766208831,
+        "pass_case": true,
+        "predicted_m": [
+          0.10488427603694277,
+          0.1314464023882677
+        ],
+        "refused": false
+      },
+      "case": 7,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5270275824073308,
+        "light": 1.0228513093097522,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1685,
+        "glare_fraction": 0.542433234421365,
+        "route": "reflective",
+        "xy_m": [
+          0.10488427299703265,
+          0.131446587537092
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10486492112886445,
+        0.1314521644391365
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.048611900494147035,
+        "pass_case": true,
+        "predicted_m": [
+          0.1048179447790856,
+          0.13143966086240388
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 7,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5270275824073308,
+        "light": 1.0228513093097522,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1701,
+        "glare_fraction": 0.5361552028218695,
+        "route": "reflective",
+        "xy_m": [
+          0.10600235155790713,
+          0.15247589653145213
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10486492112886445,
+        0.1314521644391365
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06480993952076818,
+        "pass_case": true,
+        "predicted_m": [
+          0.1405002020688565,
+          0.04999986279988552
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06480993952076818,
+        "pass_case": true,
+        "predicted_m": [
+          0.1405002020688565,
+          0.04999986279988552
+        ],
+        "refused": false
+      },
+      "case": 8,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4790509704437713,
+        "light": 0.8514137508833414,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1665,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.1405,
+          0.05000000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14050719328036582,
+        0.04993543104356678
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06938493849203616,
+        "pass_case": true,
+        "predicted_m": [
+          0.14055344329787184,
+          0.049987153433015026
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 8,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4790509704437713,
+        "light": 0.8514137508833414,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1679,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14389309112567003,
+          0.07203216200119121
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14050719328036582,
+        0.04993543104356678
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.047738282458600755,
+        "pass_case": true,
+        "predicted_m": [
+          0.10456562086125067,
+          0.13164667283068554
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.047738282458600755,
+        "pass_case": true,
+        "predicted_m": [
+          0.10456562086125067,
+          0.13164667283068554
+        ],
+        "refused": false
+      },
+      "case": 9,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4858850792193258,
+        "light": 1.044682760124311,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1661,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10456562311860328,
+          0.13164689945815775
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10461166529954194,
+        0.13165927653309945
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.04702400125326047,
+        "pass_case": true,
+        "predicted_m": [
+          0.10457634182838017,
+          0.13169031697573402
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 9,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4858850792193258,
+        "light": 1.044682760124311,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1711,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10575365283459966,
+          0.1527200467562829
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10461166529954194,
+        0.13165927653309945
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1201370919113008,
+        "pass_case": true,
+        "predicted_m": [
+          0.14274999669471383,
+          0.030500191681481915
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1201370919113008,
+        "pass_case": true,
+        "predicted_m": [
+          0.14274999669471383,
+          0.030500191681481915
+        ],
+        "refused": false
+      },
+      "case": 10,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.40813475017256895,
+        "light": 0.7911593102606187,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1662,
+        "glare_fraction": 0.3676293622141998,
+        "route": "reflective",
+        "xy_m": [
+          0.14275,
+          0.030500000000000017
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14286400570700894,
+        0.030462312056768907
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08246785990617196,
+        "pass_case": true,
+        "predicted_m": [
+          0.1429461108269148,
+          0.030470038453260677
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 22.478717109282748,
+        "pass_case": false,
+        "predicted_m": [
+          0.14678108940836343,
+          0.05259710769973214
+        ],
+        "refused": false
+      },
+      "case": 10,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.40813475017256895,
+        "light": 0.7911593102606187,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.36521219366407653,
+        "route": "reflective",
+        "xy_m": [
+          0.14678123132098028,
+          0.05259653317393906
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14286400570700894,
+        0.030462312056768907
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.17988456176927267,
+        "pass_case": true,
+        "predicted_m": [
+          0.09396646816836754,
+          0.12635741985031798
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.17988456176927267,
+        "pass_case": true,
+        "predicted_m": [
+          0.09396646816836754,
+          0.12635741985031798
+        ],
+        "refused": false
+      },
+      "case": 11,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4050528728397249,
+        "light": 0.7404005717638916,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1657,
+        "glare_fraction": 0.38986119493059745,
+        "route": "reflective",
+        "xy_m": [
+          0.09396590223295113,
+          0.12635666867833437
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09411708767693079,
+        0.12625907240905443
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1085071911351206,
+        "pass_case": true,
+        "predicted_m": [
+          0.09422267824908151,
+          0.12623408357953167
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 11,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4050528728397249,
+        "light": 0.7404005717638916,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.3872694824509221,
+        "route": "reflective",
+        "xy_m": [
+          0.09550000000000002,
+          0.14700000000000002
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09411708767693079,
+        0.12625907240905443
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05124537184664038,
+        "pass_case": true,
+        "predicted_m": [
+          0.14193910446743596,
+          0.037128855518186794
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.05124537184664038,
+        "pass_case": true,
+        "predicted_m": [
+          0.14193910446743596,
+          0.037128855518186794
+        ],
+        "refused": false
+      },
+      "case": 12,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3865668983083017,
+        "light": 0.848072386846753,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1693,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14193975191966923,
+          0.03712847017129359
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14189958221970161,
+        0.03716147575837177
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05839960395160308,
+        "pass_case": true,
+        "predicted_m": [
+          0.1419340502772985,
+          0.037114332712784935
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 12,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3865668983083017,
+        "light": 0.848072386846753,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1666,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14560054021608643,
+          0.05920768307322931
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14189958221970161,
+        0.03716147575837177
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12026988198878535,
+        "pass_case": true,
+        "predicted_m": [
+          0.09675098324232669,
+          0.13599363129879
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.12026988198878535,
+        "pass_case": true,
+        "predicted_m": [
+          0.09675098324232669,
+          0.13599363129879
+        ],
+        "refused": false
+      },
+      "case": 13,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4944653715300868,
+        "light": 0.9592141540986374,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1689,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09675103611604502,
+          0.13599407933688576
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0967376895086876,
+        0.13611316422797493
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06444809525895243,
+        "pass_case": true,
+        "predicted_m": [
+          0.09671257493729168,
+          0.13617251753694845
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 13,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4944653715300868,
+        "light": 0.9592141540986374,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1689,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09775103611604502,
+          0.15699407933688575
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0967376895086876,
+        0.13611316422797493
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11096904583276053,
+        "pass_case": true,
+        "predicted_m": [
+          0.1353441732281058,
+          0.04471350869853673
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.11096904583276053,
+        "pass_case": true,
+        "predicted_m": [
+          0.1353441732281058,
+          0.04471350869853673
+        ],
+        "refused": false
+      },
+      "case": 14,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4324529692745649,
+        "light": 0.7653609975047714,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1657,
+        "glare_fraction": 0.4188292094146047,
+        "route": "reflective",
+        "xy_m": [
+          0.13534459867229934,
+          0.04471363910681958
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13539594107477337,
+        0.04481166275695733
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09956289909856211,
+        "pass_case": true,
+        "predicted_m": [
+          0.13530106032715222,
+          0.044841835834489495
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 14,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4324529692745649,
+        "light": 0.7653609975047714,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1643,
+        "glare_fraction": 0.4223980523432745,
+        "route": "reflective",
+        "xy_m": [
+          0.13875167376749847,
+          0.06675593426658553
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13539594107477337,
+        0.04481166275695733
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06926689867239269,
+        "pass_case": true,
+        "predicted_m": [
+          0.10685725026544829,
+          0.13202915233566315
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06926689867239269,
+        "pass_case": true,
+        "predicted_m": [
+          0.10685725026544829,
+          0.13202915233566315
+        ],
+        "refused": false
+      },
+      "case": 15,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5148458477672662,
+        "light": 0.9227798975098586,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1674,
+        "glare_fraction": 0.519115890083632,
+        "route": "reflective",
+        "xy_m": [
+          0.10685692951015534,
+          0.13202867383512545
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10685332690891233,
+        0.1319599966379573
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.07153621069913166,
+        "pass_case": true,
+        "predicted_m": [
+          0.10687958016679658,
+          0.13202654132889244
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 15,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5148458477672662,
+        "light": 0.9227798975098586,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1675,
+        "glare_fraction": 0.5086567164179104,
+        "route": "reflective",
+        "xy_m": [
+          0.10805611940298511,
+          0.15311492537313434
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10685332690891233,
+        0.1319599966379573
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06729274907916266,
+        "pass_case": true,
+        "predicted_m": [
+          0.14475022938674545,
+          0.04575062774486745
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06729274907916266,
+        "pass_case": true,
+        "predicted_m": [
+          0.14475022938674545,
+          0.04575062774486745
+        ],
+        "refused": false
+      },
+      "case": 16,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.33866706585409023,
+        "light": 0.7916192287856417,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1640,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14475,
+          0.04575000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14479992688265736,
+        0.04579599814247114
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.046304802217759455,
+        "pass_case": true,
+        "predicted_m": [
+          0.14479235258303186,
+          0.04584167926213352
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 16,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.33866706585409023,
+        "light": 0.7916192287856417,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1678,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14825,
+          0.06800000000000003
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14479992688265736,
+        0.04579599814247114
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.07769770848202888,
+        "pass_case": true,
+        "predicted_m": [
+          0.09735436783104821,
+          0.12679523432603265
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.07769770848202888,
+        "pass_case": true,
+        "predicted_m": [
+          0.09735436783104821,
+          0.12679523432603265
+        ],
+        "refused": false
+      },
+      "case": 17,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5845856228704647,
+        "light": 0.7843931374345305,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1680,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09735416666666669,
+          0.12679523809523813
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09741634267282716,
+        0.12674837226365984
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11351262766423499,
+        "pass_case": true,
+        "predicted_m": [
+          0.09752018494938487,
+          0.1267942187274117
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 17,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5845856228704647,
+        "light": 0.7843931374345305,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1680,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09879523809523812,
+          0.14764583333333337
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09741634267282716,
+        0.12674837226365984
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.016872512460385066,
+        "pass_case": true,
+        "predicted_m": [
+          0.14528106747298947,
+          0.03609629487150461
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.016872512460385066,
+        "pass_case": true,
+        "predicted_m": [
+          0.14528106747298947,
+          0.03609629487150461
+        ],
+        "refused": false
+      },
+      "case": 18,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.43682061328637933,
+        "light": 0.962175466117952,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.41841004184100417,
+        "route": "reflective",
+        "xy_m": [
+          0.14528123132098025,
+          0.03609653317393905
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14526914677061736,
+        0.03610823549676804
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06851461051164688,
+        "pass_case": true,
+        "predicted_m": [
+          0.14520095554000534,
+          0.03610158659301025
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 18,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.43682061328637933,
+        "light": 0.962175466117952,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.4118350268977884,
+        "route": "reflective",
+        "xy_m": [
+          0.14890346682606095,
+          0.05828123132098029
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14526914677061736,
+        0.03610823549676804
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08349174457946919,
+        "pass_case": true,
+        "predicted_m": [
+          0.10588409161876818,
+          0.12944634540311425
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.08349174457946919,
+        "pass_case": true,
+        "predicted_m": [
+          0.10588409161876818,
+          0.12944634540311425
+        ],
+        "refused": false
+      },
+      "case": 19,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.39658942707737554,
+        "light": 0.805952066599221,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1685,
+        "glare_fraction": 0.39525222551928785,
+        "route": "reflective",
+        "xy_m": [
+          0.10588427299703265,
+          0.129446587537092
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10580366625636761,
+        0.1294239259362236
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.041208412675706234,
+        "pass_case": true,
+        "predicted_m": [
+          0.10576393168896137,
+          0.12941300360001334
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 19,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.39658942707737554,
+        "light": 0.805952066599221,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1701,
+        "glare_fraction": 0.3903586125808348,
+        "route": "reflective",
+        "xy_m": [
+          0.10700235155790713,
+          0.15047589653145213
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10580366625636761,
+        0.1294239259362236
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1371664294497988,
+        "pass_case": true,
+        "predicted_m": [
+          0.14093921159122688,
+          0.03512895327425066
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1371664294497988,
+        "pass_case": true,
+        "predicted_m": [
+          0.14093921159122688,
+          0.03512895327425066
+        ],
+        "refused": false
+      },
+      "case": 20,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5724121785726688,
+        "light": 0.9338343960894162,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1693,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14093975191966923,
+          0.035128470171293585
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14085915387828413,
+        0.03501757377898164
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05945688595269578,
+        "pass_case": true,
+        "predicted_m": [
+          0.1409149084501872,
+          0.03499692071627663
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 20,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5724121785726688,
+        "light": 0.9338343960894162,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1692,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.1446306146572104,
+          0.05706589834515369
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14085915387828413,
+        0.03501757377898164
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11551838042075126,
+        "pass_case": true,
+        "predicted_m": [
+          0.09850014164704521,
+          0.1259999316297739
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.11551838042075126,
+        "pass_case": true,
+        "predicted_m": [
+          0.09850014164704521,
+          0.1259999316297739
+        ],
+        "refused": false
+      },
+      "case": 21,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4675720992926454,
+        "light": 1.0990150425980443,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1649,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09850000000000002,
+          0.126
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09859160707196557,
+        0.12607049062820197
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12151097678094926,
+        "pass_case": true,
+        "predicted_m": [
+          0.09870390092858539,
+          0.1261169126837759
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 21,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4675720992926454,
+        "light": 1.0990150425980443,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1649,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10000000000000002,
+          0.14700000000000002
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09859160707196557,
+        0.12607049062820197
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.026667930864771153,
+        "pass_case": true,
+        "predicted_m": [
+          0.13425223118618015,
+          0.030506499809045157
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.026667930864771153,
+        "pass_case": true,
+        "predicted_m": [
+          0.13425223118618015,
+          0.030506499809045157
+        ],
+        "refused": false
+      },
+      "case": 22,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4994104312598343,
+        "light": 0.7438596521402636,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1651,
+        "glare_fraction": 0.4996971532404603,
+        "route": "reflective",
+        "xy_m": [
+          0.134251968503937,
+          0.03050575408843127
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13427273177043314,
+        0.03048944388391943
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12300547085094393,
+        "pass_case": true,
+        "predicted_m": [
+          0.13433620412499403,
+          0.030384079724615806
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 22.13783219480169,
+        "pass_case": false,
+        "predicted_m": [
+          0.13814439873819256,
+          0.052286090625470266
+        ],
+        "refused": false
+      },
+      "case": 22,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4994104312598343,
+        "light": 0.7438596521402636,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1678,
+        "glare_fraction": 0.5059594755661502,
+        "route": "reflective",
+        "xy_m": [
+          0.13814362336114422,
+          0.052286948748510156
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13427273177043314,
+        0.03048944388391943
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08537993445618107,
+        "pass_case": true,
+        "predicted_m": [
+          0.1041743815577669,
+          0.1289059172181774
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.08537993445618107,
+        "pass_case": true,
+        "predicted_m": [
+          0.1041743815577669,
+          0.1289059172181774
+        ],
+        "refused": false
+      },
+      "case": 23,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.43303720735676493,
+        "light": 0.7254110824607828,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1660,
+        "glare_fraction": 0.42891566265060244,
+        "route": "reflective",
+        "xy_m": [
+          0.10417469879518075,
+          0.1289066265060241
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.1040891111010815,
+        0.1289102395351956
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08951479885584354,
+        "pass_case": true,
+        "predicted_m": [
+          0.10400973664330856,
+          0.12895162304238691
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 23,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.43303720735676493,
+        "light": 0.7254110824607828,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1665,
+        "glare_fraction": 0.4264264264264264,
+        "route": "reflective",
+        "xy_m": [
+          0.10525375375375377,
+          0.14996996996997
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.1040891111010815,
+        0.1289102395351956
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12484482650963823,
+        "pass_case": true,
+        "predicted_m": [
+          0.14700062122218022,
+          0.040499286057493866
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.12484482650963823,
+        "pass_case": true,
+        "predicted_m": [
+          0.14700062122218022,
+          0.040499286057493866
+        ],
+        "refused": false
+      },
+      "case": 24,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5624105196033145,
+        "light": 1.0884313510454473,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1669,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.147,
+          0.040500000000000015
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14694569932336138,
+        0.040611401247081874
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09168634983258642,
+        "pass_case": true,
+        "predicted_m": [
+          0.1469029355290788,
+          0.040530298567445625
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 24,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5624105196033145,
+        "light": 1.0884313510454473,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1684,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.1505,
+          0.06275000000000001
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14694569932336138,
+        0.040611401247081874
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.07635626935168698,
+        "pass_case": true,
+        "predicted_m": [
+          0.0931091222225445,
+          0.13303383405212624
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.07635626935168698,
+        "pass_case": true,
+        "predicted_m": [
+          0.0931091222225445,
+          0.13303383405212624
+        ],
+        "refused": false
+      },
+      "case": 25,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4749819892103747,
+        "light": 0.9726841476106299,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1696,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.093109375,
+          0.13303390330188683
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09316073430719948,
+        0.13309010547104272
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1782842344852062,
+        "pass_case": true,
+        "predicted_m": [
+          0.0931510860071908,
+          0.1332681284430798
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 25,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4749819892103747,
+        "light": 0.9726841476106299,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1672,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09425000000000001,
+          0.15400000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09316073430719948,
+        0.13309010547104272
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.0422318186097867,
+        "pass_case": true,
+        "predicted_m": [
+          0.1367494252307485,
+          0.043000086092596
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.0422318186097867,
+        "pass_case": true,
+        "predicted_m": [
+          0.1367494252307485,
+          0.043000086092596
+        ],
+        "refused": false
+      },
+      "case": 26,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.44738661768065835,
+        "light": 0.7446208694383506,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1654,
+        "glare_fraction": 0.4226118500604595,
+        "route": "reflective",
+        "xy_m": [
+          0.13675,
+          0.04300000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13673555265933562,
+        0.04296019777017597
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.17539186653810077,
+        "pass_case": true,
+        "predicted_m": [
+          0.1365659520239677,
+          0.04291549954503763
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 26,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.44738661768065835,
+        "light": 0.7446208694383506,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1693,
+        "glare_fraction": 0.43354991139988186,
+        "route": "reflective",
+        "xy_m": [
+          0.14006910809214412,
+          0.06486414648552867
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13673555265933562,
+        0.04296019777017597
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05382619657084175,
+        "pass_case": true,
+        "predicted_m": [
+          0.09931693929985079,
+          0.13639415063111202
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.05382619657084175,
+        "pass_case": true,
+        "predicted_m": [
+          0.09931693929985079,
+          0.13639415063111202
+        ],
+        "refused": false
+      },
+      "case": 27,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4011150437027945,
+        "light": 1.0503411761512778,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1669,
+        "glare_fraction": 0.39844218094667466,
+        "route": "reflective",
+        "xy_m": [
+          0.09931695626123428,
+          0.1363942480527262
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09935213188860889,
+        0.13635342298529513
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.10636726168510614,
+        "pass_case": true,
+        "predicted_m": [
+          0.09945822919911226,
+          0.13634584967278746
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 27,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4011150437027945,
+        "light": 1.0503411761512778,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1676,
+        "glare_fraction": 0.3902147971360382,
+        "route": "reflective",
+        "xy_m": [
+          0.10050178997613367,
+          0.15723806682577568
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09935213188860889,
+        0.13635342298529513
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.008573917010494507,
+        "pass_case": true,
+        "predicted_m": [
+          0.13999971372099232,
+          0.03325050613253565
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.008573917010494507,
+        "pass_case": true,
+        "predicted_m": [
+          0.13999971372099232,
+          0.03325050613253565
+        ],
+        "refused": false
+      },
+      "case": 28,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5650400138559271,
+        "light": 1.0650511357379282,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1654,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14,
+          0.03325000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1400082055827042,
+        0.03325168949113276
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.050901613723036435,
+        "pass_case": true,
+        "predicted_m": [
+          0.1399929500034623,
+          0.0332031277615342
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 28,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5650400138559271,
+        "light": 1.0650511357379282,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1640,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14375,
+          0.055250000000000014
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1400082055827042,
+        0.03325168949113276
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.03702944739531622,
+        "pass_case": true,
+        "predicted_m": [
+          0.09714145163107617,
+          0.13194962262906001
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.03702944739531622,
+        "pass_case": true,
+        "predicted_m": [
+          0.09714145163107617,
+          0.13194962262906001
+        ],
+        "refused": false
+      },
+      "case": 29,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3712666025084014,
+        "light": 0.943588084575269,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09714166168559475,
+          0.1319503885236103
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09717822708028087,
+        0.13194529292812407
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11562019319005162,
+        "pass_case": true,
+        "predicted_m": [
+          0.09717028164556957,
+          0.1320606397925832
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 29,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3712666025084014,
+        "light": 0.943588084575269,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1696,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09831308962264153,
+          0.1528985849056604
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09717822708028087,
+        0.13194529292812407
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.10694602801169613,
+        "pass_case": true,
+        "predicted_m": [
+          0.14374966917085696,
+          0.04075024897429803
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.10694602801169613,
+        "pass_case": true,
+        "predicted_m": [
+          0.14374966917085696,
+          0.04075024897429803
+        ],
+        "refused": false
+      },
+      "case": 30,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4731954914926979,
+        "light": 1.0114505914522234,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1640,
+        "glare_fraction": 0.473780487804878,
+        "route": "reflective",
+        "xy_m": [
+          0.14375,
+          0.04075000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14367515120105212,
+        0.04082695963251214
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.07795637019440986,
+        "pass_case": true,
+        "predicted_m": [
+          0.14362678406996257,
+          0.04076582194950032
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 30,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4731954914926979,
+        "light": 1.0114505914522234,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1666,
+        "glare_fraction": 0.4765906362545018,
+        "route": "reflective",
+        "xy_m": [
+          0.14720768307322932,
+          0.06289945978391359
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14367515120105212,
+        0.04082695963251214
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.03823358662382718,
+        "pass_case": true,
+        "predicted_m": [
+          0.0930004168565342,
+          0.1275007120911562
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.03823358662382718,
+        "pass_case": true,
+        "predicted_m": [
+          0.0930004168565342,
+          0.1275007120911562
+        ],
+        "refused": false
+      },
+      "case": 31,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5808566263914465,
+        "light": 0.7077906969543328,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.5877453896490185,
+        "route": "reflective",
+        "xy_m": [
+          0.09300000000000001,
+          0.12750000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09300800654579122,
+        0.12753818479806542
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12774589421306004,
+        "pass_case": true,
+        "predicted_m": [
+          0.09303685476301209,
+          0.12766263074557466
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 31,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5808566263914465,
+        "light": 0.7077906969543328,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1675,
+        "glare_fraction": 0.5982089552238806,
+        "route": "reflective",
+        "xy_m": [
+          0.09427462686567165,
+          0.14839641791044778
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09300800654579122,
+        0.12753818479806542
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06287823759121823,
+        "pass_case": true,
+        "predicted_m": [
+          0.14525039215656071,
+          0.04700074371664925
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06287823759121823,
+        "pass_case": true,
+        "predicted_m": [
+          0.14525039215656071,
+          0.04700074371664925
+        ],
+        "refused": false
+      },
+      "case": 32,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.34563979495343067,
+        "light": 0.8230056501610645,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1678,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14525,
+          0.04700000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14530210628952459,
+        0.04696497611658477
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.015744796517682833,
+        "pass_case": true,
+        "predicted_m": [
+          0.14528908470155474,
+          0.04697382692808016
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 32,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.34563979495343067,
+        "light": 0.8230056501610645,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1652,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14872003631961261,
+          0.06914376513317194
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14530210628952459,
+        0.04696497611658477
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.049019457655455054,
+        "pass_case": true,
+        "predicted_m": [
+          0.10524485939353442,
+          0.13624433144537934
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.049019457655455054,
+        "pass_case": true,
+        "predicted_m": [
+          0.10524485939353442,
+          0.13624433144537934
+        ],
+        "refused": false
+      },
+      "case": 33,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4612174250954857,
+        "light": 0.7342613808271514,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1690,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10524437869822487,
+          0.13624349112426037
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10529213438885657,
+        0.13625729223417193
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11186141097679958,
+        "pass_case": true,
+        "predicted_m": [
+          0.10525541505685015,
+          0.13636295521691766
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 33,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4612174250954857,
+        "light": 0.7342613808271514,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1654,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10631801692865782,
+          0.1574044740024184
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10529213438885657,
+        0.13625729223417193
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.040929492723991046,
+        "pass_case": true,
+        "predicted_m": [
+          0.13399971751285192,
+          0.04549966652100197
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.040929492723991046,
+        "pass_case": true,
+        "predicted_m": [
+          0.13399971751285192,
+          0.04549966652100197
+        ],
+        "refused": false
+      },
+      "case": 34,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.364665695414936,
+        "light": 1.0063337717227951,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1621,
+        "glare_fraction": 0.3325107958050586,
+        "route": "reflective",
+        "xy_m": [
+          0.134,
+          0.04550000000000001
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1339689752585574,
+        0.04547264547040186
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.18002525655995943,
+        "pass_case": true,
+        "predicted_m": [
+          0.13381796763667375,
+          0.045374636332396634
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 34,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.364665695414936,
+        "light": 1.0063337717227951,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1700,
+        "glare_fraction": 0.3247058823529412,
+        "route": "reflective",
+        "xy_m": [
+          0.13725,
+          0.06725000000000003
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1339689752585574,
+        0.04547264547040186
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09726094549063377,
+        "pass_case": true,
+        "predicted_m": [
+          0.09957492974220677,
+          0.1306405496045478
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.09726094549063377,
+        "pass_case": true,
+        "predicted_m": [
+          0.09957492974220677,
+          0.1306405496045478
+        ],
+        "refused": false
+      },
+      "case": 35,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5655569210930195,
+        "light": 0.8060226515760236,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1682,
+        "glare_fraction": 0.5838287752675386,
+        "route": "reflective",
+        "xy_m": [
+          0.09957520808561239,
+          0.13064149821640908
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09965395329338224,
+        0.13069725030892923
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.028714520634814486,
+        "pass_case": true,
+        "predicted_m": [
+          0.09966034141501776,
+          0.1306692553880103
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 35,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5655569210930195,
+        "light": 0.8060226515760236,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1684,
+        "glare_fraction": 0.5956057007125891,
+        "route": "reflective",
+        "xy_m": [
+          0.10084649643705464,
+          0.15157333729216155
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09965395329338224,
+        0.13069725030892923
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09238181408964341,
+        "pass_case": true,
+        "predicted_m": [
+          0.13899972570114877,
+          0.03400057886029797
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.09238181408964341,
+        "pass_case": true,
+        "predicted_m": [
+          0.13899972570114877,
+          0.03400057886029797
+        ],
+        "refused": false
+      },
+      "case": 36,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5270813886542935,
+        "light": 0.9157184355117833,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1717,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.139,
+          0.03400000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13892393116281243,
+        0.03394776231428372
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.07007395815113586,
+        "pass_case": true,
+        "predicted_m": [
+          0.13890861183171033,
+          0.03401614124163383
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 36,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5270813886542935,
+        "light": 0.9157184355117833,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14264163217031342,
+          0.056034003548196355
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13892393116281243,
+        0.03394776231428372
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.13141984166184745,
+        "pass_case": true,
+        "predicted_m": [
+          0.09575032655132412,
+          0.1272502604658993
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.13141984166184745,
+        "pass_case": true,
+        "predicted_m": [
+          0.09575032655132412,
+          0.1272502604658993
+        ],
+        "refused": false
+      },
+      "case": 37,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5054670755626525,
+        "light": 1.098059742664358,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09575000000000002,
+          0.12725
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09581611488745576,
+        0.12736402807821254
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.19511783033914112,
+        "pass_case": true,
+        "predicted_m": [
+          0.09599636160757812,
+          0.12743874144784198
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 37,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5054670755626525,
+        "light": 1.098059742664358,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09725000000000002,
+          0.14825000000000002
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09581611488745576,
+        0.12736402807821254
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1631473143073273,
+        "pass_case": true,
+        "predicted_m": [
+          0.13925115401479352,
+          0.040256170941782285
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1631473143073273,
+        "pass_case": true,
+        "predicted_m": [
+          0.13925115401479352,
+          0.040256170941782285
+        ],
+        "refused": false
+      },
+      "case": 38,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.39066828099852047,
+        "light": 0.7484016783473063,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.34476641040804257,
+        "route": "reflective",
+        "xy_m": [
+          0.13925192193968064,
+          0.04025576581904201
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13913340117480308,
+        0.0403690926617474
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.13766313441360614,
+        "pass_case": true,
+        "predicted_m": [
+          0.1391727383181768,
+          0.04023716947300572
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 38,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.39066828099852047,
+        "light": 0.7484016783473063,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.34476641040804257,
+        "route": "reflective",
+        "xy_m": [
+          0.14275192193968064,
+          0.062255765819042005
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13913340117480308,
+        0.0403690926617474
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.018914579901032357,
+        "pass_case": true,
+        "predicted_m": [
+          0.09775079311810968,
+          0.13124326241711368
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.018914579901032357,
+        "pass_case": true,
+        "predicted_m": [
+          0.09775079311810968,
+          0.13124326241711368
+        ],
+        "refused": false
+      },
+      "case": 39,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.38945869380192105,
+        "light": 0.7920458930386308,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1731,
+        "glare_fraction": 0.3778162911611785,
+        "route": "reflective",
+        "xy_m": [
+          0.09775101097631429,
+          0.13124407856730216
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09773319787006438,
+        0.13123632205840127
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.15918187534386483,
+        "pass_case": true,
+        "predicted_m": [
+          0.09788496373128207,
+          0.13128434281231915
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 39,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.38945869380192105,
+        "light": 0.7920458930386308,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.3586371787208607,
+        "route": "reflective",
+        "xy_m": [
+          0.09904961147638974,
+          0.1521416616855948
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09773319787006438,
+        0.13123632205840127
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.007115414004115104,
+        "pass_case": true,
+        "predicted_m": [
+          0.13400000935190973,
+          0.04274950914829255
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.007115414004115104,
+        "pass_case": true,
+        "predicted_m": [
+          0.13400000935190973,
+          0.04274950914829255
+        ],
+        "refused": false
+      },
+      "case": 40,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5744634035116545,
+        "light": 0.7915767135244618,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1682,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.134,
+          0.042750000000000024
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13399390320412646,
+        0.042753162102672077
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.033666624130340585,
+        "pass_case": true,
+        "predicted_m": [
+          0.133964699372852,
+          0.04276991255995616
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 40,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5744634035116545,
+        "light": 0.7915767135244618,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1696,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13746196933962265,
+          0.06465182783018869
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13399390320412646,
+        0.042753162102672077
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.03586045002092388,
+        "pass_case": true,
+        "predicted_m": [
+          0.10499982196638671,
+          0.12399947363144861
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.03586045002092388,
+        "pass_case": true,
+        "predicted_m": [
+          0.10499982196638671,
+          0.12399947363144861
+        ],
+        "refused": false
+      },
+      "case": 41,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5106240001399958,
+        "light": 0.7952018537475981,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1625,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10500000000000001,
+          0.12400000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10503489560355246,
+        0.12399200289844116
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.21453594396851847,
+        "pass_case": true,
+        "predicted_m": [
+          0.10482753614081324,
+          0.12404702766074835
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 41,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5106240001399958,
+        "light": 0.7952018537475981,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1686,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10619661921708186,
+          0.1450913404507711
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10503489560355246,
+        0.12399200289844116
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.022352952817484256,
+        "pass_case": true,
+        "predicted_m": [
+          0.13600234302772599,
+          0.03225640187346328
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.022352952817484256,
+        "pass_case": true,
+        "predicted_m": [
+          0.13600234302772599,
+          0.03225640187346328
+        ],
+        "refused": false
+      },
+      "case": 42,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4841816351978268,
+        "light": 1.0742056962322684,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1703,
+        "glare_fraction": 0.4867880211391662,
+        "route": "reflective",
+        "xy_m": [
+          0.13600205519671169,
+          0.03225572519083971
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13599931530318615,
+        0.03227854882322553
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.03567103807871873,
+        "pass_case": true,
+        "predicted_m": [
+          0.13598697583092378,
+          0.03231201762036405
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 22.293355436179166,
+        "pass_case": false,
+        "predicted_m": [
+          0.1397537237399681,
+          0.054253491687625416
+        ],
+        "refused": false
+      },
+      "case": 42,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.4841816351978268,
+        "light": 1.0742056962322684,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.47368421052631576,
+        "route": "reflective",
+        "xy_m": [
+          0.13975192193968064,
+          0.05425576581904201
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13599931530318615,
+        0.03227854882322553
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1277419130183807,
+        "pass_case": true,
+        "predicted_m": [
+          0.09948965657492016,
+          0.13398569783841197
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1277419130183807,
+        "pass_case": true,
+        "predicted_m": [
+          0.09948965657492016,
+          0.13398569783841197
+        ],
+        "refused": false
+      },
+      "case": 43,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.38141067687770697,
+        "light": 1.0229987991066574,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1717,
+        "glare_fraction": 0.36633663366336633,
+        "route": "reflective",
+        "xy_m": [
+          0.09948980780430987,
+          0.1339863133372161
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09961739436836513,
+        0.13398467194007055
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11569137804773935,
+        "pass_case": true,
+        "predicted_m": [
+          0.09963769831622547,
+          0.13409856770230896
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 43,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.38141067687770697,
+        "light": 1.0229987991066574,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1676,
+        "glare_fraction": 0.3752983293556086,
+        "route": "reflective",
+        "xy_m": [
+          0.10073806682577567,
+          0.15499821002386635
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09961739436836513,
+        0.13398467194007055
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.041536297547440926,
+        "pass_case": true,
+        "predicted_m": [
+          0.13439343556347272,
+          0.03853207480958862
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.041536297547440926,
+        "pass_case": true,
+        "predicted_m": [
+          0.13439343556347272,
+          0.03853207480958862
+        ],
+        "refused": false
+      },
+      "case": 44,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.45609666036990226,
+        "light": 0.8694314492079683,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1679,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13439309112567002,
+          0.0385321620011912
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13435703139920355,
+        0.038552074830533925
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.10777068469121442,
+        "pass_case": true,
+        "predicted_m": [
+          0.13429192911680982,
+          0.03863795971457029
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 44,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.45609666036990226,
+        "light": 0.8694314492079683,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1679,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13789309112567003,
+          0.0605321620011912
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13435703139920355,
+        0.038552074830533925
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12616152899218683,
+        "pass_case": true,
+        "predicted_m": [
+          0.10331004848122756,
+          0.13235423052626646
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.12616152899218683,
+        "pass_case": true,
+        "predicted_m": [
+          0.10331004848122756,
+          0.13235423052626646
+        ],
+        "refused": false
+      },
+      "case": 45,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3565728252110289,
+        "light": 1.0936660845463866,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1685,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10331008902077153,
+          0.13235459940652822
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10320706189243792,
+        0.13242710366210622
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1179883330960495,
+        "pass_case": true,
+        "predicted_m": [
+          0.10310115151062703,
+          0.13247910594831996
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 45,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.3565728252110289,
+        "light": 1.0936660845463866,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1665,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10425375375375377,
+          0.15346996996997
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10320706189243792,
+        0.13242710366210622
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05889426835207794,
+        "pass_case": true,
+        "predicted_m": [
+          0.1386097263500159,
+          0.0366777099200045
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.05889426835207794,
+        "pass_case": true,
+        "predicted_m": [
+          0.1386097263500159,
+          0.0366777099200045
+        ],
+        "refused": false
+      },
+      "case": 46,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.39713721015847714,
+        "light": 1.0446690145411166,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1665,
+        "glare_fraction": 0.3783783783783784,
+        "route": "reflective",
+        "xy_m": [
+          0.1386102102102102,
+          0.0366771771771772
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1386366979494318,
+        0.03662535471329423
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08999641824540927,
+        "pass_case": true,
+        "predicted_m": [
+          0.13854854023804053,
+          0.036643453697223126
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 46,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.39713721015847714,
+        "light": 1.0446690145411166,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1677,
+        "glare_fraction": 0.37328562909958257,
+        "route": "reflective",
+        "xy_m": [
+          0.1422149672033393,
+          0.058649373881932046
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.1386366979494318,
+        0.03662535471329423
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09240977847531683,
+        "pass_case": true,
+        "predicted_m": [
+          0.09575006209203653,
+          0.12924982206927416
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.09240977847531683,
+        "pass_case": true,
+        "predicted_m": [
+          0.09575006209203653,
+          0.12924982206927416
+        ],
+        "refused": false
+      },
+      "case": 47,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4052071890600739,
+        "light": 0.8687526559337617,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.3996394230769231,
+        "route": "reflective",
+        "xy_m": [
+          0.09575000000000002,
+          0.12925000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09566292471817137,
+        0.12928058966966385
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.20647318238751944,
+        "pass_case": true,
+        "predicted_m": [
+          0.09554792592783518,
+          0.12945207276873325
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 47,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.4052071890600739,
+        "light": 0.8687526559337617,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.3996394230769231,
+        "route": "reflective",
+        "xy_m": [
+          0.09675000000000002,
+          0.15025000000000002
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09566292471817137,
+        0.12928058966966385
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.05714991030597777,
+        "pass_case": true,
+        "predicted_m": [
+          0.13653772099814776,
+          0.04884818614389998
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.05714991030597777,
+        "pass_case": true,
+        "predicted_m": [
+          0.13653772099814776,
+          0.04884818614389998
+        ],
+        "refused": false
+      },
+      "case": 48,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5625642582856942,
+        "light": 0.8772522980213828,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1696,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13653803066037737,
+          0.04884817216981135
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13649729027034943,
+        0.04888857758479627
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.041140196904850344,
+        "pass_case": true,
+        "predicted_m": [
+          0.13653137521038694,
+          0.048865539948979866
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 48,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5625642582856942,
+        "light": 0.8772522980213828,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1671,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13988569718731297,
+          0.0708073010173549
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13649729027034943,
+        0.04888857758479627
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1454574091445922,
+        "pass_case": true,
+        "predicted_m": [
+          0.10057529232369337,
+          0.12364153443835699
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1454574091445922,
+        "pass_case": true,
+        "predicted_m": [
+          0.10057529232369337,
+          0.12364153443835699
+        ],
+        "refused": false
+      },
+      "case": 49,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.555727447971587,
+        "light": 1.0997129873650908,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1682,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10057520808561239,
+          0.12364149821640907
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10070455437429787,
+        0.12370823661334834
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.00850191760181755,
+        "pass_case": true,
+        "predicted_m": [
+          0.10071195455973117,
+          0.12370405094034859
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 49,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.555727447971587,
+        "light": 1.0997129873650908,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1682,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10207520808561239,
+          0.14464149821640904
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10070455437429787,
+        0.12370823661334834
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.0807430415286722,
+        "pass_case": true,
+        "predicted_m": [
+          0.14650047756771772,
+          0.04900096247210367
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.0807430415286722,
+        "pass_case": true,
+        "predicted_m": [
+          0.14650047756771772,
+          0.04900096247210367
+        ],
+        "refused": false
+      },
+      "case": 50,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3749039998630568,
+        "light": 1.0394782937657223,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1717,
+        "glare_fraction": 0.33313919627256844,
+        "route": "reflective",
+        "xy_m": [
+          0.1465,
+          0.04900000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14656594760198652,
+        0.04895370664317068
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.22269846019663142,
+        "pass_case": true,
+        "predicted_m": [
+          0.14636732904152205,
+          0.04905443038224432
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 50,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3749039998630568,
+        "light": 1.0394782937657223,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1640,
+        "glare_fraction": 0.34146341463414637,
+        "route": "reflective",
+        "xy_m": [
+          0.14975,
+          0.07125000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14656594760198652,
+        0.04895370664317068
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.04796586981938631,
+        "pass_case": true,
+        "predicted_m": [
+          0.09975102700109288,
+          0.12599374341501862
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.04796586981938631,
+        "pass_case": true,
+        "predicted_m": [
+          0.09975102700109288,
+          0.12599374341501862
+        ],
+        "refused": false
+      },
+      "case": 51,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3458315579924883,
+        "light": 0.860416117019781,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1689,
+        "glare_fraction": 0.32918886915334516,
+        "route": "reflective",
+        "xy_m": [
+          0.09975103611604501,
+          0.12599407933688575
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09979897575631007,
+        0.12599246218878854
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.127741613025067,
+        "pass_case": true,
+        "predicted_m": [
+          0.09981263808251445,
+          0.12611947108824417
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 51,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3458315579924883,
+        "light": 0.860416117019781,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1665,
+        "glare_fraction": 0.30930930930930933,
+        "route": "reflective",
+        "xy_m": [
+          0.10111261261261262,
+          0.14703153153153156
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09979897575631007,
+        0.12599246218878854
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08379489968073019,
+        "pass_case": true,
+        "predicted_m": [
+          0.13825177363736216,
+          0.05025568665132241
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.08379489968073019,
+        "pass_case": true,
+        "predicted_m": [
+          0.13825177363736216,
+          0.05025568665132241
+        ],
+        "refused": false
+      },
+      "case": 52,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5416990625261138,
+        "light": 0.8060812232688608,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1643,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13825167376749847,
+          0.050255934266585534
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13830562366567684,
+        0.05019148571937425
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.15042861171135427,
+        "pass_case": true,
+        "predicted_m": [
+          0.13817540399473702,
+          0.05026679577528799
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 52,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5416990625261138,
+        "light": 0.8060812232688608,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1682,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.1415,
+          0.07225000000000002
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13830562366567684,
+        0.05019148571937425
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.09494430560073941,
+        "pass_case": true,
+        "predicted_m": [
+          0.09942644985111948,
+          0.12884567806028688
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.09494430560073941,
+        "pass_case": true,
+        "predicted_m": [
+          0.09942644985111948,
+          0.12884567806028688
+        ],
+        "refused": false
+      },
+      "case": 53,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5987641261630328,
+        "light": 1.0829270563438693,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1684,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.0994266627078385,
+          0.12884649643705468
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09937011714274802,
+        0.1289221048038623
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.10767474796707828,
+        "pass_case": true,
+        "predicted_m": [
+          0.09941604767163487,
+          0.12901949185570158
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 53,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5987641261630328,
+        "light": 1.0829270563438693,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.10064247471743012,
+          0.14991879833432484
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09937011714274802,
+        0.1289221048038623
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.024848051756380374,
+        "pass_case": true,
+        "predicted_m": [
+          0.14079865867836444,
+          0.04460380568990736
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.024848051756380374,
+        "pass_case": true,
+        "predicted_m": [
+          0.14079865867836444,
+          0.04460380568990736
+        ],
+        "refused": false
+      },
+      "case": 54,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.41011111288353236,
+        "light": 0.7619187301096256,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.36778846153846156,
+        "route": "reflective",
+        "xy_m": [
+          0.14079927884615384,
+          0.0446033653846154
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14078075652767866,
+        0.04458657378122285
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11354847920413609,
+        "pass_case": true,
+        "predicted_m": [
+          0.14077873193344392,
+          0.04470010420951305
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 54,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.41011111288353236,
+        "light": 0.7619187301096256,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.3707865168539326,
+        "route": "reflective",
+        "xy_m": [
+          0.14425192193968064,
+          0.06675576581904201
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14078075652767866,
+        0.04458657378122285
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.14518206600875638,
+        "pass_case": true,
+        "predicted_m": [
+          0.10650244879710022,
+          0.1309760865888404
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.14518206600875638,
+        "pass_case": true,
+        "predicted_m": [
+          0.10650244879710022,
+          0.1309760865888404
+        ],
+        "refused": false
+      },
+      "case": 55,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5319534013023473,
+        "light": 0.9168780805497098,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1701,
+        "glare_fraction": 0.5361552028218695,
+        "route": "reflective",
+        "xy_m": [
+          0.10650235155790713,
+          0.1309758965314521
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10656193110956823,
+        0.1311085240714276
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.056029766156645705,
+        "pass_case": true,
+        "predicted_m": [
+          0.10654723989463671,
+          0.13116259349808818
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 55,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5319534013023473,
+        "light": 0.9168780805497098,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1690,
+        "glare_fraction": 0.5248520710059171,
+        "route": "reflective",
+        "xy_m": [
+          0.10774437869822487,
+          0.15224349112426036
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10656193110956823,
+        0.1311085240714276
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.04999642836314579,
+        "pass_case": true,
+        "predicted_m": [
+          0.13375186781958756,
+          0.041755375220211506
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.04999642836314579,
+        "pass_case": true,
+        "predicted_m": [
+          0.13375186781958756,
+          0.041755375220211506
+        ],
+        "refused": false
+      },
+      "case": 56,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5602343708530371,
+        "light": 0.9011401531678054,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1643,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13375167376749847,
+          0.04175593426658553
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13380031382070479,
+        0.0417677294836384
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.10816885449849187,
+        "pass_case": true,
+        "predicted_m": [
+          0.13369278260329656,
+          0.04177945715886502
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 56,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.5602343708530371,
+        "light": 0.9011401531678054,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1657,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13721363910681955,
+          0.06365540132770069
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13380031382070479,
+        0.0417677294836384
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.06240266246328834,
+        "pass_case": true,
+        "predicted_m": [
+          0.0951416624042272,
+          0.1364499783324798
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.06240266246328834,
+        "pass_case": true,
+        "predicted_m": [
+          0.0951416624042272,
+          0.1364499783324798
+        ],
+        "refused": false
+      },
+      "case": 57,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3801727394647953,
+        "light": 0.7320445860962347,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09514166168559475,
+          0.1364503885236103
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09520405819115277,
+        0.1364509046458423
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12386563859341902,
+        "pass_case": true,
+        "predicted_m": [
+          0.09518160362634792,
+          0.136572717982319
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 57,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.3801727394647953,
+        "light": 0.7320445860962347,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1680,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09620476190476192,
+          0.15735416666666668
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09520405819115277,
+        0.1364509046458423
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.11029864218289137,
+        "pass_case": true,
+        "predicted_m": [
+          0.14125129151483753,
+          0.04375623050887174
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.11029864218289137,
+        "pass_case": true,
+        "predicted_m": [
+          0.14125129151483753,
+          0.04375623050887174
+        ],
+        "refused": false
+      },
+      "case": 58,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.36236938576572353,
+        "light": 0.7940815580003725,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.319337670017741,
+        "route": "reflective",
+        "xy_m": [
+          0.14125192193968064,
+          0.04375576581904201
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14133049149030041,
+        0.043679463625685894
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.0790374897448382,
+        "pass_case": true,
+        "predicted_m": [
+          0.14125179898638424,
+          0.043686840251782405
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 58,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.36236938576572353,
+        "light": 0.7940815580003725,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.319337670017741,
+        "route": "reflective",
+        "xy_m": [
+          0.14475192193968064,
+          0.06575576581904201
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14133049149030041,
+        0.043679463625685894
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.13121499918313104,
+        "pass_case": true,
+        "predicted_m": [
+          0.10555619644448097,
+          0.12635362685518822
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.13121499918313104,
+        "pass_case": true,
+        "predicted_m": [
+          0.10555619644448097,
+          0.12635362685518822
+        ],
+        "refused": false
+      },
+      "case": 59,
+      "cell": "original",
+      "condition": {
+        "clutter": false,
+        "glare": 0.49723300778966784,
+        "light": 0.9378076614133766,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1680,
+        "glare_fraction": 0.48392857142857143,
+        "route": "reflective",
+        "xy_m": [
+          0.10555654761904763,
+          0.12635416666666668
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10546402239781213,
+        0.12644701486904075
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1165885545249131,
+        "pass_case": true,
+        "predicted_m": [
+          0.10538752109427879,
+          0.12653499464855802
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 59,
+      "cell": "moved",
+      "condition": {
+        "clutter": false,
+        "glare": 0.49723300778966784,
+        "light": 0.9378076614133766,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1686,
+        "glare_fraction": 0.50355871886121,
+        "route": "reflective",
+        "xy_m": [
+          0.10669661921708186,
+          0.1475913404507711
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.10546402239781213,
+        0.12644701486904075
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1180008418962772,
+        "pass_case": true,
+        "predicted_m": [
+          0.13875115235115962,
+          0.04175610157146618
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.1180008418962772,
+        "pass_case": true,
+        "predicted_m": [
+          0.13875115235115962,
+          0.04175610157146618
+        ],
+        "refused": false
+      },
+      "case": 60,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5823706895888353,
+        "light": 0.9091130862127836,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.13875192193968064,
+          0.041755765819042
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13886914881470222,
+        0.04175711807511572
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1571999265616965,
+        "pass_case": true,
+        "predicted_m": [
+          0.13871208513636332,
+          0.0417505745395532
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 60,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5823706895888353,
+        "light": 0.9091130862127836,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1691,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.14225192193968064,
+          0.063755765819042
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.13886914881470222,
+        0.04175711807511572
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.016363004515797735,
+        "pass_case": true,
+        "predicted_m": [
+          0.09585925948675411,
+          0.1330430440475163
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.016363004515797735,
+        "pass_case": true,
+        "predicted_m": [
+          0.09585925948675411,
+          0.1330430440475163
+        ],
+        "refused": false
+      },
+      "case": 61,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.43686217863363874,
+        "light": 0.7954743810463384,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1672,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09585944976076557,
+          0.13304366028708137
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09585962879192951,
+        0.13302668521105182
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.037112374729430894,
+        "pass_case": true,
+        "predicted_m": [
+          0.09583702486050466,
+          0.13305611972552375
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 61,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.43686217863363874,
+        "light": 0.7954743810463384,
+        "reflective": false
+      },
+      "observation": {
+        "cloud_points": 1673,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.0969503885236103,
+          0.15385833831440526
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.09585962879192951,
+        0.13302668521105182
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.12803061410629638,
+        "pass_case": true,
+        "predicted_m": [
+          0.1424604742476141,
+          0.03591467460777102
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.12803061410629638,
+        "pass_case": true,
+        "predicted_m": [
+          0.1424604742476141,
+          0.03591467460777102
+        ],
+        "refused": false
+      },
+      "case": 62,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5330034129518886,
+        "light": 0.8264708785087416,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.5425342058298632,
+        "route": "reflective",
+        "xy_m": [
+          0.14246103509815586,
+          0.035914336704342666
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14240366312143962,
+        0.03579993867577401
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.1398272412721681,
+        "pass_case": true,
+        "predicted_m": [
+          0.14230191686973068,
+          0.03589585195777898
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 62,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5330034129518886,
+        "light": 0.8264708785087416,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1669,
+        "glare_fraction": 0.5398442180946674,
+        "route": "reflective",
+        "xy_m": [
+          0.146,
+          0.058000000000000024
+        ]
+      },
+      "stage": "pick",
+      "truth_m": [
+        0.14240366312143962,
+        0.03579993867577401
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08561698428629506,
+        "pass_case": true,
+        "predicted_m": [
+          0.09400010866009943,
+          0.1295002004920502
+        ],
+        "refused": false
+      },
+      "before": {
+        "error_mm": 0.08561698428629506,
+        "pass_case": true,
+        "predicted_m": [
+          0.09400010866009943,
+          0.1295002004920502
+        ],
+        "refused": false
+      },
+      "case": 63,
+      "cell": "original",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5989460409208756,
+        "light": 1.099381776341777,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.6127305175490779,
+        "route": "reflective",
+        "xy_m": [
+          0.09400000000000001,
+          0.12950000000000003
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0940156036029042,
+        0.1294159973166602
+      ]
+    },
+    {
+      "after": {
+        "error_mm": 0.08447102729338604,
+        "pass_case": true,
+        "predicted_m": [
+          0.09405408806026591,
+          0.1294911924028931
+        ],
+        "refused": false
+      },
+      "before": {
+        "pass_case": false,
+        "reason": "number out of bounds",
+        "refused": true
+      },
+      "case": 63,
+      "cell": "moved",
+      "condition": {
+        "clutter": true,
+        "glare": 0.5989460409208756,
+        "light": 1.099381776341777,
+        "reflective": true
+      },
+      "observation": {
+        "cloud_points": 1664,
+        "glare_fraction": 0.6256009615384616,
+        "route": "reflective",
+        "xy_m": [
+          0.09525000000000002,
+          0.15025000000000002
+        ]
+      },
+      "stage": "place",
+      "truth_m": [
+        0.0940156036029042,
+        0.1294159973166602
+      ]
+    }
+  ]
+}

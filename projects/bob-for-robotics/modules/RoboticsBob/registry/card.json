@@ -1,0 +1,9 @@
+{
+  "engineering_version": "3.0.0-alpha.1",
+  "enterprise_registry": "registry/enterprise.json",
+  "id": "roboticsbob",
+  "live_approved": false,
+  "owner": "Simulation lead or independent robotics engineer",
+  "status": "experimental",
+  "version": "3.1.0-alpha.1"
+}

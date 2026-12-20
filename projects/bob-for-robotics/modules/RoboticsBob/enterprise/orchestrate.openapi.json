@@ -1,0 +1,312 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "RoboticsBob simulation review",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8765"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "reviewToken": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "reviewToken": []
+    }
+  ],
+  "paths": {
+    "/v1/review/maintenance": {
+      "get": {
+        "operationId": "review_maintenance_simulation",
+        "description": "Read maintenance offline counters and exceptions. Never authorizes field action.",
+        "responses": {
+          "200": {
+            "description": "Read-only simulation review",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "workflow",
+                    "revision",
+                    "simulation",
+                    "physical_authorized",
+                    "issues",
+                    "attempted",
+                    "completed",
+                    "verified",
+                    "interventions",
+                    "failures",
+                    "recovered",
+                    "cost_per_verified_usd"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "workflow": {
+                      "type": "string",
+                      "enum": [
+                        "maintenance"
+                      ]
+                    },
+                    "revision": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "simulation": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "physical_authorized": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "issues": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "attempted": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "completed": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "verified": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "interventions": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "failures": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "recovered": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "cost_per_verified_usd": {
+                      "type": "number",
+                      "minimum": 0,
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Review credential denied"
+          }
+        }
+      }
+    },
+    "/v1/review/warehouse": {
+      "get": {
+        "operationId": "review_warehouse_simulation",
+        "description": "Read warehouse offline counters and exceptions. Never authorizes field action.",
+        "responses": {
+          "200": {
+            "description": "Read-only simulation review",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "workflow",
+                    "revision",
+                    "simulation",
+                    "physical_authorized",
+                    "issues",
+                    "attempted",
+                    "completed",
+                    "verified",
+                    "interventions",
+                    "failures",
+                    "recovered",
+                    "cost_per_verified_usd"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "workflow": {
+                      "type": "string",
+                      "enum": [
+                        "warehouse"
+                      ]
+                    },
+                    "revision": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "simulation": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "physical_authorized": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "issues": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "attempted": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "completed": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "verified": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "interventions": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "failures": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "recovered": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "cost_per_verified_usd": {
+                      "type": "number",
+                      "minimum": 0,
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Review credential denied"
+          }
+        }
+      }
+    },
+    "/v1/review/assembly": {
+      "get": {
+        "operationId": "review_assembly_simulation",
+        "description": "Read assembly offline counters and exceptions. Never authorizes field action.",
+        "responses": {
+          "200": {
+            "description": "Read-only simulation review",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "workflow",
+                    "revision",
+                    "simulation",
+                    "physical_authorized",
+                    "issues",
+                    "attempted",
+                    "completed",
+                    "verified",
+                    "interventions",
+                    "failures",
+                    "recovered",
+                    "cost_per_verified_usd"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "workflow": {
+                      "type": "string",
+                      "enum": [
+                        "assembly"
+                      ]
+                    },
+                    "revision": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "simulation": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "physical_authorized": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "issues": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "attempted": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "completed": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "verified": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "interventions": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "failures": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "recovered": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "cost_per_verified_usd": {
+                      "type": "number",
+                      "minimum": 0,
+                      "nullable": true
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Review credential denied"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "done": [
+    "spec",
+    "mechanical",
+    "simulation",
+    "controls",
+    "vision",
+    "training",
+    "qualification",
+    "bundle",
+    "operation",
+    "analysis"
+  ],
+  "extra_sha256": null,
+  "gates": {
+    "fabrication": "HOLD",
+    "hil": "BLOCKED",
+    "installed_bob": "UNOBSERVED",
+    "physical": "BLOCKED",
+    "production": "HOLD"
+  },
+  "head": "970f1315ec3f12db8fb620937f41e3eac7a1f7183d8ea5a9f49b59f91ec8cd15",
+  "parent": null,
+  "plan": {
+    "acceptance": {
+      "maximum_final_error_mm": 3,
+      "peak_cube_lift_min_mm": 24,
+      "physical_acceptance": "requires independent evidence outside this workflow",
+      "policy_max_xy_error_mm": 0.5,
+      "unplanned_contacts": 0
+    },
+    "architecture_comparison": "Planar SCARA vs XYZ gantry",
+    "assumed": [
+      "cube_mm",
+      "link1_mm",
+      "link2_mm"
+    ],
+    "family": "arm",
+    "hardware_targets": {
+      "compute": "CPU workstation for simulation and host monitoring",
+      "drive": "two geared yaw stages, counterbalanced vertical module and parallel gripper",
+      "monitor": "Uno R3 telemetry only",
+      "motion_controller": "site-selected independent CANopen controller, unqualified",
+      "sensing": "fixed overhead RGB-D and four independent position channels"
+    },
+    "needs": "payload, reach, workpiece",
+    "physical": "BLOCKED",
+    "pick_mm": [
+      140,
+      40
+    ],
+    "place_mm": [
+      100,
+      130
+    ],
+    "risks": {
+      "alignment": "one cube size and aligned yaw, no clutter",
+      "floor_clearance": "verify fitted deflection, joint compliance, mass and tolerance stack",
+      "pinch_or_drop": "protective measures and retained load require site validation",
+      "power": "nominal allocation only, verify transient and stall current separately"
+    },
+    "scope": "SIMULATION_ONLY",
+    "skill": "robotics-design",
+    "spec": {
+      "cube_mm": 20,
+      "link1_mm": 120,
+      "link2_mm": 100,
+      "name": "PicoSCARA",
+      "payload_g": 10
+    },
+    "task": "aligned cube, fixed table and overhead camera",
+    "tradeoffs": [
+      "Two rotary axes reduce rail length but couple XY motion and tool yaw. Gantry gives constant yaw at the cost of rails.",
+      "Use a regulated bench supply for this prototype. No battery or untethered operation qualified."
+    ]
+  },
+  "project": "8e18b672cc2df21b93fdb50a4cdfa8fa10d2bd81d1f47b7603c6835143865784",
+  "records": {
+    "analysis": {
+      "artifacts": {
+        "comparison.json": "99ee780ddeba7680e08bbeae4b27e24334f1f0f975f8e218597ca02a22dafdd8",
+        "metrics.prom": "21e3b509fe6836568663aa95894efc8d3883587e3b711f64b63243356fb46f5d",
+        "monitor-loopback.json": "15cf1fd12c02623972414eddc3d573f9d6ca53d5097047e12dfc5b46a79a5915",
+        "monitor.json": "83bd88af18c3210d773548f89df07492353b77858c2901ff69c009122cbc9b10",
+        "stage.json": "99ee780ddeba7680e08bbeae4b27e24334f1f0f975f8e218597ca02a22dafdd8"
+      },
+      "previous": "229346fdb42dac67be27d41ec4f932f0d8b0117580cd2cd9f760679d91606558",
+      "skill": "robotics-operations",
+      "stage": "analysis"
+    },
+    "bundle": {
+      "artifacts": {
+        "acceptance.json": "f2803f1333e3806725fba61518d43937d12a985e1bbb205f8270f2ad6ecedd1c",
+        "candidate.json": "99d47ff075043ea8ebf5b8a1b926a93266079e8c3d480b8557135155081b6b31",
+        "monitor.json": "701294fb832a2bb34ae4c4d928d3b5399ae487972b2c43884e0dd690405b9451",
+        "pick.onnx": "a82d57eb8dfec79de4eb0edfe91a0640338e264a7b64252682d1f2cb3cb0188d",
+        "picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "place.onnx": "fecb4c12b3998003e04a2a6b50014de0b7b3dc17aaa7bd296df89a08c9158511",
+        "policy.json": "549263e2c7cb31e38831f95d2a4d36bba189e0147ed8fd3eb296f17665e938d2",
+        "portable.json": "685efc6c804b16054c4e580fa8eb532a2149bc0773458eccad0d9116ef803860",
+        "requirements.json": "e3c2c82d1e78ddce4fe50f2ee2ed4705b351e6783af35d8533f99db04bdbe4b3",
+        "scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5"
+      },
+      "previous": "f456d8d92a82063abd49434ba33d9b7a193cb93ebb98482f2581e3d13a302d5a",
+      "skill": "robotics-lifecycle",
+      "stage": "bundle"
+    },
+    "controls": {
+      "artifacts": {
+        "ACCEPTANCE.md": "7ad07e2cfb4dc325d971d242ad5d8ef6b6b553e329d9e14729a236f16ead9f06",
+        "board-test.json": "d085f618600496c0779c75c19d31d7932ba3550a17ade93ff358882879254162",
+        "fixture.txt": "19cbceeb8fed8daf915c545eefe2ba59f052d2508eed8218b17dd03462e50e07",
+        "harness.csv": "82c08a1c2a096c2c9a5ac091f3a4e1bb5b0664b9df5d00859cf0a841a0d39175",
+        "host/Arduino.h": "ebd5e940a4be894d302822139e66b4204545324ce968419251f35f68455efba7",
+        "host/regression.cpp": "a5cffa470f15607f50696234473f4b7f6b211605cfeccc07af6f6219b5d94337",
+        "monitor-test.json": "793800e9f9a26f5523a53d88536ddaa53b019410ede7594fc851e76e29077882",
+        "monitor.json": "701294fb832a2bb34ae4c4d928d3b5399ae487972b2c43884e0dd690405b9451",
+        "monitor.kicad_pcb": "1bcbc92312fe618f5d37e479ea145f84d542082e38b6ba7959ea951f050a51b0",
+        "monitor/monitor.ino": "3708413b10ebf48ed3fea9bc27132a1985caebde0bf4922415849cdde31d9086",
+        "ros_ws/src/picoscara_mock/CMakeLists.txt": "9ad2f3ab95737d999c0dc296b9c5fb1e1047b85f416dd98e2d4bbd46ec11f1c9",
+        "ros_ws/src/picoscara_mock/config/controllers.yaml": "157a0afb3b6c5623db92ec25ae04eaf4cb20207a168aefb881a9777b55c696f8",
+        "ros_ws/src/picoscara_mock/config/model.sha256": "0d4257d71270f0e49f443f4d60eb4d8447e198ed9ba494188740e847b33cff28",
+        "ros_ws/src/picoscara_mock/config/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "ros_ws/src/picoscara_mock/launch/mock.launch.py": "8d744a6377dd47f100af13d7fb39ee474c8cb00f9714a9eb77b9466e2dc9c656",
+        "ros_ws/src/picoscara_mock/package.xml": "9df58d8fb45228155a190766898aa81ddf203fcd11b2988e7d2e0f78f49f9b45",
+        "ros_ws/src/picoscara_mock/scripts/observe.py": "6f5850d66ff82063bd473cbaf172e725a7a0d657bd410a157a355c18563f79e1",
+        "simulated-adc.json": "9c169125065083c9fb21bcf421134e139e791aebe782d58c312593e4d1cdc228",
+        "stage.json": "fe804aa4756aaa36cc57acb014b62fa539e4622fe93b46d3ac147d9e73f7d129",
+        "wiring.svg": "499b59b40235d1be4a1e93c31cbd576dc80a107d0f1226ce13961f57d330d8ec"
+      },
+      "previous": "75bfd7a49b34c932db17ca28b203b6ed4015e86995d3fed25a9470482970ea95",
+      "skill": "robotics-hardware",
+      "stage": "controls"
+    },
+    "mechanical": {
+      "artifacts": {
+        "FABRICATION.md": "7e8a07b0eb547463266f6b8c4db1f18ffdb563d4cb513bc0e5817c0e676bd85e",
+        "PicoSCARA.scad": "98aee62616ff52dd5f8b8d5b80e69489b8bd88abffac4cb26409ea425efcee66",
+        "assembly.step": "a4c0da04225a1401ac507c7ab488bd6d612e246e63753c42fb2f219f9d735126",
+        "assembly.stl": "c465c7301eab4f6a2abb3b0596fb1848c96900e5d0605ded0937b6fe9d181a95",
+        "assessment.json": "7ef16d6ef3783b63d1c647f6bcf0375b48fa13e61d64e6c6f43c0e44e983c19a",
+        "bill-of-materials.csv": "d770de825fdc0f54a00d8a5499796d4ae542eaec08848708f4ba3738749e682b",
+        "drawing.svg": "c198c096104a4e139d455462079ae90d4e3c7bb9d1566fd1c0131219e026d61e",
+        "parts/column.step": "aa9fd5f15611906984d24bb917db57224e07ef5978237abeadf2fd9634acf704",
+        "parts/column.stl": "7ea3f748696635d093bd9cca52f1c880b29e4e03b5c6e553d676e9ab85cc36ef",
+        "parts/finger.step": "8697d2b2fd1b9fcc69ba615b8d29b3e5f9e92228acea00fe01c2e2a266619aae",
+        "parts/finger.stl": "2da9c09d75997a483c993865b4490bc3c1e99d9ce85a9d5812ce45b09ef91052",
+        "parts/foot.step": "8df24c528d3c268a6ba3bb0544a894094b93bf30c875b4519e4bbf98a2ae73d9",
+        "parts/foot.stl": "b5fe23f56ef8812d5203a228a2934b7f6df832d79b1a0bf1ce545ebeb0131663",
+        "parts/forearm.step": "bcee0c9b961a42ac8a6464497bcfcde52444aad762f3a8ede61ecacda8767bf4",
+        "parts/forearm.stl": "e53fa7a7f660548d7247ff5ab8b9837fcdb808556bbca2c2834b74dfbd0c7b9e",
+        "parts/upper.step": "b75107d2892e39331ec991fe0ecc575e6748b4beda48572923760579f52d431a",
+        "parts/upper.stl": "8fc19f9cc00b353a334188b169f2d6f9fa46f4fd7549f7e3034915619b993fc5",
+        "stage.json": "7ef16d6ef3783b63d1c647f6bcf0375b48fa13e61d64e6c6f43c0e44e983c19a"
+      },
+      "previous": "fd27d5359f862e1f2f512a8fb7087ea5f15b2e4708ce4d62a10e091a5f4e31e8",
+      "skill": "robotics-design",
+      "stage": "mechanical"
+    },
+    "operation": {
+      "artifacts": {
+        "picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "plan.json": "b7f51349c0bd5f8f8fefe9922c242c1ec9cbdd7dd4f97a08910fac594c778d63",
+        "policy-result.json": "4d573126cced0cfc2cec0297ddd4b6fdd7b2dee7ba417fe0da596d5f8910d868",
+        "replay.html": "4a1b3441c15a205beb177a92640e74d3c2548c1287b85665cf382e4ac4bab517",
+        "result.json": "40e95bc58097b3b09cd980b921c6d44373d5072ba789cd5fef2fcfff26ee0bea",
+        "scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5",
+        "stage.json": "4d573126cced0cfc2cec0297ddd4b6fdd7b2dee7ba417fe0da596d5f8910d868",
+        "telemetry.csv": "43c41ad49cefe071d983e94f47afc75e571710b714cdeab41bf70e8313099a9d"
+      },
+      "previous": "ab614acae513f8c51358899e29f4367a5cdec5d1a13c60ec484bbb498e4d338d",
+      "skill": "robotics-lifecycle",
+      "stage": "operation"
+    },
+    "qualification": {
+      "artifacts": {
+        "acceptance.json": "f2803f1333e3806725fba61518d43937d12a985e1bbb205f8270f2ad6ecedd1c",
+        "encoder/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "encoder/plan.json": "56877af104d226e2cc66ab8642130a40f04a2f5d8cff7b07f2e0154828484253",
+        "encoder/replay.html": "3834bec5c5b2e0dbeaa9c27e761096fde5ac1f5cef21eaa652654a5a2bad22ef",
+        "encoder/result.json": "865fa8546d2161b41920c09a0710af66fc646dae7a30ec852a4c8529f564aaae",
+        "encoder/scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5",
+        "encoder/telemetry.csv": "fd9c1abfa2473d3a1ea74999a2f3b8949f62e16e1e86f66087bd0f7298cbba5b",
+        "generalization-1/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "generalization-1/plan.json": "482b7b1f54eae45823e32cc24fccd1abd3907394f4e6a7a5088298064d96e737",
+        "generalization-1/policy-result.json": "67be376d6aaf2a1283a37109f7eed1882d57dbf5df682f32c707911cc916cc0b",
+        "generalization-1/replay.html": "fafd63ecd84fb532f3a7d83e1ff912073ccf1b20e5c526123f51b3a6cbdd0f26",
+        "generalization-1/result.json": "1d8f1b4c8df14552d21c10fea83320c618ab7aaecde9fd0012feef2407780f6d",
+        "generalization-1/scene.xml": "b38d2f4265393a20e263735f5533851f59a6ab09d23d89983f2b1f59d9143e34",
+        "generalization-1/telemetry.csv": "b3588d7a43c4274ef06412834ae94508f118ff514f23195bf29bf3f9c0095d63",
+        "generalization-2/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "generalization-2/plan.json": "813030f198146034cc2545647f51f548d9fb04d2374aae08670443b1c03f5b5d",
+        "generalization-2/policy-result.json": "a976af92c1b89961cda22a738b07eb05de8bd2bb26d4372adb7fa19d8bb0fd36",
+        "generalization-2/replay.html": "e9e3a515bbaab48c4fe7e6f2c336b2b60a434b9cd91a9190f441edc2d68e399d",
+        "generalization-2/result.json": "107d2bbf1ee4f9b1aacd5d2c40d79bf84ce3c85e4b725acb9efc6264520b4d68",
+        "generalization-2/scene.xml": "46677c8a35ed0f01604c0cc03faecb08c6b7e490cc09f245266d2a649e05875a",
+        "generalization-2/telemetry.csv": "76d7acbc2e2e7a6c5e06e6d78222a21d265c5cd61c61a4f9d080a47672dab647",
+        "jam/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "jam/plan.json": "92148314cf2366ea75c2cec476c0c3532fdbf883707ee6f43e383e8fb67ff9f3",
+        "jam/replay.html": "0092c4e05bb9fabe6052d56d5751616dcb33c7d31a2276d85fdeeb1dddf1bea5",
+        "jam/result.json": "ca6887de72f13114d4e70967599efa4ee1c442a9881dc44b442cc7a6f912b64b",
+        "jam/scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5",
+        "jam/telemetry.csv": "f6d1b03c744ddb5f7df949e8105ecd05190cd53ccc6d5941dcc34d6a401e3ca7",
+        "obstacle/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "obstacle/plan.json": "7edb76b952ff863fe0e7d51861461e7b98b5fe862ca77da1c009cb490d563a20",
+        "obstacle/replay.html": "b0a9fdb644b5a89226fd5f0aca12efbe879cc34ddf4990608b860fe9e94fe31f",
+        "obstacle/result.json": "8cdfed898aca3cd9ed1b8c5a55411e964d91ff7b67b79cf7690fa41ca14ef450",
+        "obstacle/scene.xml": "ab971e91afce84feac42bed854e250b06af98917bf21e3e9848e959edf7d5c76",
+        "obstacle/telemetry.csv": "91714e5b34d4e6fc9eaf436d80a415afc3cf2bc0e862ed2fd2242daf6d463130",
+        "stage.json": "f2803f1333e3806725fba61518d43937d12a985e1bbb205f8270f2ad6ecedd1c",
+        "stop/picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "stop/plan.json": "460e95d78194468c71275b73c89919fe7081528a2c9d43b633364a27a6f4acd3",
+        "stop/replay.html": "68ef0ce06c55ce9d882941a58b8907268556897e327589c98b792348f3c789a0",
+        "stop/result.json": "c8c816c54b15415b5f1c41cfaf076d57dc46dc13a55426093173db7b25f6c9db",
+        "stop/scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5",
+        "stop/telemetry.csv": "c865ccfa1a005f935c2a733aefd27223f9ffa736514be3c12d9eda5650705bd4"
+      },
+      "previous": "8a3cfb8d9df2ec96c194fe526b231099a5b64cdbda4e52a3ea6d5df1e3627396",
+      "skill": "robotics-policy",
+      "stage": "qualification"
+    },
+    "simulation": {
+      "artifacts": {
+        "picoscara.urdf": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+        "plan.json": "2d4b068fd03d615a8f1d0c155bd17508afc05883479871e9d26f5631b630e371",
+        "replay.html": "4dc667737864062bacd36d148117ff59f3b11e635ea62e7b69499cdec6b9d9d9",
+        "result.json": "62ed7dde92ec76ffee4d8f690aa3f1c4ffed96c50ad63ae2c6fa313de737c3e5",
+        "scene.xml": "d74720e87b4df0dc26068d31fe88f41b4317b5eec730a4c9d6db0fce9e30ffb5",
+        "stage.json": "957d4fb6037c9f2f27397d8e8225defa13514df451ac49cb6fc4ac2ff119b4b9",
+        "telemetry.csv": "e69251f523c4dd772fbaefa9fd4af7a19a2e2113f92abdc3b0a8f59f472cb44b"
+      },
+      "previous": "b111a1acd9555cfb256703c33e6d2ce4c0d62b0cd9bec8a944b4347bac9a51f7",
+      "skill": "robotics-simulation",
+      "stage": "simulation"
+    },
+    "spec": {
+      "artifacts": {
+        "architecture.mmd": "b4b949bb07f164bb47a9dc515dbda66348dfaecdecc43cf010cf11cf8d494d1f",
+        "power.json": "b3870c4f7f0435b67b9cdfdd78ff18e8ce9f77fe6b2f6378ff6e8b4041f8fb83",
+        "requirements.json": "e3c2c82d1e78ddce4fe50f2ee2ed4705b351e6783af35d8533f99db04bdbe4b3",
+        "spec.schema.json": "d731fb0316e9d45240d0750926ebe0908bf0e43bf28011500f0d7e89754b7419",
+        "stage.json": "8e21b92896dfe3453f99d540837bece09e9a2f79c9e88374749de620a71278c5"
+      },
+      "previous": "8e18b672cc2df21b93fdb50a4cdfa8fa10d2bd81d1f47b7603c6835143865784",
+      "skill": "robotics-lifecycle",
+      "stage": "spec"
+    },
+    "training": {
+      "artifacts": {
+        "demonstrations.json": "3eec24339ab05cf05bd83cb707fe43296249ca68130b3c1db7fbf93c4df7f8dd",
+        "evaluation.json": "5832d0b43b040aac70a907ec6a37482b8a518acee4b3bea971a5a577cdb3b8d7",
+        "held-out.json": "ccda59bd257634ef084c8bd001a63149d171ef991d38ddb4480e65395d29019c",
+        "pick.onnx": "a82d57eb8dfec79de4eb0edfe91a0640338e264a7b64252682d1f2cb3cb0188d",
+        "place.onnx": "fecb4c12b3998003e04a2a6b50014de0b7b3dc17aaa7bd296df89a08c9158511",
+        "policy.json": "549263e2c7cb31e38831f95d2a4d36bba189e0147ed8fd3eb296f17665e938d2",
+        "portable.json": "685efc6c804b16054c4e580fa8eb532a2149bc0773458eccad0d9116ef803860",
+        "stage.json": "51369abc6534c8c49b608449e24b3a4e0ff3434e76963c34b9a31addffe287ba"
+      },
+      "previous": "3e9773ea5bb8c27ed0f9d6e5faa041f58515eeb30fc9c2c8a93ff3c387cea726",
+      "skill": "robotics-policy",
+      "stage": "training"
+    },
+    "vision": {
+      "artifacts": {
+        "depth-mm.png": "e11fadf0a348970d8f3814f64437be7722dafb70f30182585aaf337f24f93d72",
+        "observations.json": "c4d523f22f56635ca53e74e1de38eea827611aa36309932049deded652464783",
+        "rgb.png": "25bee9e13b8447024945d96258dde573ae2287490f30dc589a916195887e488e",
+        "stage.json": "c4d523f22f56635ca53e74e1de38eea827611aa36309932049deded652464783",
+        "surface-mm.csv": "f83e2c8e0e5fa0c4c608838d9997088d2ecb28ad84c4628c0adad4c50c23ad6c"
+      },
+      "previous": "54478f00eb5f98c6ab426b13471e1ff122be22e2320bda54dcca195cc95e8afc",
+      "skill": "robotics-perception",
+      "stage": "vision"
+    }
+  },
+  "software": {
+    "engine_sha256": "b11fd8640922e157d3c2b8e6291df6da84ef38308921de2152b75d924d7bfe27",
+    "packages": {
+      "cadquery": "2.8.0",
+      "cryptography": "51.0.1",
+      "jsonschema": "4.26.0",
+      "mujoco": "3.6.0",
+      "numpy": "2.4.6",
+      "onnx": "1.21.0",
+      "onnxruntime": "1.25.1",
+      "opencv-python-headless": "5.1.0.95",
+      "pyarrow": "23.0.1",
+      "torch": "2.10.0"
+    },
+    "python": "3.12.13",
+    "release": "3.0.0-alpha.1"
+  },
+  "target": "simulation"
+}

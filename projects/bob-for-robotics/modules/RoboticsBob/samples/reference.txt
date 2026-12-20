@@ -1,0 +1,1 @@
+Design a tabletop robot arm with a gripper to pick and place a 10 g cube.

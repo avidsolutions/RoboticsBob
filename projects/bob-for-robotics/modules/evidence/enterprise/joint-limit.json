@@ -1,0 +1,39 @@
+{
+  "engine_sha256": "5d425d4ba465e747940b540876cad26d05a6be4d1a310936382e57fd48804725",
+  "input_sha256": "702317dceeb37a8b608951e4e0766fe37fbe2b792f3313083a03ad88026e6dd9",
+  "partner": "roboticsbob",
+  "result": {
+    "comparisons": [
+      {
+        "lower": -1.2,
+        "name": "elbow",
+        "position": -1.2,
+        "unit": "rad",
+        "upper": 1.2,
+        "within_limits": true
+      },
+      {
+        "lower": 0.0,
+        "name": "slide",
+        "position": 0.041,
+        "unit": "m",
+        "upper": 0.04,
+        "within_limits": false
+      }
+    ],
+    "issues": [
+      "slide position outside model limits"
+    ],
+    "model": "teaching_arm",
+    "next": "Check the pinned model revision, units and joint names. Obtain one complete simulation sample.",
+    "stamp": {
+      "nanosec": 0,
+      "sec": 12
+    },
+    "status": "HOLD",
+    "summary": "Compared 2 position(s) with model limits. Found 1 issue(s)."
+  },
+  "route": "compare",
+  "scope": "local decision support",
+  "version": "3.1.0-alpha.1"
+}

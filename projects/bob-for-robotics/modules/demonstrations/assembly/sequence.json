@@ -1,0 +1,14 @@
+[
+  {
+    "lot": "kit-001",
+    "previous_sha256": null,
+    "report_sha256": "171722b9068daf30462507f4b3ac8a00c7462a77f27860ac36f5543267588852",
+    "step": "sort-shield"
+  },
+  {
+    "lot": "kit-001",
+    "previous_sha256": "d86a9277e15e7ec315a569713551c1a65fdfa3838f210073fbe068d1fd78a140",
+    "report_sha256": "31b4a736e8882da5f4847ee264d2622c0ff41098b15a7bc0a27a462ca410b634",
+    "step": "seat-connector"
+  }
+]

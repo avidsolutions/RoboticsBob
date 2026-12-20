@@ -1,0 +1,46 @@
+{
+  "success": false,
+  "reason": "unexpected contact",
+  "engine": "MuJoCo 3.6.0",
+  "duration_s": 5.884,
+  "steps": 5884,
+  "telemetry": "telemetry.csv",
+  "pick_m": [
+    0.14,
+    0.04
+  ],
+  "place_m": [
+    0.1,
+    0.13
+  ],
+  "final_xyz_m": [
+    0.13449565597301397,
+    0.07031477509311052,
+    0.041945543389176373
+  ],
+  "final_error_m": 0.0689367561841614,
+  "peak_lift_m": 0.031951456143772934,
+  "peak_speed": [
+    0.7318241324939319,
+    0.28190432294385304,
+    0.04761379918936623,
+    0.01631087531050859,
+    0.016310875310508607
+  ],
+  "peak_effort": [
+    0.035304017760575235,
+    0.011999952448206841,
+    0.09618790336635641,
+    0.8721439976355478,
+    0.872093300602077
+  ],
+  "unexpected_contacts": 1,
+  "contact_pairs": [
+    "barrier/cube"
+  ],
+  "bilateral_transport_steps": 2163,
+  "last_phase": "transfer",
+  "fault": "obstacle",
+  "scope": "headless rigid-body simulation only",
+  "replay": "replay.html"
+}

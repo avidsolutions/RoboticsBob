@@ -1,0 +1,28 @@
+{
+  "compiler": "clang++",
+  "elapsed_ms": 10980,
+  "first_fault_frame": {},
+  "last_position": {
+    "elbow": 1.4658536585365853,
+    "gripper": 0.030985365853658534,
+    "lift": 0.03297560975609756,
+    "shoulder": 0.2663414634146344
+  },
+  "max_speed": {
+    "elbow": 0.4756097560975614,
+    "gripper": 0.03317073170731721,
+    "lift": 0.04878048780487809,
+    "shoulder": 0.9512195121951228
+  },
+  "max_tracking_error": {
+    "elbow": 0.00152421700000005,
+    "gripper": 1.9459804878049075e-05,
+    "lift": 2.4390243902439046e-05,
+    "shoulder": 0.0031561652682926336
+  },
+  "physical_authorized": false,
+  "reference_sha256": "43c41ad49cefe071d983e94f47afc75e571710b714cdeab41bf70e8313099a9d",
+  "samples": 550,
+  "scope": "synthetic ADC loopback through host C++ monitor",
+  "status": "PASS"
+}

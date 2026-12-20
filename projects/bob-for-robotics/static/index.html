@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'sha256-hbWqxLCvkF7BcC6lp7mn3v98gMMHztBIZRjd9p0oa1A='; script-src 'sha256-IwG7hlt2iuFZcfucOaTtUHM7Ir5JZExoSUlfvj3yCVk='">
+<title>Robotics evidence · Project guide</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#121b32;--muted:#4c576e;--blue:#0043ce;--line:#cbd3e2;--paper:#f4f7fc}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);font:100%/1.55 "IBM Plex Sans",system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #0055d8;outline-offset:4px}
+header :focus-visible,.skip:focus-visible{outline-color:#ffc349}
+[hidden]{display:none!important}
+.wrap{width:min(72rem,92%);margin:auto}
+.skip{position:absolute;left:.75rem;top:.75rem;background:#fff;padding:.7rem;transform:translateY(-160%);z-index:2}
+.skip:focus{transform:none}
+header{background:#101c39;color:white}
+.top,.identity,.nav,.line,.actions,.control,.search,.foot{display:flex;align-items:center;gap:1rem}
+.top,.line,.foot{justify-content:space-between}
+.top,.nav,.line,.foot{flex-wrap:wrap}
+.top{padding:1.1rem 0;border-bottom:1px solid #ffffff40}
+.identity{font-size:.94rem;gap:.68rem}
+.mark{display:flex;align-items:end;gap:3px;height:1.55rem}
+.mark i{display:block;width:5px;height:75%;background:#76deff}
+.mark i:nth-child(2){height:100%;background:#67adff}
+.mark i:nth-child(3){height:50%;background:#c6bbff}
+.nav{list-style:none;margin:0;padding:0;gap:1.65rem;font-size:.9rem}
+.nav a,.foot a{color:inherit}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(1.6rem,5vw,5rem);align-items:center;padding:clamp(2.2rem,5vw,4.25rem) 0}
+h1{font-weight:500;font-size:clamp(2.25rem,4.3vw,4rem);letter-spacing:-.045em;line-height:1.08;text-wrap:balance}
+.goal{margin-top:1.2rem;color:#dae6ff;font-size:1.1rem;max-width:59ch}
+.eyebrow,.num,.path,code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.83rem}
+.eyebrow{display:block;margin-bottom:.8rem;color:#85dcff;letter-spacing:.08em;text-transform:uppercase}
+.question{padding:1.5rem 1.55rem;background:#182e59;border-left:4px solid #65c7ff}
+.question p{font-size:1.23rem;line-height:1.4;text-wrap:pretty}
+.question details{border-top:1px solid #95accc66;padding-top:1rem;margin-top:1.1rem}
+.question summary{cursor:pointer;color:#d2e8ff;font-weight:600}
+.question details p{margin-top:.6rem;font-size:1rem;line-height:1.55}
+.actions{flex-wrap:wrap;margin-top:1.3rem;gap:.7rem}
+.control{font-weight:600;line-height:1.3;font-size:.9rem;border:1px solid var(--line);min-height:2.75rem;padding:.7rem 1rem;background:white;color:var(--blue);text-decoration:none;justify-content:center}
+.control:hover{background:#e8f0ff;border-color:var(--blue)}
+.question .control:first-child{background:#83e1ff;border-color:#83e1ff;color:#101c39}
+.question .control:first-child:hover{background:#c1f0ff}
+.question .control+button{background:transparent;color:white;border-color:#b7c9e6}
+.question .control+button:hover{background:#294778}
+main{padding:1.75rem 0 3rem}
+.search{gap:0;background:white;border:1px solid #9aa8bd;border-bottom:2px solid var(--blue);padding-inline:1rem}
+.search svg{flex:none;color:var(--blue)}
+.search input{width:100%;min-width:0;background:none;border:0;padding:1rem}
+.search:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+.search input:focus{outline:none}
+.search button{color:var(--blue);background:none;border:0;min-height:44px}
+.search button:hover{text-decoration:underline}
+.help,.description,.foot,.path{color:var(--muted)}
+.help{margin-top:.6rem;font-size:.89rem}
+.status{font-weight:600;color:var(--blue)}
+.empty{padding:2rem 0 0}
+section{margin-top:2.4rem}
+h2{font-size:1.65rem;line-height:1.25;font-weight:550;letter-spacing:-.025em}
+.description{max-width:70ch;font-size:.95rem;margin-top:.4rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;list-style:none;margin:1rem 0 0;padding:0}
+.doc{display:flex;flex-direction:column;gap:.75rem;padding:1.2rem 1.35rem;background:white;border:1px solid var(--line)}
+.doc:focus-within,.doc:hover{border-color:var(--blue)}
+.num{color:var(--blue);font-weight:600;letter-spacing:.05em}
+h3{font-size:1.13rem;font-weight:550;line-height:1.35}
+.path{margin-top:auto;display:block}
+.doc .control{align-self:start;border:none;padding:0;justify-content:start;text-decoration:underline;text-underline-offset:.22em}
+.doc .control:hover{background:none;text-decoration-thickness:2px}
+.prompts{margin:1rem 0 0;padding:0;list-style:none}
+.prompt{display:grid;grid-template-columns:2rem 1fr auto;align-items:start;gap:1rem;background:white;padding:1.25rem;border-top:1px solid var(--line)}
+.prompt:last-child{border-bottom:1px solid var(--line)}
+.prompt p{white-space:pre-wrap}
+.foot{border-top:1px solid var(--line);padding:1.35rem 0 2rem;font-size:.87rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#notice{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;color:white;background:#131d35;box-shadow:0 4px 32px #00103225}
+#notice:not(:empty){padding:.8rem 1.35rem}
+@media(max-width:48rem){
+.hero,.grid{grid-template-columns:minmax(0,1fr)}
+.top{gap:.75rem}
+.nav{gap:1rem}
+.question{padding:1.2rem}
+.prompt{grid-template-columns:1.6rem 1fr;gap:.65rem}
+.prompt button{grid-column:2;justify-self:start}
+.search{padding-inline:.6rem}
+.search input{padding:1rem .55rem}
+}
+@media print{
+body,header,.question{background:white;color:black}
+.goal,.eyebrow{color:black}
+.nav,.actions,.control,.search,.help,#notice,.skip,.foot{display:none}
+.doc,.prompt{break-inside:avoid}
+.grid{display:block}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap">
+<div class="top">
+<div class="identity"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>IBM Bob</strong><span>Project guide</span></div>
+<nav aria-label="Guide sections"><ul class="nav"><li><a href="#cases">Cases</a></li><li><a href="#prompts">Prompts</a></li><li><a href="#resources">Resources</a></li></ul></nav>
+</div>
+<div class="hero">
+<div><span class="eyebrow">Robotics engineer</span><h1>Robotics evidence</h1><p class="goal">Order observations by time, retain the occluded interval and distinguish a last-known location from a current observation.</p></div>
+<div class="question"><span class="eyebrow">Review question</span><p id="question">Which tray has the most recent supported sighting?</p>
+<div class="actions"><a href="../LAB.md" class="control" data-path="lab-path" data-name="the local exercise" aria-label="Open lab for the local exercise">Open lab <span aria-hidden="true">↗</span></a><button type="button" class="control" data-copy="question" hidden>Copy question</button></div><details><summary>Check the sample result</summary><p>The last sighting before occlusion is on tray A. The later observation supports tray B. Neither observation explains the intervening movement.</p><p>Ask for a new observation if the scene changes. Physical trials require a separate supervised setup.</p></details>
+</div>
+</div>
+</div>
+</header>
+<main class="wrap" id="main">
+<div id="finder" role="search" hidden>
+<div class="search">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
+<label class="sr" for="search">Search cases, prompts and files</label>
+<input type="search" autocomplete="off" spellcheck="false" id="search" placeholder="Search cases, prompts and files" aria-controls="results">
+<button id="clear" type="button" hidden>Clear</button>
+</div>
+</div>
+<p class="help"><span id="count" class="status" role="status"></span><span id="hint">Each link opens a file from this project. Start with </span><code id="lab-path">LAB.md</code> for the local exercise.</p>
+<div id="results">
+<p class="empty" id="empty" hidden>No matches. Try a shorter phrase or clear the search.</p>
+<section id="cases" aria-labelledby="cases-title"><h2 id="cases-title">Cases</h2>
+<p class="description">Choose a case and follow its guide. Keep the source files alongside the evidence you review.</p>
+<ul class="grid"><li class="doc" data-row><span class="num" aria-hidden="true">CASE 01</span><h3>RoboticsBob object tracking under occlusion</h3><code class="path" id="case-1">modules/RoboticsBob/README.md</code><a href="../modules/RoboticsBob/README.md" class="control" data-path="case-1" data-name="RoboticsBob object tracking under occlusion" aria-label="Open case for RoboticsBob object tracking under occlusion">Open case <span aria-hidden="true">↗</span></a></li></ul></section>
+<section id="prompts" aria-labelledby="prompts-title"><h2 id="prompts-title">Prompts</h2>
+<p class="description">Open the project in Bob and paste a prompt. For a different case, replace the sample instructions with its path.</p>
+<ol class="prompts"><li class="prompt" data-row><span class="num" aria-hidden="true">01</span><p id="prompt-1">/robotics-review Which tray has the most recent supported sighting? Use the bundled case. Return an evidence table with discrepancies and citations.</p><button type="button" class="control" data-copy="prompt-1" hidden aria-label="Copy prompt 1">Copy prompt</button></li>
+<li class="prompt" data-row><span class="num" aria-hidden="true">02</span><p id="prompt-2">/robotics-replay Can the supplied result be reproduced independently? Use the bundled case. Return a replay record with mismatches and the smallest corrective action.</p><button type="button" class="control" data-copy="prompt-2" hidden aria-label="Copy prompt 2">Copy prompt</button></li>
+<li class="prompt" data-row><span class="num" aria-hidden="true">03</span><p id="prompt-3">/robotics-handoff What remains for the robotics engineer to decide? Use the bundled case. Return a decision record with an owner and unresolved evidence.</p><button type="button" class="control" data-copy="prompt-3" hidden aria-label="Copy prompt 3">Copy prompt</button></li></ol></section>
+<section id="resources" aria-labelledby="resources-title"><h2 id="resources-title">Project resources</h2>
+<p class="description">Compare your result with the worked review. Record open questions and the next owner before a connected pilot.</p>
+<ul class="grid"><li class="doc" data-row><h3>Project setup</h3><code class="path" id="doc-1">README.md</code><a href="../README.md" class="control" data-path="doc-1" data-name="Project setup" aria-label="Open file for Project setup">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Run the local lab</h3><code class="path" id="doc-2">LAB.md</code><a href="../LAB.md" class="control" data-path="doc-2" data-name="Run the local lab" aria-label="Open file for Run the local lab">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Prompt library</h3><code class="path" id="doc-3">PROMPT_LIBRARY.md</code><a href="../PROMPT_LIBRARY.md" class="control" data-path="doc-3" data-name="Prompt library" aria-label="Open file for Prompt library">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Worked review</h3><code class="path" id="doc-4">examples/worked-review.md</code><a href="../examples/worked-review.md" class="control" data-path="doc-4" data-name="Worked review" aria-label="Open file for Worked review">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Review template</h3><code class="path" id="doc-5">templates/review.md</code><a href="../templates/review.md" class="control" data-path="doc-5" data-name="Review template" aria-label="Open file for Review template">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Connected pilot</h3><code class="path" id="doc-6">CONNECTED_PILOT.md</code><a href="../CONNECTED_PILOT.md" class="control" data-path="doc-6" data-name="Connected pilot" aria-label="Open file for Connected pilot">Open file <span aria-hidden="true">↗</span></a></li>
+<li class="doc" data-row><h3>Sources</h3><code class="path" id="doc-7">SOURCES.md</code><a href="../SOURCES.md" class="control" data-path="doc-7" data-name="Sources" aria-label="Open file for Sources">Open file <span aria-hidden="true">↗</span></a></li></ul></section>
+</div>
+</main>
+<div role="status" id="notice" aria-atomic="true"></div>
+<footer class="wrap foot"><span>Independent project for IBM Bob · Offline guide</span><a href="#top">Back to top ↑</a></footer>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const served = location.protocol !== 'file:';
+let timer;
+function report(text) {
+  const notice = byId('notice');
+  notice.textContent = text;
+  clearTimeout(timer);
+  timer = setTimeout(() => {notice.textContent = '';}, 3500);
+}
+async function copy(id) {
+  const element = byId(id);
+  try {
+    await navigator.clipboard.writeText(element.textContent);
+    report('Copied to clipboard.');
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(element);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    element.scrollIntoView({block:'nearest'});
+    report('Text selected. Use Ctrl+C or Command+C to copy.');
+  }
+}
+if (served) {
+  byId('hint').textContent = 'The local server shares this guide only. Copy a path and open it from the project root in Bob. Start with ';
+  document.querySelectorAll('[data-path]').forEach(link => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'control';
+    button.dataset.copy = link.dataset.path;
+    button.textContent = link.dataset.path === 'lab-path' ? 'Copy lab path' : 'Copy path';
+    button.setAttribute('aria-label', 'Copy path for ' + link.dataset.name);
+    link.replaceWith(button);
+  });
+}
+document.querySelectorAll('button[data-copy]').forEach(button => {
+  button.hidden = false;
+  button.addEventListener('click', () => copy(button.dataset.copy));
+});
+const search = byId('search');
+const clear = byId('clear');
+const rows = Array.from(document.querySelectorAll('[data-row]'), element => {
+  const label = element.querySelector('h3, p').textContent;
+  const path = element.querySelector('.path')?.textContent || '';
+  return [element, (label + ' ' + path).toLowerCase()];
+});
+function filter() {
+  const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  let count = 0;
+  rows.forEach(([element, text]) => {
+    element.hidden = !terms.every(term => text.includes(term));
+    if (!element.hidden) count++;
+  });
+  document.querySelectorAll('main section').forEach(section => {
+    section.hidden = !section.querySelector('[data-row]:not([hidden])');
+  });
+  clear.hidden = !search.value;
+  byId('empty').hidden = count !== 0;
+  byId('count').textContent = terms.length ? count + (count === 1 ? ' match. ' : ' matches. ') : '';
+}
+function reset() {
+  search.value = '';
+  filter();
+}
+search.addEventListener('input', filter);
+clear.addEventListener('click', () => {reset(); search.focus();});
+document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', reset));
+byId('finder').hidden = false;
+filter();
+</script>
+</body>
+</html>

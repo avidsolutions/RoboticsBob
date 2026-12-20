@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "tripo",
+    "name": "Tripo3D",
+    "family": "design",
+    "entry": "optional",
+    "interface": "Cloud REST",
+    "docs": "https://developers.tripo3d.ai/en/docs/task-lifecycle",
+    "access": "Existing user API key via TRIPO_API_KEY; paid submissions need a selected model and budget.",
+    "first_check": "Read the selected task ID, status, files_expired and files_expire_at. Retrieve the mesh before its returned expiry.",
+    "implementation": "direct-probe",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "cadquery",
+    "name": "CadQuery",
+    "family": "design",
+    "entry": "beginner",
+    "interface": "Python CAD",
+    "docs": "https://cadquery.readthedocs.io/en/stable/importexport.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Export a dimensioned coupon as STEP and reimport it; compare its bounding box in mm.",
+    "implementation": "direct-probe",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "openscad",
+    "name": "OpenSCAD",
+    "family": "design",
+    "entry": "beginner",
+    "interface": "Local CLI",
+    "docs": "https://openscad.org/documentation.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Render the supplied coupon with the installed CLI and inspect its extents.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "family": "design",
+    "entry": "beginner",
+    "interface": "Desktop Python",
+    "docs": "https://github.com/FreeCAD/FreeCAD",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Open an example document; inspect a solid and its dimension units in the Python console.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "onshape",
+    "name": "Onshape",
+    "family": "design",
+    "entry": "optional",
+    "interface": "Cloud REST",
+    "docs": "https://onshape-public.github.io/docs/api-intro/explorer/",
+    "access": "Read-scoped OAuth token via ONSHAPE_OAUTH_TOKEN for the selected document.",
+    "first_check": "Read the selected document ID in the API Explorer with read access; pin a version or microversion before export.",
+    "implementation": "direct-probe",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "fusion",
+    "name": "Autodesk Fusion",
+    "family": "design",
+    "entry": "optional",
+    "interface": "Desktop API",
+    "docs": "https://help.autodesk.com/view/fusion360/ENU/?guid=GUID-7B5A90C8-E94C-48DA-B16B-430729B734DC",
+    "access": "Installed licensed desktop session with access to the selected design.",
+    "first_check": "On the authorized Fusion host, create STEP export options for one selected synthetic component, call execute, and verify success plus the local artifact.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "family": "design",
+    "entry": "optional",
+    "interface": "Python mesh API",
+    "docs": "https://docs.blender.org/api/current/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Run the bundled background GLB round-trip in a fresh local process and compare the generated mesh extent in scene units.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "kicad",
+    "name": "KiCad",
+    "family": "design",
+    "entry": "lab",
+    "interface": "Desktop IPC",
+    "docs": "https://dev-docs.kicad.org/en/apis-and-binding/ipc-api/index.html",
+    "access": "KiCad 9/10 PCB Editor with IPC enabled, a selected open synthetic board and a compatible kicad-python environment.",
+    "first_check": "Use the selected PCB editor session to compare track count with the fixture ticket. On KiCad 9/10 the IPC session requires the GUI.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md"
+  },
+  {
+    "id": "moonraker",
+    "name": "Moonraker / Klipper",
+    "family": "fabrication",
+    "entry": "lab",
+    "interface": "Printer HTTP",
+    "docs": "https://moonraker.readthedocs.io/en/latest/external_api/introduction/",
+    "access": "Approved printer host and configured local authentication.",
+    "first_check": "Read printer information and idle state on the configured bench network.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "octoprint",
+    "name": "OctoPrint",
+    "family": "fabrication",
+    "entry": "optional",
+    "interface": "Printer REST",
+    "docs": "https://docs.octoprint.org/en/master/api/",
+    "access": "Printer host and scoped application key.",
+    "first_check": "Read the server version with an application key where required; inspect job status.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "pyvisa",
+    "name": "PyVISA",
+    "family": "fabrication",
+    "entry": "lab",
+    "interface": "Instrument SDK",
+    "docs": "https://pyvisa.readthedocs.io/en/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Enumerate configured resources and query identity on one known compatible instrument.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "phidget",
+    "name": "Phidget22",
+    "family": "fabrication",
+    "entry": "lab",
+    "interface": "Load-cell DAQ SDK",
+    "docs": "https://www.phidgets.com/docs/Programming_Resources",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read an identified bridge channel with an unloaded fixture; record serial and scaling calibration.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "nidaqmx",
+    "name": "NI-DAQmx",
+    "family": "fabrication",
+    "entry": "optional",
+    "interface": "DAQ SDK",
+    "docs": "https://nidaqmx-python.readthedocs.io/en/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Enumerate devices and acquire one bounded input trace using an approved sample rate.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "ros2",
+    "name": "ROS 2 rclpy / rclcpp",
+    "family": "runtime",
+    "entry": "beginner",
+    "interface": "Middleware SDK",
+    "docs": "https://github.com/ros2/ros2_documentation",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect a simulated talker topic and message type in an isolated ROS domain.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "description",
+    "name": "URDF and Xacro",
+    "family": "runtime",
+    "entry": "beginner",
+    "interface": "Description format and CLI",
+    "docs": "https://github.com/ros/xacro",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Expand a sample model and inspect its root link, joint limits, and units.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "tf2",
+    "name": "tf2",
+    "family": "runtime",
+    "entry": "beginner",
+    "interface": "Transform library",
+    "docs": "https://github.com/ros2/geometry2",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Resolve one timestamped camera-to-base transform in replay.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "rosbag2",
+    "name": "rosbag2",
+    "family": "runtime",
+    "entry": "beginner",
+    "interface": "Recorder and replay CLI",
+    "docs": "https://github.com/ros2/rosbag2",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect topic counts and timestamps in an offline bag before isolated replay.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "ros2control",
+    "name": "ros2_control",
+    "family": "runtime",
+    "entry": "lab",
+    "interface": "Controller interfaces",
+    "docs": "https://control.ros.org/jazzy/index.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "List mock hardware interfaces; inspect claimed interfaces without enabling a physical controller.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "moveit",
+    "name": "MoveIt 2",
+    "family": "runtime",
+    "entry": "lab",
+    "interface": "Planning SDK",
+    "docs": "https://moveit.picknik.ai/main/index.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Plan a pose on the matching demo configuration and inspect the planned trajectory.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "nav2",
+    "name": "Nav2",
+    "family": "runtime",
+    "entry": "lab",
+    "interface": "ROS actions and services",
+    "docs": "https://docs.nav2.org/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Plan a route on a stored map in simulation and inspect goal result and path frames.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "micro-ros",
+    "name": "micro-ROS",
+    "family": "runtime",
+    "entry": "lab",
+    "interface": "Embedded client",
+    "docs": "https://github.com/micro-ROS/micro_ros_setup",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Check a sample board heartbeat through its matching agent and transport.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "slamtb",
+    "name": "SLAM Toolbox",
+    "family": "runtime",
+    "entry": "lab",
+    "interface": "Mapping services",
+    "docs": "https://github.com/SteveMacenski/slam_toolbox",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect a saved map and record map ID, scale and origin.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-runtime/SKILL.md"
+  },
+  {
+    "id": "gazebo",
+    "name": "Gazebo Sim",
+    "family": "simulation",
+    "entry": "beginner",
+    "interface": "Simulator and transport",
+    "docs": "https://gazebosim.org/docs/harmonic/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Load a world headless and inspect simulated clock and model state.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md"
+  },
+  {
+    "id": "webots",
+    "name": "Webots",
+    "family": "simulation",
+    "entry": "beginner",
+    "interface": "Controller API",
+    "docs": "https://cyberbotics.com/doc/reference/index",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Step a bundled world and read one simulated sensor on a fixed time step.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md"
+  },
+  {
+    "id": "mujoco",
+    "name": "MuJoCo",
+    "family": "simulation",
+    "entry": "lab",
+    "interface": "Physics SDK",
+    "docs": "https://mujoco.readthedocs.io/en/stable/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Load a toy MJCF model and compare position after a fixed number of steps.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md"
+  },
+  {
+    "id": "isaacsim",
+    "name": "NVIDIA Isaac Sim",
+    "family": "simulation",
+    "entry": "expert",
+    "interface": "Simulation SDK",
+    "docs": "https://docs.isaacsim.omniverse.nvidia.com/latest/index.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Record driver and GPU compatibility and read a synthetic camera from a sample stage.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md"
+  },
+  {
+    "id": "isaaclab",
+    "name": "Isaac Lab",
+    "family": "simulation",
+    "entry": "expert",
+    "interface": "Learning environments",
+    "docs": "https://isaac-sim.github.io/IsaacLab/main/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Run the smallest supported environment with a fixed seed and record task and simulator versions.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md"
+  },
+  {
+    "id": "opencv",
+    "name": "OpenCV",
+    "family": "perception",
+    "entry": "beginner",
+    "interface": "Vision SDK",
+    "docs": "https://docs.opencv.org/4.x/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Load a saved calibration image; report shape, lens model and reprojection error.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "apriltag",
+    "name": "AprilTag",
+    "family": "perception",
+    "entry": "beginner",
+    "interface": "Fiducial detector",
+    "docs": "https://github.com/AprilRobotics/apriltag",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Decode one known tag; verify tag family and measured side length before pose estimation.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "realsense",
+    "name": "RealSense SDK",
+    "family": "perception",
+    "entry": "lab",
+    "interface": "Depth camera SDK",
+    "docs": "https://dev.realsenseai.com/docs/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read stream profiles or a recorded depth frame; record depth scale, intrinsics and firmware.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "depthai",
+    "name": "Luxonis DepthAI",
+    "family": "perception",
+    "entry": "optional",
+    "interface": "Device SDK",
+    "docs": "https://docs.luxonis.com/software-v3/depthai/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect a saved or attached camera stream and its board calibration at the pinned SDK generation.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "ouster",
+    "name": "Ouster SDK",
+    "family": "perception",
+    "entry": "optional",
+    "interface": "Lidar SDK",
+    "docs": "https://docs.ouster.com/sdk-docs/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Open a recorded scan and metadata; verify coordinate frame and timestamp mode.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "open3d",
+    "name": "Open3D",
+    "family": "perception",
+    "entry": "lab",
+    "interface": "Point cloud SDK",
+    "docs": "https://www.open3d.org/docs/release/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a saved cloud, check scale and report point count and bounds.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "pyserial",
+    "name": "pySerial",
+    "family": "hardware",
+    "entry": "beginner",
+    "interface": "Serial transport",
+    "docs": "https://pyserial.readthedocs.io/en/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "List local ports; map the device by stable identity before opening it.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "dynamixel",
+    "name": "DYNAMIXEL SDK",
+    "family": "hardware",
+    "entry": "lab",
+    "interface": "Servo bus SDK",
+    "docs": "https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_sdk/overview/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read model and firmware from one known servo using its configured protocol; keep torque disabled.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "socketcan",
+    "name": "SocketCAN",
+    "family": "hardware",
+    "entry": "lab",
+    "interface": "Linux CAN interface",
+    "docs": "https://docs.kernel.org/networking/can.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect a recorded trace or virtual CAN interface for known frame IDs.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "pythoncan",
+    "name": "python-can",
+    "family": "hardware",
+    "entry": "lab",
+    "interface": "CAN SDK",
+    "docs": "https://python-can.readthedocs.io/en/stable/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a saved CAN log and compare timestamps without transmitting frames.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "modbus",
+    "name": "PyModbus",
+    "family": "hardware",
+    "entry": "optional",
+    "interface": "Fieldbus SDK",
+    "docs": "https://pymodbus.readthedocs.io/en/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a documented input register from a simulator; verify unit ID and byte order.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "opcua",
+    "name": "open62541",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "OPC UA SDK",
+    "docs": "https://github.com/open62541/open62541",
+    "access": "Approved endpoint, trust list and read identity.",
+    "first_check": "Browse the approved test namespace and read one typed variable with its source timestamp.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "ethercat",
+    "name": "SOEM",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "EtherCAT master SDK",
+    "docs": "https://github.com/OpenEtherCATsociety/SOEM",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Inspect a captured bus topology or ESI metadata; check revision against the inventory.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "ur-rtde",
+    "name": "Universal Robots RTDE",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "Industrial controller interface",
+    "docs": "https://docs.universal-robots.com/tutorials/communication-protocol-tutorials/rtde-guide.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Select an output-only recipe on an approved controller or simulator and compare controller timestamps.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "abb-rws",
+    "name": "ABB Robot Web Services",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "Controller HTTP",
+    "docs": "https://robotwebservices.robotics.abb.com/",
+    "access": "Approved controller or simulator with read access.",
+    "first_check": "Read controller system information from a virtual controller with a read-only account.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "libfranka",
+    "name": "Franka libfranka",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "Robot SDK",
+    "docs": "https://github.com/frankarobotics/libfranka",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Check the robot and library compatibility matrix and inspect example state offline.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "lerobot",
+    "name": "Hugging Face LeRobot",
+    "family": "learning",
+    "entry": "lab",
+    "interface": "Dataset and policy SDK",
+    "docs": "https://huggingface.co/docs/lerobot/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read one recorded episode; align video, actions, units, frame rate and robot ID.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md",
+    "task": {
+      "outcome": "Teach a robot a task from human demonstrations.",
+      "matches": [
+        [
+          "demonstration\\w*|imitation learning|teleoperat\\w*|demonstrate\\w*|by example|by showing|watch me|watching me|copy me|showing it|my demos"
+        ],
+        [
+          "teach|train|learn",
+          "recording\\w*|show it|show the|examples|recorded|videos of me"
+        ]
+      ],
+      "inputs": "A recorded demonstration or episode dataset with a known robot, camera streams and action schema. Training needs the matching LeRobot environment.",
+      "steps": [
+        "Inspect one episode or its local meta/info.json for robot type, frame rate, camera features and action shape.",
+        "Reserve a separate demonstration for evaluation. Train with the matching observation and action layout and compare held-out task success with the baseline."
+      ],
+      "accept_when": "One episode has aligned images, state and actions. Policy performance is recorded on a separate episode.",
+      "source": {
+        "repository": "huggingface/lerobot",
+        "revision": "9fda2ddb130ac4a9b5187da776013bdef5c2e609",
+        "path": "examples/dataset/load_lerobot_dataset.py",
+        "sha256": "2446971c045b8af60043b02c3d9bd59c41b3704c269b96f5bedc82614e56917f",
+        "lines": [
+          47,
+          71
+        ]
+      }
+    }
+  },
+  {
+    "id": "torch",
+    "name": "PyTorch",
+    "family": "learning",
+    "entry": "lab",
+    "interface": "Model framework",
+    "docs": "https://pytorch.org/docs/stable/index.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Run one pinned model on a saved input and record CPU/GPU and output tolerances.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md"
+  },
+  {
+    "id": "onnx",
+    "name": "ONNX Runtime",
+    "family": "learning",
+    "entry": "expert",
+    "interface": "Inference runtime",
+    "docs": "https://onnxruntime.ai/docs/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Run a saved model on a fixed tensor and compare output against its reference.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md"
+  },
+  {
+    "id": "botorch",
+    "name": "BoTorch",
+    "family": "learning",
+    "entry": "expert",
+    "interface": "Experiment optimization",
+    "docs": "https://botorch.org/docs/introduction",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Fit on synthetic gripper measurements and propose one bounded candidate with the baseline held out.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face Hub",
+    "family": "learning",
+    "entry": "optional",
+    "interface": "Model and data registry",
+    "docs": "https://huggingface.co/docs/huggingface_hub/",
+    "access": "Public data first; read-scoped Hub credential for gated assets.",
+    "first_check": "Resolve a permitted model or dataset to an immutable commit and record the license.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md"
+  },
+  {
+    "id": "mcap",
+    "name": "MCAP",
+    "family": "data",
+    "entry": "beginner",
+    "interface": "Recording format and SDK",
+    "docs": "https://mcap.dev/guides",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a sample recording and inventory schemas, channels, time ranges and counts.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-data/SKILL.md"
+  },
+  {
+    "id": "rerun",
+    "name": "Rerun",
+    "family": "data",
+    "entry": "optional",
+    "interface": "Visualization SDK",
+    "docs": "https://rerun.io/docs",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Open a local recording and align image, pose and force timelines.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-data/SKILL.md"
+  },
+  {
+    "id": "foxglove",
+    "name": "Foxglove",
+    "family": "data",
+    "entry": "optional",
+    "interface": "Visualization and data API",
+    "docs": "https://docs.foxglove.dev/docs",
+    "access": "Local file first; a scoped organization credential for cloud records.",
+    "first_check": "Open a local MCAP; for a configured team account verify one selected recording metadata read.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-data/SKILL.md"
+  },
+  {
+    "id": "dvc",
+    "name": "DVC",
+    "family": "data",
+    "entry": "lab",
+    "interface": "Data versioning CLI",
+    "docs": "https://dvc.org/doc",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Verify a fixture data hash against its lock file without pushing data.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-data/SKILL.md"
+  },
+  {
+    "id": "mlflow",
+    "name": "MLflow",
+    "family": "data",
+    "entry": "expert",
+    "interface": "Experiment tracking API",
+    "docs": "https://mlflow.org/docs/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a local experiment run and compare its artifact and model revision.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-data/SKILL.md"
+  },
+  {
+    "id": "openrmf",
+    "name": "Open-RMF",
+    "family": "operations",
+    "entry": "expert",
+    "interface": "Fleet adapter SDK",
+    "docs": "https://github.com/open-rmf/rmf_ros2",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read simulated fleet state; map one robot name to a fleet and map revision.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "vda5050",
+    "name": "VDA 5050",
+    "family": "operations",
+    "entry": "expert",
+    "interface": "Fleet message standard",
+    "docs": "https://github.com/VDA5050/VDA5050",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Validate a recorded state message against the pinned major version schema.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "mqtt",
+    "name": "Eclipse Paho MQTT",
+    "family": "operations",
+    "entry": "lab",
+    "interface": "Messaging SDK",
+    "docs": "https://eclipse.dev/paho/",
+    "access": "Broker address, topic ACL and a subscriber identity.",
+    "first_check": "Subscribe to a selected fixture topic with a read-only identity; check retained-message age.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "otel",
+    "name": "OpenTelemetry",
+    "family": "operations",
+    "entry": "lab",
+    "interface": "Telemetry API",
+    "docs": "https://opentelemetry.io/docs/",
+    "access": "Local collector or a permitted exporter endpoint.",
+    "first_check": "Export one synthetic trace to a local collector and confirm its run ID.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "prometheus",
+    "name": "Prometheus",
+    "family": "operations",
+    "entry": "expert",
+    "interface": "Metrics HTTP API",
+    "docs": "https://prometheus.io/docs/prometheus/latest/querying/api/",
+    "access": "Approved metrics endpoint and its configured read identity.",
+    "first_check": "Query a known heartbeat metric and report last sample time and staleness.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "mender",
+    "name": "Mender",
+    "family": "operations",
+    "entry": "expert",
+    "interface": "Fleet update API",
+    "docs": "https://docs.mender.io/api/",
+    "access": "Sandbox tenant and a role permitted to read inventory.",
+    "first_check": "Read sandbox device inventory and current software artifact; describe rollback using an inert target.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "github",
+    "name": "GitHub Releases",
+    "family": "operations",
+    "entry": "beginner",
+    "interface": "Repository REST",
+    "docs": "https://docs.github.com/en/rest/releases/releases",
+    "access": "Public metadata or a read-scoped token for private repositories.",
+    "first_check": "Read a public upstream release and pin the reviewed tag to its exact commit.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "openapi",
+    "name": "OpenAPI Specification",
+    "family": "operations",
+    "entry": "expert",
+    "interface": "Interface description",
+    "docs": "https://spec.openapis.org/oas/latest.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Compare the pinned provider contract with a candidate schema and enumerate breaking changes.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "digit",
+    "name": "DIGIT tactile sensor",
+    "family": "perception",
+    "entry": "lab",
+    "interface": "Tactile camera SDK",
+    "docs": "https://github.com/facebookresearch/digit-interface",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Open a recorded contact frame or read an identified sensor; compare contact baseline before and after a pad change.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md"
+  },
+  {
+    "id": "realsdk",
+    "name": "Raspberry Pi GPIO Zero",
+    "family": "hardware",
+    "entry": "beginner",
+    "interface": "GPIO device library",
+    "docs": "https://gpiozero.readthedocs.io/en/stable/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a mock button with the mock pin factory before selecting a board.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "zephyr",
+    "name": "Zephyr",
+    "family": "hardware",
+    "entry": "expert",
+    "interface": "Embedded RTOS and drivers",
+    "docs": "https://docs.zephyrproject.org/latest/",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Build the matching board sample on native simulation and inspect devicetree bindings before flashing.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md"
+  },
+  {
+    "id": "chrony",
+    "name": "chrony",
+    "family": "operations",
+    "entry": "lab",
+    "interface": "Time synchronization CLI",
+    "docs": "https://chrony-project.org/documentation.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read tracking and sources from the selected host; compare clock offset with the timing budget.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite",
+    "family": "operations",
+    "entry": "beginner",
+    "interface": "Local observation database",
+    "docs": "https://docs.python.org/3/library/sqlite3.html",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Read a recorded object observation at two times; retain map revision, acquisition time and source.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "digikey",
+    "name": "DigiKey",
+    "family": "fabrication",
+    "entry": "optional",
+    "interface": "Parts catalog API",
+    "docs": "https://developer.digikey.com/products/product-information-v4",
+    "access": "Product Information V4 application and OAuth for the applicable environment.",
+    "first_check": "Look up an identified manufacturer part and timestamp availability, currency, package and MOQ.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-fabrication/SKILL.md"
+  },
+  {
+    "id": "rosdistro",
+    "name": "ROS distribution index",
+    "family": "operations",
+    "entry": "lab",
+    "interface": "Release metadata",
+    "docs": "https://github.com/ros/rosdistro",
+    "access": "Local installation, fixture or the identified hardware interface; confirm device permissions when applicable.",
+    "first_check": "Match the ROS distribution and package release to the workstation lock before suggesting an upgrade.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-operations/SKILL.md"
+  },
+  {
+    "id": "microduck",
+    "name": "Microduck",
+    "family": "simulation",
+    "entry": "optional",
+    "interface": "Small biped simulator",
+    "docs": "https://github.com/pollen-robotics/microduck",
+    "access": "A Microduck simulation checkout and its host build dependencies for playback.",
+    "first_check": "Start one simulated duck from the checkout using scripts/duck-sim.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md",
+    "task": {
+      "outcome": "Make a small two-legged robot stand, walk or recover in simulation.",
+      "matches": [
+        [
+          "duck|duckling|bird",
+          "robot|walk|biped|waddle|gait|legged"
+        ],
+        [
+          "small|tiny|mini|desktop|little",
+          "biped|two legged|two legs|walk on two"
+        ],
+        [
+          "waddle|waddling"
+        ]
+      ],
+      "inputs": "A Microduck simulation checkout and its host build dependencies for playback.",
+      "steps": [
+        "Start one simulated duck from the checkout using scripts/duck-sim.",
+        "Read scripts/duck-sim status, then run the simulated drive and compare the standing state and joint telemetry before and after. Shut down that simulator with scripts/duck-sim down."
+      ],
+      "accept_when": "The simulator reports a standing duck and a completed drive with changing joint readings.",
+      "source": {
+        "repository": "pollen-robotics/microduck",
+        "revision": "7b560444a3858e8df07c9909e3384cd98a259031",
+        "path": "docs/robot/simulation.md",
+        "sha256": "738b35acd5862c6d30d5c44843f39434883d8a7cf890872a824c5eac4e1b4a91",
+        "lines": [
+          60,
+          80
+        ]
+      }
+    }
+  },
+  {
+    "id": "oomwoo",
+    "name": "OOMWOO",
+    "family": "simulation",
+    "entry": "optional",
+    "interface": "Vacuum coverage simulation",
+    "docs": "https://github.com/makerspet/oomwoo",
+    "access": "A ROS 2 Jazzy and Gazebo simulation, the coverage package referenced by the project, and a test floor plan.",
+    "first_check": "Load a fixed floor plan and record the start pose and reachable floor area.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-simulation/SKILL.md",
+    "task": {
+      "outcome": "Simulate a robot vacuum that maps a floor as it cleans.",
+      "matches": [
+        [
+          "vacuum|hoover|roomba"
+        ],
+        [
+          "clean|cleaning|sweep|sweeping",
+          "floor|room|coverage|apartment|house"
+        ]
+      ],
+      "inputs": "A ROS 2 Jazzy and Gazebo simulation, the coverage package referenced by the project, and a test floor plan.",
+      "steps": [
+        "Load a fixed floor plan and record the start pose and reachable floor area.",
+        "Use the upstream clean-and-map simulation procedure. Save the final occupancy map and score one session for coverage and completion."
+      ],
+      "accept_when": "One simulated run has a saved map, coverage score and completion reason. Physical assembly is still being validated upstream.",
+      "source": {
+        "repository": "makerspet/oomwoo",
+        "revision": "fee5da6525f83ad269386a8c856e8715eeaeabfc",
+        "path": "contributions/clean-and-map/yugeeklab/README.md",
+        "sha256": "109d9322ea27490f1d63292c0921ed536423372771929112152f595b242c644e",
+        "lines": [
+          116,
+          130
+        ]
+      }
+    }
+  },
+  {
+    "id": "rebot",
+    "name": "reBot DevArm",
+    "family": "hardware",
+    "entry": "optional",
+    "interface": "Tabletop arm model",
+    "docs": "https://github.com/Seeed-Projects/reBot-DevArm",
+    "access": "A tabletop manipulation goal. Source inspection is standard-library only. Motion playback needs a compatible simulator and model assets.",
+    "first_check": "Load the arm description and inspect its links, actuated joints and declared limits. The source loader does this locally.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-hardware/SKILL.md",
+    "task": {
+      "outcome": "Inspect or simulate a tabletop robot arm before buying or building it.",
+      "matches": [
+        [
+          "robot arm|robotic arm|tabletop arm|desktop arm|manipulator|an arm",
+          "choos\\w*|build\\w*|buy\\w*|prototype|simulat\\w*|model|reach|joint|stack\\w*|test|blocks"
+        ],
+        [
+          "stack\\w*|pick and place",
+          "block\\w*|tabletop|desktop"
+        ]
+      ],
+      "inputs": "A tabletop manipulation goal. Source inspection is standard-library only. Motion playback needs a compatible simulator and model assets.",
+      "steps": [
+        "Load the arm description and inspect its links, actuated joints and declared limits. The source loader does this locally.",
+        "Use the upstream browser simulator for a stacking trial. Record the target pose, model variant and final object pose."
+      ],
+      "accept_when": "The source check identifies the model and its joint limits. A stacking result requires a separate observed simulation run.",
+      "source": {
+        "repository": "Seeed-Projects/reBot-DevArm",
+        "revision": "dbf903cca3361c5cff408da42d3efed0150439a9",
+        "path": "Rebot_Arm_description/DM/urdf/ReBot_Arm_DM.urdf",
+        "sha256": "e88c94e6d5ab9bf3512bfa2b9fe157e683cc6bda0ec024e64fa3c3b674b190eb"
+      }
+    }
+  },
+  {
+    "id": "text-to-cad",
+    "name": "text-to-cad",
+    "family": "design",
+    "entry": "optional",
+    "interface": "Parametric part design",
+    "docs": "https://github.com/earthtojake/text-to-cad",
+    "access": "Part dimensions with units, interface dimensions and a CAD backend for export.",
+    "first_check": "Extract mounting-hole centers, bore diameter, thickness and units from the request or drawing. Build a parametric solid with the available CAD tooling.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-design/SKILL.md",
+    "task": {
+      "outcome": "Turn dimensions or a description into a printable robot part.",
+      "matches": [
+        [
+          "bracket\\w*|mount\\w*|enclosure\\w*|adapter\\w*|chassis|housing|gripper|coupler|part",
+          "design\\w*|print\\w*|model\\w*|dimension\\w*|draw\\w*|make|creat\\w*|step|stl|cad"
+        ],
+        [
+          "cad|step|stl",
+          "prompt|dimension\\w*|export|parametric|description|sketch"
+        ],
+        [
+          "printable|3d print",
+          "part|fixture"
+        ]
+      ],
+      "inputs": "Part dimensions with units, interface dimensions and a CAD backend for export.",
+      "steps": [
+        "Extract mounting-hole centers, bore diameter, thickness and units from the request or drawing. Build a parametric solid with the available CAD tooling.",
+        "Export STEP or STL as requested and re-open it. Check the bounds and hole spacing against the supplied dimensions before any print handoff."
+      ],
+      "accept_when": "A locally reopened export matches the requested dimensions within the stated tolerance.",
+      "source": {
+        "repository": "earthtojake/text-to-cad",
+        "revision": "5b6f37afd5619b95b931b6967fa02f90900dc17b",
+        "path": "apps/docs/content/first-model.md",
+        "sha256": "bcc9f0aa8ed1080fff793c8ad754afee7979709fb92a2e9161c5aa9211592ce8",
+        "lines": [
+          81,
+          101
+        ]
+      }
+    }
+  },
+  {
+    "id": "lingbot-map",
+    "name": "LingBot-Map",
+    "family": "perception",
+    "entry": "optional",
+    "interface": "Streaming visual reconstruction",
+    "docs": "https://github.com/Robbyant/lingbot-map",
+    "access": "An ordered RGB frame sequence or recorded video, matching model weights and a supported compute environment for inference.",
+    "first_check": "Order the frames of one short clip and check for gaps, duplicate timestamps and camera changes.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-perception/SKILL.md",
+    "task": {
+      "outcome": "Reconstruct a 3D scene from moving camera footage.",
+      "matches": [
+        [
+          "video|footage|camera|frames|walkthrough|phone|rgb",
+          "map|mapping|3d|reconstruct\\w*|point cloud|rebuild|scan"
+        ],
+        [
+          "reconstruct\\w*",
+          "scene|room|workshop|hallway"
+        ]
+      ],
+      "inputs": "An ordered RGB frame sequence or recorded video, matching model weights and a supported compute environment for inference.",
+      "steps": [
+        "Order the frames of one short clip and check for gaps, duplicate timestamps and camera changes.",
+        "Start with the pinned demo on the courthouse example, then use the same model on the selected frames. Inspect camera poses and geometry against a known scene feature."
+      ],
+      "accept_when": "A saved reconstruction or inspected viewer shows consistent camera motion and a recognizable scene feature. Metric accuracy needs an independent reference.",
+      "source": {
+        "repository": "Robbyant/lingbot-map",
+        "revision": "0d9b790b395b7aa09860e9b4c08d8b46cf7620fe",
+        "path": "README.md",
+        "sha256": "1b03c17562f111831f2790587d369977e120b6f686d1810b04e48b3df892b7a5",
+        "lines": [
+          153,
+          164
+        ]
+      }
+    }
+  },
+  {
+    "id": "supermimic",
+    "name": "SuperMimic",
+    "family": "learning",
+    "entry": "optional",
+    "interface": "Humanoid motion tracking",
+    "docs": "https://github.com/HybridRobotics/supermimic",
+    "access": "A compatible humanoid motion clip, mjlab environment and trained run for playback.",
+    "first_check": "Check that the reference motion and the G1 task agree on joint ordering, coordinates and sample rate.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md",
+    "task": {
+      "outcome": "Make a humanoid follow a recorded whole-body movement.",
+      "matches": [
+        [
+          "humanoid|whole body|full body|biped",
+          "mimic\\w*|copy|imitat\\w*|mocap|motion capture|track\\w*|reference motion|dance|reproduce|match"
+        ],
+        [
+          "motion capture|mocap",
+          "walk|robot|retarget"
+        ]
+      ],
+      "inputs": "A compatible humanoid motion clip, mjlab environment and trained run for playback.",
+      "steps": [
+        "Check that the reference motion and the G1 task agree on joint ordering, coordinates and sample rate.",
+        "Replay an existing trained run with the upstream playback script. Compare joint tracking error on a held-out motion and record falls."
+      ],
+      "accept_when": "Playback finishes on a named clip with a measured tracking error and fall count.",
+      "source": {
+        "repository": "HybridRobotics/supermimic",
+        "revision": "5fb92297ab4fe3d86629d9f0c635334791bb0d5f",
+        "path": "README.md",
+        "sha256": "e45c3248373f727de6e938f9bc4d07b2c42af0824ae2664524a05dcbda9b3aec",
+        "lines": [
+          24,
+          44
+        ]
+      }
+    }
+  },
+  {
+    "id": "lingbot-vla",
+    "name": "LingBot-VLA",
+    "family": "learning",
+    "entry": "optional",
+    "interface": "Language-conditioned manipulation",
+    "docs": "https://github.com/Robbyant/lingbot-vla",
+    "access": "Language instructions and synchronized images with robot state and actions. Offline policy evaluation needs compatible weights and compute.",
+    "first_check": "Compare the target dataset to the upstream example mapping for arm joints, grippers and camera names. Identify missing fields before adapting the policy.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md",
+    "task": {
+      "outcome": "Adapt a vision-language-action policy so a robot arm follows verbal instructions.",
+      "matches": [
+        [
+          "language|spoken|verbal|text|voice|instruction\\w*|commands in english",
+          "arm|manipulation|policy|grasps?|robot|actions?"
+        ],
+        [
+          "vision language action|vla|language conditioned"
+        ]
+      ],
+      "inputs": "Language instructions and synchronized images with robot state and actions. Offline policy evaluation needs compatible weights and compute.",
+      "steps": [
+        "Compare the target dataset to the upstream example mapping for arm joints, grippers and camera names. Identify missing fields before adapting the policy.",
+        "Evaluate the matching checkpoint on one held-out instruction and observation sequence offline. Compare action shape, order, units and timestamps before interpreting predictions."
+      ],
+      "accept_when": "The dataset-to-policy mapping is explicit and one offline prediction has the expected action schema.",
+      "source": {
+        "repository": "Robbyant/lingbot-vla",
+        "revision": "4eb34b7693a0565c67433f8fac9c59a2e67eb60b",
+        "path": "configs/robot_configs/robotwin.yaml",
+        "sha256": "e66654c7b1be154fe415d1ad35f24c9496a0052eb40f099107fd6a05d5100776",
+        "lines": [
+          1,
+          47
+        ]
+      }
+    }
+  },
+  {
+    "id": "aspire",
+    "name": "NVIDIA ASPIRE",
+    "family": "learning",
+    "entry": "optional",
+    "interface": "Robot skill debugging",
+    "docs": "https://github.com/NVlabs/ASPIRE",
+    "access": "An existing failed episode with actions, outcomes and a repeatable simulation seed.",
+    "first_check": "Read run.json, outcome.json and the trace for a failed episode. Locate the first observation or action that diverges before the failed grasp.",
+    "implementation": "guided",
+    "skill": ".bob/skills/robotics-learning/SKILL.md",
+    "task": {
+      "outcome": "Diagnose a failed grasp or manipulation and test a reusable correction.",
+      "matches": [
+        [
+          "fail\\w*|miss\\w*|slip\\w*|drop\\w*|wrong|debug\\w*|diagnos\\w*|fix|keeps dropping|won t",
+          "grasp\\w*|grip\\w*|pick\\w*|plac\\w*|stack\\w*|manipulation|robot skill|block|cup|object"
+        ],
+        [
+          "reus\\w*",
+          "robot skill|grasp|correction|fix"
+        ]
+      ],
+      "inputs": "An existing failed episode with actions, outcomes and a repeatable simulation seed.",
+      "steps": [
+        "Read run.json, outcome.json and the trace for a failed episode. Locate the first observation or action that diverges before the failed grasp.",
+        "Change one skill parameter, replay the same simulation seed, then test a held-out seed. Compare task success and failure traces before saving a reusable skill."
+      ],
+      "accept_when": "Baseline and corrected traces share a seed and task, and the held-out replay verifies whether the correction generalizes.",
+      "source": {
+        "repository": "NVlabs/ASPIRE",
+        "revision": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+        "path": "docs/run-artifacts.md",
+        "sha256": "fe0b1573d8b15855695f2af28ac913de088541b427848d5028a003396959d348",
+        "lines": [
+          25,
+          58
+        ]
+      }
+    }
+  }
+]

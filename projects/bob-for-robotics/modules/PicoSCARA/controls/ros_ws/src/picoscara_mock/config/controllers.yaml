@@ -1,0 +1,13 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    simulated_arm:
+      type: joint_trajectory_controller/JointTrajectoryController
+simulated_arm:
+  ros__parameters:
+    joints: [shoulder, elbow, lift, gripper]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
+    allow_partial_joints_goal: false

@@ -1,0 +1,115 @@
+{
+  "match": {
+    "publisher": {
+      "topic": "/sim/scan",
+      "topic_type": "sensor_msgs/msg/LaserScan",
+      "reliability": "RELIABLE",
+      "durability": "VOLATILE"
+    },
+    "subscriber": {
+      "topic": "/sim/scan",
+      "topic_type": "sensor_msgs/msg/LaserScan",
+      "reliability": "BEST_EFFORT",
+      "durability": "VOLATILE"
+    }
+  },
+  "inspect": {
+    "expected_frame": "laser",
+    "min_valid_fraction": 0.75,
+    "scan": {
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "sec": 10,
+          "nanosec": 0
+        }
+      },
+      "angle_min": -0.75,
+      "angle_increment": 0.5,
+      "angle_max": 0.75,
+      "time_increment": 0.002,
+      "scan_time": 0.1,
+      "range_min": 0.2,
+      "range_max": 5.0,
+      "ranges": [
+        0.2,
+        null,
+        2.3,
+        5.0
+      ],
+      "intensities": []
+    }
+  },
+  "trace": {
+    "ancestor": "map",
+    "sensor": "laser",
+    "stamp": {
+      "sec": 10,
+      "nanosec": 0
+    },
+    "tf": {
+      "transforms": [
+        {
+          "header": {
+            "frame_id": "map",
+            "stamp": {
+              "sec": 9,
+              "nanosec": 0
+            }
+          },
+          "child_frame_id": "odom"
+        },
+        {
+          "header": {
+            "frame_id": "odom",
+            "stamp": {
+              "sec": 9,
+              "nanosec": 0
+            }
+          },
+          "child_frame_id": "base_link"
+        },
+        {
+          "header": {
+            "frame_id": "map",
+            "stamp": {
+              "sec": 11,
+              "nanosec": 0
+            }
+          },
+          "child_frame_id": "odom"
+        },
+        {
+          "header": {
+            "frame_id": "odom",
+            "stamp": {
+              "sec": 11,
+              "nanosec": 0
+            }
+          },
+          "child_frame_id": "base_link"
+        }
+      ]
+    },
+    "tf_static": {
+      "transforms": [
+        {
+          "header": {
+            "frame_id": "base_link",
+            "stamp": {
+              "sec": 0,
+              "nanosec": 0
+            }
+          },
+          "child_frame_id": "laser"
+        }
+      ]
+    }
+  },
+  "captures": {
+    "match": "run_27",
+    "inspect": "run_27",
+    "trace": "run_27"
+  },
+  "scan_topic": "/sim/scan"
+}

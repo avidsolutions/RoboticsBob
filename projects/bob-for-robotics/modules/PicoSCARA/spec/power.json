@@ -1,0 +1,8 @@
+{
+  "assumptions": "30 min at continuous full allocated drive power, 12 V, 80% usable energy, 90% conversion. Not a verified pack selection.",
+  "illustrative_battery_Ah": 2.778,
+  "margin_W": 24,
+  "peak_drive_W": 48,
+  "scope": "allocation only, exclude computer and auxiliary rails",
+  "supply_W": 72
+}

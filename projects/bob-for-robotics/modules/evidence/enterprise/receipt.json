@@ -1,0 +1,31 @@
+{
+  "status": "CONSISTENT",
+  "version": "3.1.0-alpha.1",
+  "mode": "demo",
+  "revision": "788103c8a6c73f737bb93e8ce43a6cb1a9b65ed4738605960a0baea763dbe820",
+  "files": 123,
+  "issues": [
+    {
+      "action": "Keep the revised candidate offline pending independent site evidence.",
+      "area": "maintenance",
+      "reason": "Higher-load false alarms exceeded the calibration budget"
+    },
+    {
+      "action": "Reconcile damage holds and outstanding receipts before credit.",
+      "area": "warehouse",
+      "reason": "Orders remain unverified"
+    },
+    {
+      "action": "Keep the recovery operator in the procedure.",
+      "area": "assembly",
+      "reason": "Assisted retry required"
+    },
+    {
+      "action": "Review incident latency before changing dispatch.",
+      "area": "benchmark",
+      "reason": "Mean recovery time increased"
+    }
+  ],
+  "physical_authorized": false,
+  "production_release": "HOLD"
+}

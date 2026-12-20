@@ -1,0 +1,269 @@
+{
+  "match": {
+    "review": {
+      "status": "REVIEW",
+      "fields": {
+        "issues": [],
+        "historical_qos_match": false,
+        "policies": {
+          "reliability": {
+            "verdict": "compatible"
+          }
+        }
+      }
+    },
+    "hold": {
+      "status": "HOLD",
+      "fields": {
+        "issues": [
+          "reliability incompatible"
+        ],
+        "policies": {
+          "reliability": {
+            "verdict": "incompatible"
+          }
+        }
+      }
+    },
+    "challenge": {
+      "replace": [
+        "subscriber",
+        "durability"
+      ],
+      "with": "TRANSIENT_LOCAL",
+      "why": "A volatile publisher cannot satisfy a transient-local subscriber even with adequate reliability.",
+      "status": "HOLD",
+      "fields": {
+        "issues": [
+          "durability incompatible"
+        ],
+        "policies": {
+          "durability": {
+            "verdict": "incompatible"
+          }
+        }
+      }
+    }
+  },
+  "inspect": {
+    "review": {
+      "status": "REVIEW",
+      "fields": {
+        "usable": 3,
+        "total": 4,
+        "missing": 1,
+        "outside_bounds": 0,
+        "observed_range_m": [
+          0.2,
+          5.0
+        ]
+      }
+    },
+    "hold": {
+      "status": "HOLD",
+      "fields": {
+        "usable": 1,
+        "total": 4,
+        "missing": 1,
+        "outside_bounds": 2,
+        "issues": [
+          "insufficient usable rays"
+        ]
+      }
+    },
+    "challenge": {
+      "replace": [
+        "min_valid_fraction"
+      ],
+      "with": 0.751,
+      "why": "Three of four beams fall just short of a 75.1 percent threshold.",
+      "status": "HOLD",
+      "fields": {
+        "usable": 3,
+        "valid_fraction": 0.75,
+        "issues": [
+          "insufficient usable rays"
+        ]
+      }
+    }
+  },
+  "trace": {
+    "review": {
+      "status": "REVIEW",
+      "fields": {
+        "requested_ns": 10000000000,
+        "sensor_to_parent": [
+          "laser",
+          "base_link",
+          "odom",
+          "map"
+        ],
+        "issues": []
+      }
+    },
+    "hold": {
+      "status": "HOLD",
+      "fields": {
+        "requested_ns": 8000000000,
+        "issues": [
+          "requested time precedes base_link history",
+          "requested time precedes odom history"
+        ]
+      }
+    },
+    "challenge": {
+      "replace": [
+        "stamp"
+      ],
+      "with": {
+        "sec": 11,
+        "nanosec": 1
+      },
+      "why": "One nanosecond beyond both dynamic windows is enough to block the trace.",
+      "status": "HOLD",
+      "fields": {
+        "requested_ns": 11000000001,
+        "issues": [
+          "requested time follows base_link history",
+          "requested time follows odom history"
+        ]
+      }
+    }
+  },
+  "reconcile": {
+    "review": {
+      "status": "REVIEW",
+      "fields": {
+        "issues": [],
+        "reports": {
+          "match": {
+            "status": "REVIEW"
+          },
+          "inspect": {
+            "status": "REVIEW"
+          },
+          "trace": {
+            "status": "REVIEW"
+          }
+        },
+        "captures": {
+          "match": "run_27",
+          "inspect": "run_27",
+          "trace": "run_27"
+        }
+      }
+    },
+    "hold": {
+      "status": "HOLD",
+      "fields": {
+        "issues": [
+          "different capture IDs"
+        ],
+        "reports": {
+          "match": {
+            "status": "REVIEW"
+          },
+          "inspect": {
+            "status": "REVIEW"
+          },
+          "trace": {
+            "status": "REVIEW"
+          }
+        },
+        "captures": {
+          "trace": "run_28"
+        }
+      }
+    },
+    "challenge": {
+      "replace": [
+        "trace",
+        "stamp",
+        "nanosec"
+      ],
+      "with": 1,
+      "why": "An in-window transform lookup still needs to match the scan timestamp exactly.",
+      "status": "HOLD",
+      "fields": {
+        "issues": [
+          "transform request differs from first-ray time"
+        ],
+        "reports": {
+          "match": {
+            "status": "REVIEW"
+          },
+          "inspect": {
+            "status": "REVIEW"
+          },
+          "trace": {
+            "status": "REVIEW"
+          }
+        }
+      }
+    }
+  },
+  "compare": {
+    "review": {
+      "status": "REVIEW",
+      "fields": {
+        "comparisons": [
+          {
+            "name": "elbow",
+            "position": -1.2,
+            "unit": "rad",
+            "within_limits": true
+          },
+          {
+            "name": "slide",
+            "position": 0.03,
+            "unit": "m",
+            "within_limits": true
+          }
+        ]
+      }
+    },
+    "hold": {
+      "status": "HOLD",
+      "fields": {
+        "comparisons": [
+          {
+            "name": "elbow",
+            "within_limits": true
+          },
+          {
+            "name": "slide",
+            "position": 0.041,
+            "within_limits": false
+          }
+        ],
+        "issues": [
+          "slide position outside model limits"
+        ]
+      }
+    },
+    "challenge": {
+      "replace": [
+        "state",
+        "position",
+        0
+      ],
+      "with": 0.04,
+      "why": "The slide exactly at the model upper bound should remain eligible for offline review.",
+      "status": "REVIEW",
+      "fields": {
+        "issues": [],
+        "comparisons": [
+          {
+            "name": "elbow",
+            "within_limits": true
+          },
+          {
+            "name": "slide",
+            "position": 0.04,
+            "within_limits": true
+          }
+        ]
+      }
+    }
+  }
+}

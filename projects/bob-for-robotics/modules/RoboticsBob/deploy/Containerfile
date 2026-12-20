@@ -1,0 +1,26 @@
+# Site-supplied, locally staged images. Use the same Python runtime for both stages.
+ARG PYTHON_IMAGE
+ARG WHEELS_IMAGE
+FROM ${WHEELS_IMAGE} AS wheels
+FROM ${PYTHON_IMAGE} AS dependencies
+USER 0
+COPY --from=wheels /wheelhouse /wheelhouse
+COPY requirements.txt /install/requirements.txt
+RUN python -B -m venv /opt/venv && \
+    /opt/venv/bin/python -B -m pip install --disable-pip-version-check --no-cache-dir --no-index \
+        --find-links=/wheelhouse --only-binary=:all: -r /install/requirements.txt && \
+    /opt/venv/bin/python -B -m pip check
+
+FROM ${PYTHON_IMAGE}
+USER 0
+COPY --from=dependencies /opt/venv /opt/venv
+WORKDIR /opt/roboticsbob
+COPY requirements.txt requirements-macos-arm64.lock engine.py partner.py partner.json routes.json ./
+COPY enterprise/ ./enterprise/
+COPY rb/ ./rb/
+RUN chmod -R a+rX /opt/venv /opt/roboticsbob
+ENV PATH="/opt/venv/bin:${PATH}" HOME=/tmp XDG_CACHE_HOME=/tmp/cache \
+    PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+USER 1001
+ENTRYPOINT ["python","-B","-m","enterprise"]
+CMD ["demo","/results/flight","--benchmark"]

@@ -1,0 +1,391 @@
+[
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiasset?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus&oslc.pageSize=100"
+    },
+    "response": 503,
+    "sha256": "663c77f8d72134fd914e54f06fd59d5e3746b33310d1d3e1de09e6fa2535a8a5"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiasset?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "663c77f8d72134fd914e54f06fd59d5e3746b33310d1d3e1de09e6fa2535a8a5"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "client_observed": "TIMEOUT",
+    "request": {
+      "body": {
+        "assetnum": "C101",
+        "description": "RB ROTATION DETECTED d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+        "siteid": "PLANT1",
+        "worktype": "CM"
+      },
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "properties": "siteid,assetnum,status,wonum,description,worktype",
+        "transactionid": "fe0fe4077cf686ed32650486a33f61cd"
+      },
+      "method": "POST",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1"
+    },
+    "response": 201,
+    "sha256": "a6aac123ae24ddc03ad9ef2e37b0edbfeac6188ac70bff0f8b798e268b961a09"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": {
+        "_rowstamp": "3",
+        "description": "RB ROTATION REWORK f09656fd3e1eb669ff5168d34052177ca485770f1e5a7380929bbfb0a52323ea"
+      },
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "patchtype": "MERGE",
+        "properties": "siteid,assetnum,status,wonum,description,worktype",
+        "transactionid": "4f303a5cf9d2f10a12be77bba1939c11",
+        "x-method-override": "PATCH"
+      },
+      "method": "POST",
+      "path": "/maximo/api/os/mxapiwodetail/4?lean=1"
+    },
+    "response": 200,
+    "sha256": "c0c510c456c5d62bfbeed14c99010a2ccac5483692d124bdc11863e8d5cac4cf"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": {
+        "_rowstamp": "4",
+        "description": "RB ROTATION VERIFIED d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61"
+      },
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "patchtype": "MERGE",
+        "properties": "siteid,assetnum,status,wonum,description,worktype",
+        "transactionid": "49cc1b8b422df77e5c42e1d26ea6457b",
+        "x-method-override": "PATCH"
+      },
+      "method": "POST",
+      "path": "/maximo/api/os/mxapiwodetail/4?lean=1"
+    },
+    "response": 200,
+    "sha256": "af18ef3590539a1fedf5e88e6953fa4408b867fffc3f160066befdc1c5c4948d"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiasset?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "19ca654978d3a852ac21083355af16d0dac233a007f41978f7a81ddfd7bb0943"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": {
+        "_rowstamp": "1",
+        "description": "RB ROTATION DETECTED b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c"
+      },
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "patchtype": "MERGE",
+        "properties": "siteid,assetnum,status,wonum,description,worktype",
+        "transactionid": "bd071594d6b547d0b92287c0d5304716",
+        "x-method-override": "PATCH"
+      },
+      "method": "POST",
+      "path": "/maximo/api/os/mxapiwodetail/3?lean=1"
+    },
+    "response": 200,
+    "sha256": "e65f4038db4df61b34a637664dc293665066b0f512a848e125947107d496c969"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": {
+        "_rowstamp": "3",
+        "description": "RB ROTATION VERIFIED 2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133"
+      },
+      "headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "patchtype": "MERGE",
+        "properties": "siteid,assetnum,status,wonum,description,worktype",
+        "transactionid": "27558b95b1445a4931ec58cc17393813",
+        "x-method-override": "PATCH"
+      },
+      "method": "POST",
+      "path": "/maximo/api/os/mxapiwodetail/3?lean=1"
+    },
+    "response": 200,
+    "sha256": "da013cf2b62cdd1404240dc049031aa455cec31d0891732408fbace9bc5447c3"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C101%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "a05ed1d780c909dfd24012282e352ee596458080593eda39d6b341f13f646493"
+  },
+  {
+    "request": {
+      "body": null,
+      "headers": {
+        "Accept": "application/json"
+      },
+      "method": "GET",
+      "path": "/maximo/api/os/mxapiwodetail?lean=1&oslc.where=siteid%3D%22PLANT1%22+and+assetnum%3D%22C102%22&oslc.select=siteid%2Cassetnum%2Cstatus%2Cwonum%2Cdescription%2Cworktype&oslc.pageSize=100"
+    },
+    "response": 200,
+    "sha256": "9cbc3b0db5f0910a8db599e12707b86dce05865c614f223005c3f8f29fb6d151"
+  }
+]

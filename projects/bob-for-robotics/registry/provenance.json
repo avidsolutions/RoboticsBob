@@ -1,0 +1,10 @@
+{
+  "inventory": "RELEASE-SHA256SUMS",
+  "package_id": "bob-for-robotics",
+  "signed": false,
+  "source": [
+    "RoboticsBob"
+  ],
+  "standard_version": "1.0.0",
+  "version": "1.1.0"
+}

@@ -1,0 +1,15 @@
+{
+  "assumptions": [
+    "cube_mm",
+    "link1_mm",
+    "link2_mm"
+  ],
+  "scope": "SIMULATION_ONLY",
+  "spec": {
+    "cube_mm": 20,
+    "link1_mm": 120,
+    "link2_mm": 100,
+    "name": "PicoSCARA",
+    "payload_g": 10
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "measures": [
+    "time to first verified output",
+    "repeated setup questions",
+    "failed and stale probes",
+    "time to restore a new workstation",
+    "successful independent reproductions",
+    "completed and independently verified tasks",
+    "recovery and human interventions",
+    "late or unverified orders",
+    "downtime and utilization",
+    "energy and cost per verified outcome",
+    "illustrative return on investment"
+  ],
+  "enterprise_report": "docs/enterprise.md"
+}

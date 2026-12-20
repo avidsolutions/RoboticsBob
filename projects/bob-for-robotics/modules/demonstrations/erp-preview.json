@@ -1,0 +1,103 @@
+{
+  "entries": [
+    {
+      "cost_cents": 6460,
+      "evidence": {
+        "confirmed": 2,
+        "orders": [
+          "W3",
+          "W4"
+        ],
+        "system": "EAM"
+      },
+      "modeled_value_cents": 22000,
+      "source": "maintenance"
+    },
+    {
+      "cost_cents": 99587,
+      "evidence": {
+        "confirmed": 999,
+        "delivered": 1000,
+        "exceptions": {
+          "damage-hold": 1
+        },
+        "inventory": {
+          "confirmed_by_sku": {
+            "SKU-01": 34,
+            "SKU-02": 31,
+            "SKU-03": 44,
+            "SKU-04": 41,
+            "SKU-05": 40,
+            "SKU-06": 35,
+            "SKU-07": 41,
+            "SKU-08": 37,
+            "SKU-09": 37,
+            "SKU-10": 32,
+            "SKU-11": 44,
+            "SKU-12": 36,
+            "SKU-13": 42,
+            "SKU-14": 36,
+            "SKU-15": 40,
+            "SKU-16": 34,
+            "SKU-17": 45,
+            "SKU-18": 48,
+            "SKU-19": 41,
+            "SKU-20": 37,
+            "SKU-21": 48,
+            "SKU-22": 49,
+            "SKU-23": 38,
+            "SKU-24": 45,
+            "SKU-25": 44
+          },
+          "in_transit_or_held_by_sku": {
+            "SKU-04": 1
+          },
+          "picked_by_sku": {
+            "SKU-01": 34,
+            "SKU-02": 31,
+            "SKU-03": 44,
+            "SKU-04": 42,
+            "SKU-05": 40,
+            "SKU-06": 35,
+            "SKU-07": 41,
+            "SKU-08": 37,
+            "SKU-09": 37,
+            "SKU-10": 32,
+            "SKU-11": 44,
+            "SKU-12": 36,
+            "SKU-13": 42,
+            "SKU-14": 36,
+            "SKU-15": 40,
+            "SKU-16": 34,
+            "SKU-17": 45,
+            "SKU-18": 48,
+            "SKU-19": 41,
+            "SKU-20": 37,
+            "SKU-21": 48,
+            "SKU-22": 49,
+            "SKU-23": 38,
+            "SKU-24": 45,
+            "SKU-25": 44
+          }
+        },
+        "late": 25,
+        "system": "WMS"
+      },
+      "modeled_value_cents": 1998000,
+      "source": "warehouse"
+    },
+    {
+      "cost_cents": 75,
+      "evidence": {
+        "confirmed": 2,
+        "final_receipt": "29b098f3e24ab314e096081039e43b389072002d94885ad4f73cdbb59ebd2103",
+        "lot": "kit-001",
+        "system": "MES"
+      },
+      "modeled_value_cents": 300,
+      "source": "assembly"
+    }
+  ],
+  "posted": false,
+  "scope": "ERP preview in USD, simulation only"
+}

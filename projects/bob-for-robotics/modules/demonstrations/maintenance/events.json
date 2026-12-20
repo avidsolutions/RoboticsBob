@@ -1,0 +1,709 @@
+[
+  {
+    "actor": "patrol_A",
+    "data": {
+      "at_s": 115,
+      "capture_sha256": "925e7026f256afde8e2da0d2e07102e478931aff1f74d20d10eb9ade97c1b48c",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observed_s": 115,
+      "order": null,
+      "phase": "INSPECT",
+      "score": 9.98926,
+      "status": null,
+      "temperature_z": 8.00131,
+      "vibration_z": 9.98926
+    },
+    "kind": "reading",
+    "subject": "C101"
+  },
+  {
+    "actor": "patrol_A",
+    "data": {
+      "at_s": 115,
+      "capture_sha256": "925e7026f256afde8e2da0d2e07102e478931aff1f74d20d10eb9ade97c1b48c",
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "risk": "bearing anomaly hypothesis",
+      "status": null
+    },
+    "kind": "abnormal",
+    "subject": "C101"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 130,
+      "capture_sha256": "b0406cb600f4817096e5b96353adc0caa917662ab142b0772ed3e4745e15555c",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observed_s": 130,
+      "order": null,
+      "phase": "REQUEST",
+      "score": 9.81616,
+      "status": null,
+      "temperature_z": 8.66744,
+      "vibration_z": 9.81616
+    },
+    "kind": "reading",
+    "subject": "C101"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 130,
+      "capture_sha256": "b0406cb600f4817096e5b96353adc0caa917662ab142b0772ed3e4745e15555c",
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "risk": "bearing anomaly hypothesis",
+      "status": null
+    },
+    "kind": "abnormal",
+    "subject": "C101"
+  },
+  {
+    "actor": "plan_1",
+    "data": {
+      "at_s": 130,
+      "count": 2,
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "status": null
+    },
+    "kind": "alerts_correlated",
+    "subject": "C101"
+  },
+  {
+    "actor": "gateway",
+    "data": {
+      "at_s": 130,
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "status": null
+    },
+    "kind": "capture_replay",
+    "subject": "C101"
+  },
+  {
+    "actor": "plan_1",
+    "data": {
+      "assigned_to": "tech_1",
+      "at_s": 145,
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "raw": {
+        "alias": "conveyor",
+        "ambient_c": 21.0,
+        "load": 0.65,
+        "site": "PLANT1",
+        "source": "survey_B",
+        "tag": "C101",
+        "temperature_k": 309.356138,
+        "tick": 145,
+        "velocity_m_s": 0.002004259
+      },
+      "review": "manual reconciliation",
+      "status": null
+    },
+    "kind": "ambiguous_held",
+    "subject": "C101"
+  },
+  {
+    "actor": "gateway",
+    "data": {
+      "at_s": 149,
+      "attempt": 1,
+      "delay_s": 1,
+      "incident": "INC101",
+      "order": null,
+      "phase": "REQUEST",
+      "status": null
+    },
+    "kind": "read_backoff",
+    "subject": "C101"
+  },
+  {
+    "actor": "plan_1",
+    "data": {
+      "asset_status": "OPERATING",
+      "at_s": 150,
+      "disposition": "create",
+      "evidence": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+      "incident": "INC101",
+      "order": null,
+      "phase": "PENDING",
+      "prior_verified_orders": 1,
+      "priority": "recurring",
+      "status": null
+    },
+    "kind": "approval_requested",
+    "subject": "C101"
+  },
+  {
+    "actor": "approve_1",
+    "data": {
+      "at_s": 180,
+      "evidence": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+      "incident": "INC101",
+      "order": null,
+      "phase": "RECONCILING",
+      "status": null
+    },
+    "kind": "approved",
+    "subject": "C101"
+  },
+  {
+    "actor": "gateway",
+    "data": {
+      "at_s": 180,
+      "incident": "INC101",
+      "order": null,
+      "phase": "RECONCILING",
+      "request": "a6aac123ae24ddc03ad9ef2e37b0edbfeac6188ac70bff0f8b798e268b961a09",
+      "status": null
+    },
+    "kind": "ack_unknown",
+    "subject": "C101"
+  },
+  {
+    "actor": "gateway",
+    "data": {
+      "at_s": 182,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "RECONCILING",
+      "status": null
+    },
+    "kind": "ack_reconciled",
+    "subject": "C101"
+  },
+  {
+    "actor": "approve_1",
+    "data": {
+      "at_s": 182,
+      "evidence": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "AUTHORIZED",
+      "status": "APPR"
+    },
+    "kind": "order_created",
+    "subject": "C101"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 182,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "AUTHORIZED",
+      "reviewed_record_sha256": "aa8bfa03d96407ca62dedd7b68583e188b01818574e3300dd5e9d917f32d9110",
+      "status": "INPRG"
+    },
+    "kind": "technician_review",
+    "subject": "C101"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 812,
+      "business_complete": false,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "status": "INPRG"
+    },
+    "kind": "repair_reported",
+    "subject": "C101"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 827,
+      "capture_sha256": "3e16a0ffd69c044abe6e199a234a369cbcbdd45d650a8ecba621f842431fb601",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observed_s": 827,
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 9.41617,
+      "status": "INPRG",
+      "temperature_z": 7.09622,
+      "vibration_z": 9.41617
+    },
+    "kind": "reading",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "accepted": false,
+      "at_s": 827,
+      "drop": 0.04075,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 9.41617,
+      "sha256": "3e16a0ffd69c044abe6e199a234a369cbcbdd45d650a8ecba621f842431fb601",
+      "status": "INPRG"
+    },
+    "kind": "verification_sample",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "at_s": 827,
+      "evidence": "f09656fd3e1eb669ff5168d34052177ca485770f1e5a7380929bbfb0a52323ea",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REWORK",
+      "report": {
+        "asset": "C101",
+        "before": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+        "incident": "INC101",
+        "model": "bearing-residual-v1",
+        "observations": [
+          {
+            "accepted": false,
+            "at_s": 827,
+            "drop": 0.04075,
+            "score": 9.41617,
+            "sha256": "3e16a0ffd69c044abe6e199a234a369cbcbdd45d650a8ecba621f842431fb601"
+          }
+        ],
+        "order": "W4",
+        "repair_s": 812,
+        "result": "REWORK",
+        "verifier": "verify_1"
+      },
+      "status": "INPRG"
+    },
+    "kind": "reinspection_failed",
+    "subject": "C101"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 827,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REWORK",
+      "reviewed_record_sha256": "f683c75587de2c2bcfaa5ea7deb2f774f1f98ed826948e9ddcf177791a46f5a4",
+      "status": "INPRG"
+    },
+    "kind": "technician_review",
+    "subject": "C101"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 1457,
+      "business_complete": false,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "status": "INPRG"
+    },
+    "kind": "repair_reported",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "at_s": 1472,
+      "decision": "HOLD",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "raw": {
+        "alias": "north-conveyor",
+        "ambient_c": 21.0,
+        "load": 0.65,
+        "site": "PLANT1",
+        "source": "survey_B",
+        "tag": "C101",
+        "temperature_k": 306.34983,
+        "tick": 1456,
+        "velocity_m_s": 0.001510237
+      },
+      "status": "INPRG"
+    },
+    "kind": "stale_rejected",
+    "subject": "C101"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 1487,
+      "capture_sha256": "444481235fba57a407946ac636abbd51fe6485c04ebce0f40592247d624b2718",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observed_s": 1487,
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 1.11224,
+      "status": "INPRG",
+      "temperature_z": 1.11224,
+      "vibration_z": 0.15311
+    },
+    "kind": "reading",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "accepted": true,
+      "at_s": 1487,
+      "drop": 0.88669,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 1.11224,
+      "sha256": "444481235fba57a407946ac636abbd51fe6485c04ebce0f40592247d624b2718",
+      "status": "INPRG"
+    },
+    "kind": "verification_sample",
+    "subject": "C101"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 1502,
+      "capture_sha256": "26bde9fa9205c524baa00203830c1dee8edb0fc1f8d2a26d1fb8de1905e038e7",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observed_s": 1502,
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 0.55016,
+      "status": "INPRG",
+      "temperature_z": 0.11412,
+      "vibration_z": 0.55016
+    },
+    "kind": "reading",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "accepted": true,
+      "at_s": 1502,
+      "drop": 0.94395,
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "REPAIRED",
+      "score": 0.55016,
+      "sha256": "26bde9fa9205c524baa00203830c1dee8edb0fc1f8d2a26d1fb8de1905e038e7",
+      "status": "INPRG"
+    },
+    "kind": "verification_sample",
+    "subject": "C101"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "at_s": 1502,
+      "evidence": "d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "VERIFIED",
+      "report": {
+        "asset": "C101",
+        "before": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+        "incident": "INC101",
+        "model": "bearing-residual-v1",
+        "observations": [
+          {
+            "accepted": true,
+            "at_s": 1487,
+            "drop": 0.88669,
+            "score": 1.11224,
+            "sha256": "444481235fba57a407946ac636abbd51fe6485c04ebce0f40592247d624b2718"
+          },
+          {
+            "accepted": true,
+            "at_s": 1502,
+            "drop": 0.94395,
+            "score": 0.55016,
+            "sha256": "26bde9fa9205c524baa00203830c1dee8edb0fc1f8d2a26d1fb8de1905e038e7"
+          }
+        ],
+        "order": "W4",
+        "repair_s": 1457,
+        "result": "VERIFIED",
+        "verifier": "verify_1"
+      },
+      "status": "INPRG"
+    },
+    "kind": "verification_passed",
+    "subject": "C101"
+  },
+  {
+    "actor": "close_1",
+    "data": {
+      "at_s": 1532,
+      "evidence": "d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "VERIFIED",
+      "status": "INPRG"
+    },
+    "kind": "closure_approved",
+    "subject": "C101"
+  },
+  {
+    "actor": "close_1",
+    "data": {
+      "at_s": 1532,
+      "business_complete": true,
+      "evidence": "d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61",
+      "incident": "INC101",
+      "order": "W4",
+      "phase": "CLOSED",
+      "status": "CLOSE"
+    },
+    "kind": "closure_confirmed",
+    "subject": "C101"
+  },
+  {
+    "actor": "patrol_A",
+    "data": {
+      "at_s": 1577,
+      "capture_sha256": "98396e0e333f057de9f3ff2f93da480e14f127a69f670c434e00da06ab96ac8b",
+      "incident": "INC102",
+      "model": "bearing-residual-v1",
+      "observed_s": 1577,
+      "order": null,
+      "phase": "INSPECT",
+      "score": 11.52626,
+      "status": null,
+      "temperature_z": 8.51616,
+      "vibration_z": 11.52626
+    },
+    "kind": "reading",
+    "subject": "C102"
+  },
+  {
+    "actor": "patrol_A",
+    "data": {
+      "at_s": 1577,
+      "capture_sha256": "98396e0e333f057de9f3ff2f93da480e14f127a69f670c434e00da06ab96ac8b",
+      "incident": "INC102",
+      "order": null,
+      "phase": "REQUEST",
+      "risk": "bearing anomaly hypothesis",
+      "status": null
+    },
+    "kind": "abnormal",
+    "subject": "C102"
+  },
+  {
+    "actor": "plan_1",
+    "data": {
+      "asset_status": "OPERATING",
+      "at_s": 1581,
+      "disposition": "update",
+      "evidence": "b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "PENDING",
+      "prior_verified_orders": 1,
+      "priority": "recurring",
+      "status": "APPR"
+    },
+    "kind": "approval_requested",
+    "subject": "C102"
+  },
+  {
+    "actor": "approve_1",
+    "data": {
+      "at_s": 1611,
+      "evidence": "b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "RECONCILING",
+      "status": "APPR"
+    },
+    "kind": "approved",
+    "subject": "C102"
+  },
+  {
+    "actor": "approve_1",
+    "data": {
+      "at_s": 1611,
+      "evidence": "b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "AUTHORIZED",
+      "status": "APPR"
+    },
+    "kind": "existing_updated",
+    "subject": "C102"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 1611,
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "AUTHORIZED",
+      "reviewed_record_sha256": "156d12cc0fd5787a22bd716fcca250d64a09f1d911d54c93294444c4c16ef3e9",
+      "status": "INPRG"
+    },
+    "kind": "technician_review",
+    "subject": "C102"
+  },
+  {
+    "actor": "tech_1",
+    "data": {
+      "at_s": 2241,
+      "business_complete": false,
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "REPAIRED",
+      "status": "INPRG"
+    },
+    "kind": "repair_reported",
+    "subject": "C102"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 2256,
+      "capture_sha256": "6a6270cdf86d8d185b8eb2849a7408d76aedd4d72f24cdcd0686881b5e006698",
+      "incident": "INC102",
+      "model": "bearing-residual-v1",
+      "observed_s": 2256,
+      "order": "W3",
+      "phase": "REPAIRED",
+      "score": 0.8396,
+      "status": "INPRG",
+      "temperature_z": 0.8396,
+      "vibration_z": 0.58033
+    },
+    "kind": "reading",
+    "subject": "C102"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "accepted": true,
+      "at_s": 2256,
+      "drop": 0.92716,
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "REPAIRED",
+      "score": 0.8396,
+      "sha256": "6a6270cdf86d8d185b8eb2849a7408d76aedd4d72f24cdcd0686881b5e006698",
+      "status": "INPRG"
+    },
+    "kind": "verification_sample",
+    "subject": "C102"
+  },
+  {
+    "actor": "survey_B",
+    "data": {
+      "at_s": 2271,
+      "capture_sha256": "f046566807da10c474b3592365ae11aa34c66175c608d325701032c283ee9c60",
+      "incident": "INC102",
+      "model": "bearing-residual-v1",
+      "observed_s": 2271,
+      "order": "W3",
+      "phase": "REPAIRED",
+      "score": 1.473,
+      "status": "INPRG",
+      "temperature_z": -1.473,
+      "vibration_z": -0.84911
+    },
+    "kind": "reading",
+    "subject": "C102"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "accepted": true,
+      "at_s": 2271,
+      "drop": 0.8722,
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "REPAIRED",
+      "score": 1.473,
+      "sha256": "f046566807da10c474b3592365ae11aa34c66175c608d325701032c283ee9c60",
+      "status": "INPRG"
+    },
+    "kind": "verification_sample",
+    "subject": "C102"
+  },
+  {
+    "actor": "verify_1",
+    "data": {
+      "at_s": 2271,
+      "evidence": "2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "VERIFIED",
+      "report": {
+        "asset": "C102",
+        "before": "b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c",
+        "incident": "INC102",
+        "model": "bearing-residual-v1",
+        "observations": [
+          {
+            "accepted": true,
+            "at_s": 2256,
+            "drop": 0.92716,
+            "score": 0.8396,
+            "sha256": "6a6270cdf86d8d185b8eb2849a7408d76aedd4d72f24cdcd0686881b5e006698"
+          },
+          {
+            "accepted": true,
+            "at_s": 2271,
+            "drop": 0.8722,
+            "score": 1.473,
+            "sha256": "f046566807da10c474b3592365ae11aa34c66175c608d325701032c283ee9c60"
+          }
+        ],
+        "order": "W3",
+        "repair_s": 2241,
+        "result": "VERIFIED",
+        "verifier": "verify_1"
+      },
+      "status": "INPRG"
+    },
+    "kind": "verification_passed",
+    "subject": "C102"
+  },
+  {
+    "actor": "close_1",
+    "data": {
+      "at_s": 2301,
+      "evidence": "2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "VERIFIED",
+      "status": "INPRG"
+    },
+    "kind": "closure_approved",
+    "subject": "C102"
+  },
+  {
+    "actor": "close_1",
+    "data": {
+      "at_s": 2301,
+      "business_complete": true,
+      "evidence": "2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133",
+      "incident": "INC102",
+      "order": "W3",
+      "phase": "CLOSED",
+      "status": "CLOSE"
+    },
+    "kind": "closure_confirmed",
+    "subject": "C102"
+  }
+]

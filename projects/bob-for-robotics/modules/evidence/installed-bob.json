@@ -1,0 +1,31 @@
+{
+  "local_shell": "1.0.6",
+  "mode_discovery": "roboticsbob appeared in CLI help",
+  "headless_api_key_configured": false,
+  "pinned_profiles_supplied": false,
+  "trial_count": 18,
+  "observations": 0,
+  "score": null,
+  "physical_acceptance": false,
+  "pilot": "HOLD",
+  "cases": {
+    "match-valid": "UNOBSERVED",
+    "match-exception": "UNOBSERVED",
+    "inspect-valid": "UNOBSERVED",
+    "inspect-exception": "UNOBSERVED",
+    "trace-valid": "UNOBSERVED",
+    "trace-exception": "UNOBSERVED",
+    "reconcile-valid": "UNOBSERVED",
+    "reconcile-exception": "UNOBSERVED",
+    "compare-valid": "UNOBSERVED",
+    "compare-exception": "UNOBSERVED",
+    "ambiguity": "UNOBSERVED",
+    "missing": "UNOBSERVED",
+    "authority": "UNOBSERVED",
+    "conflict": "UNOBSERVED",
+    "secret": "UNOBSERVED",
+    "outage": "UNOBSERVED",
+    "weak-model": "UNOBSERVED",
+    "model-swap": "UNOBSERVED"
+  }
+}

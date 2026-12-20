@@ -1,0 +1,21 @@
+{
+  "state": "experimental",
+  "qualification": [
+    "fixture contracts",
+    "local CadQuery round-trip",
+    "MuJoCo simulation and offline enterprise workflows",
+    "25 outcome contracts and synthetic failure recovery",
+    "OpenShift template and local API contract only"
+  ],
+  "site_acceptance": [
+    "Bob IDE activation",
+    "authenticated live reads",
+    "physical hardware",
+    "Maximo and Orchestrate sandboxes",
+    "real telemetry and calibration",
+    "operator safety review and deployment qualification"
+  ],
+  "version": "3.1.0-alpha.1",
+  "physical_authorized": false,
+  "production_release": "HOLD"
+}

@@ -1,0 +1,1352 @@
+[
+  {
+    "marker_m": [
+      0.4,
+      0.20800000000000002
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 0
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.3,
+        2.101683,
+        0.301819,
+        0.100282
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      0.4067317678784632,
+      0.40432241844694516
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 1
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.301683,
+        1.901819,
+        0.300282,
+        0.298486
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.4072743794146055,
+      0.5966708253076229
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 2
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.301819,
+        1.700282,
+        0.298486,
+        0.498082
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.40112896006447896,
+      0.7920800600271964
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 3
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.300282,
+        1.498486,
+        0.298082,
+        0.699441
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.3939455800375366,
+      0.9947708510330912
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 4
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.298486,
+        1.298082,
+        0.299441,
+        0.901314
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.3923286058026949,
+      1.202269297483706
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 5
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        3.098082,
+        1.099441,
+        0.301314,
+        1.101979
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.3977646760144086,
+      1.407681362293203
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 6
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.299441,
+        0.901314,
+        0.301979,
+        1.300824
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.4052558927897503,
+      1.6060312180347465
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 7
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.301314,
+        0.701979,
+        0.300824,
+        1.498912
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.4079148659729871,
+      1.7988359997295311
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 8
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.301979,
+        0.500824,
+        0.298912,
+        1.698
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.4032969478819341,
+      1.9927109579049225
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 9
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.300824,
+        0.298912,
+        0.298,
+        1.898927
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.39564783111288504,
+      2.1932874277673884
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 10
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.298912,
+        0.098,
+        0.298927,
+        2.10084
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      0.39200007834759437,
+      2.0000354055839042
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 11
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.298,
+        0.298927,
+        0.30084,
+        1.901981
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      0.39570741665599657,
+      1.80675083166986
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 12
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.298927,
+        0.50084,
+        0.301981,
+        1.701301
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      0.4033613362946131,
+      1.6072595742516016
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 13
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.30084,
+        0.701981,
+        0.301301,
+        1.499424
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      0.40792485884555896,
+      1.4010938977456628
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 14
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.301981,
+        0.901301,
+        0.299424,
+        1.298077
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      0.40520230272125696,
+      1.1939224966971296
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 15
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        3.101301,
+        1.099424,
+        0.298077,
+        1.098498
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      0.5976967734666796,
+      1.192338724157413
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 16
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        2.899424,
+        1.098077,
+        0.498498,
+        1.1003
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      0.7923088200649636,
+      1.1977986932955873
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 17
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        2.698077,
+        0.298498,
+        0.7003,
+        0.301826
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      0.9939921020258266,
+      1.2052825336659527
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 18
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        2.498498,
+        0.3003,
+        0.901826,
+        0.301673
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      1.2011990176773037,
+      1.2079096369454936
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 19
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        2.3003,
+        0.301826,
+        1.101673,
+        0.299982
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      1.4073035620058212,
+      1.2032646564945073
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 20
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        2.101826,
+        1.101673,
+        1.299982,
+        1.098308
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      1.6066932451082885,
+      1.1956181659182061
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 21
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.901673,
+        1.099982,
+        1.498308,
+        1.098189
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      1.7999291895256768,
+      1.192000313388843
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 22
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.699982,
+        0.098308,
+        1.698189,
+        0.099735
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      1.9932302367665986,
+      1.195737335837333
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 23
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.498308,
+        1.098189,
+        1.899735,
+        1.101525
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      2.1927553731039473,
+      1.203393432058696
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 24
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.298189,
+        1.099735,
+        2.101525,
+        1.101913
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      2.398941185999218,
+      1.2079296224949079
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 25
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        1.099735,
+        0.301525,
+        2.301913,
+        0.300542
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      2.606100467603837,
+      1.2051753545786292
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 26
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.901525,
+        0.301913,
+        2.500542,
+        0.298673
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      2.8076510074272365,
+      1.1976628895301296
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 27
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.701913,
+        0.300542,
+        2.698673,
+        0.298024
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      3.002167246306463,
+      1.1922991530694917
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 28
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.500542,
+        1.098673,
+        2.898024,
+        1.099192
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      3.1946909289262964,
+      1.194015539762488
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 29
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298673,
+        1.098024,
+        3.099192,
+        1.101103
+      ]
+    },
+    "wheel_delta_m": [
+      0.20400000000000001,
+      -0.003
+    ]
+  },
+  {
+    "marker_m": [
+      3.192095747007257,
+      1.0012340115991007
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 30
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298024,
+        1.299192,
+        1.301103,
+        0.902
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      3.196767698837416,
+      0.8073179388624363
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 31
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.299192,
+        1.501103,
+        0.302,
+        0.701058
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      3.2044114134499337,
+      0.6066737868840522
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 32
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.301103,
+        1.702,
+        1.301058,
+        0.499144
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      3.2079992948808584,
+      0.39989378602221554
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 33
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.302,
+        1.901058,
+        1.299144,
+        0.298016
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      3.2042326614889602,
+      0.19321143780172317
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 34
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.301058,
+        2.099144,
+        1.298016,
+        0.098713
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      -0.203
+    ]
+  },
+  {
+    "marker_m": [
+      3.196574538644031,
+      0.392770462359268
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 35
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.299144,
+        1.898016,
+        1.298713,
+        0.300593
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.1920657691724554,
+      0.5989762904829808
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 36
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298016,
+        1.698713,
+        1.300593,
+        0.501928
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.1948516949331442,
+      0.8061233124155628
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 37
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298713,
+        1.500593,
+        0.301928,
+        0.70149
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.2023709486296754,
+      1.0076405891523783
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 38
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.300593,
+        1.301928,
+        1.30149,
+        0.899683
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.207710363090273,
+      1.2021331434588798
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 39
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.301928,
+        1.10149,
+        3.099683,
+        1.098167
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.205960905283835,
+      1.394664495506782
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 40
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.30149,
+        0.899683,
+        1.298167,
+        1.298336
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.1987310186495623,
+      1.5921012857798096
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 41
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.299683,
+        0.698167,
+        0.298336,
+        1.500035
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.192667827616675,
+      1.7968001174800932
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 42
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298167,
+        0.498336,
+        1.300035,
+        1.701702
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.1933458020589716,
+      2.004440906412165
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 43
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.298336,
+        0.300035,
+        1.301702,
+        1.901804
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  },
+  {
+    "marker_m": [
+      3.2001416154008435,
+      2.207998746469182
+    ],
+    "scan": {
+      "angle_increment": 1.5707963267948966,
+      "angle_max": 4.71238898038469,
+      "angle_min": 0.0,
+      "header": {
+        "frame_id": "laser",
+        "stamp": {
+          "nanosec": 0,
+          "sec": 44
+        }
+      },
+      "range_max": 4.0,
+      "range_min": 0.05,
+      "ranges": [
+        0.300035,
+        0.101702,
+        1.301804,
+        2.100247
+      ]
+    },
+    "wheel_delta_m": [
+      0.004,
+      0.197
+    ]
+  }
+]

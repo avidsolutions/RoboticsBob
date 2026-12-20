@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "RoboticsBob": {
+      "entry": [
+        "python3",
+        "-B",
+        "robotics.py",
+        "demo"
+      ],
+      "expect": [
+        "\"observation\": \"occluded\"",
+        "\"current\": \"unknown\"",
+        "\"current\": \"B\""
+      ],
+      "family": "robotics",
+      "inputs": [
+        "robotics.py"
+      ],
+      "sha256": {
+        "robotics.py": "376efa40e7947178ab85f3fb8a10a73a57f0498747efbde1f637f9c00ab99bf7"
+      },
+      "test": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "title": "RoboticsBob object tracking under occlusion"
+    }
+  },
+  "default": "RoboticsBob"
+}

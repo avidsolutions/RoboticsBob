@@ -1,0 +1,16 @@
+{
+  "risks": [
+    {
+      "risk": "Untrusted artifact instructions",
+      "control": "Treat CAD, bags and provider responses as data."
+    },
+    {
+      "risk": "Unintended actuation or charge",
+      "control": "Read-only direct probes; operator owns physical control and paid submission."
+    },
+    {
+      "risk": "Credential exposure",
+      "control": "Scoped environment references and no redirected bearer requests."
+    }
+  ]
+}

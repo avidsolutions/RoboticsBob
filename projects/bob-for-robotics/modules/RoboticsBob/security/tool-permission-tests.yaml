@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "direct HTTP probes use fixed HTTPS hosts and GET only",
+    "reject invalid identifiers before requests",
+    "cross-origin credential redirects blocked",
+    "fixture mode uses no network or hardware",
+    "invalid identity, stale approvals and tampered evidence fail closed",
+    "simulation review denies writes and unauthorized requests",
+    "site gateway requires a reviewed request grant"
+  ]
+}

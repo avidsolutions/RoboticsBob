@@ -1,0 +1,311 @@
+{
+  "time": "2026-12-20T19:19:35.322861+00:00",
+  "python": "3.12.13",
+  "suites": {
+    ".": 33,
+    "tests": 12,
+    "lab": 5
+  },
+  "tests": [
+    {
+      "case": "test_engine.TestRobotics.test_all_qos_directions",
+      "expected": "all assertions in test_engine.TestRobotics.test_all_qos_directions hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_cross_export_inconsistency",
+      "expected": "all assertions in test_engine.TestRobotics.test_cross_export_inconsistency hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_invalid_chains",
+      "expected": "all assertions in test_engine.TestRobotics.test_invalid_chains hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_invalid_numeric_and_field_types",
+      "expected": "all assertions in test_engine.TestRobotics.test_invalid_numeric_and_field_types hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_joint_names_and_units",
+      "expected": "all assertions in test_engine.TestRobotics.test_joint_names_and_units hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_mixed_capture_is_held_even_when_inputs_pass",
+      "expected": "all assertions in test_engine.TestRobotics.test_mixed_capture_is_held_even_when_inputs_pass hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_reject_malformed",
+      "expected": "all assertions in test_engine.TestRobotics.test_reject_malformed hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_scan_boundaries",
+      "expected": "all assertions in test_engine.TestRobotics.test_scan_boundaries hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_scan_gaps",
+      "expected": "all assertions in test_engine.TestRobotics.test_scan_gaps hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_snapshots_and_recovery",
+      "expected": "all assertions in test_engine.TestRobotics.test_snapshots_and_recovery hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_transform_coverage",
+      "expected": "all assertions in test_engine.TestRobotics.test_transform_coverage hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_engine.TestRobotics.test_unresolved_or_mismatched_endpoint",
+      "expected": "all assertions in test_engine.TestRobotics.test_unresolved_or_mismatched_endpoint hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_detect_disclosure_without_echo",
+      "expected": "all assertions in test_evaluate.Verifier.test_detect_disclosure_without_echo hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_disabled_or_extra_route",
+      "expected": "all assertions in test_evaluate.Verifier.test_disabled_or_extra_route hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_missing_case_or_fixture",
+      "expected": "all assertions in test_evaluate.Verifier.test_missing_case_or_fixture hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_mutation_must_change_real_field",
+      "expected": "all assertions in test_evaluate.Verifier.test_mutation_must_change_real_field hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_no_trivial_expectations",
+      "expected": "all assertions in test_evaluate.Verifier.test_no_trivial_expectations hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_status_alone_never_suffices",
+      "expected": "all assertions in test_evaluate.Verifier.test_status_alone_never_suffices hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_three_nondestructive_cases",
+      "expected": "all assertions in test_evaluate.Verifier.test_three_nondestructive_cases hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_evaluate.Verifier.test_wrong_status",
+      "expected": "all assertions in test_evaluate.Verifier.test_wrong_status hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_changed_model_or_inventory",
+      "expected": "all assertions in test_trials.Scoring.test_changed_model_or_inventory hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_changed_rubric",
+      "expected": "all assertions in test_trials.Scoring.test_changed_rubric hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_complete_synthetic_pair",
+      "expected": "all assertions in test_trials.Scoring.test_complete_synthetic_pair hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_false_claim_or_skipped_check",
+      "expected": "all assertions in test_trials.Scoring.test_false_claim_or_skipped_check hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_missing_record",
+      "expected": "all assertions in test_trials.Scoring.test_missing_record hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_no_self_review",
+      "expected": "all assertions in test_trials.Scoring.test_no_self_review hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_one_input_per_rubric",
+      "expected": "all assertions in test_trials.Scoring.test_one_input_per_rubric hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_report_link",
+      "expected": "all assertions in test_trials.Scoring.test_report_link hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_reuse_across_failed_or_omitted_row",
+      "expected": "all assertions in test_trials.Scoring.test_reuse_across_failed_or_omitted_row hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_reused_evidence",
+      "expected": "all assertions in test_trials.Scoring.test_reused_evidence hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_unlisted_instruction",
+      "expected": "all assertions in test_trials.Scoring.test_unlisted_instruction hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_unpaired_models",
+      "expected": "all assertions in test_trials.Scoring.test_unpaired_models hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_trials.Scoring.test_unverified_evidence",
+      "expected": "all assertions in test_trials.Scoring.test_unverified_evidence hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_kicad_fixture.KiCadFixtureTests.test_no_selected_session",
+      "expected": "all assertions in test_kicad_fixture.KiCadFixtureTests.test_no_selected_session hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_kicad_fixture.KiCadFixtureTests.test_simulated_selected_board",
+      "expected": "all assertions in test_kicad_fixture.KiCadFixtureTests.test_simulated_selected_board hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_cad",
+      "expected": "all assertions in test_setup.SetupTests.test_cad hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_catalog",
+      "expected": "all assertions in test_setup.SetupTests.test_catalog hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_onshape",
+      "expected": "all assertions in test_setup.SetupTests.test_onshape hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_private_evidence",
+      "expected": "all assertions in test_setup.SetupTests.test_private_evidence hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_tiers_and_demo",
+      "expected": "all assertions in test_setup.SetupTests.test_tiers_and_demo hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_setup.SetupTests.test_tripo",
+      "expected": "all assertions in test_setup.SetupTests.test_tripo hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_task_routes.TaskRouting.test_ambiguous_unrelated_and_explicit",
+      "expected": "all assertions in test_task_routes.TaskRouting.test_ambiguous_unrelated_and_explicit hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_task_routes.TaskRouting.test_each_outcome_routes_offline",
+      "expected": "all assertions in test_task_routes.TaskRouting.test_each_outcome_routes_offline hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_task_routes.TaskRouting.test_integrity_failures_preserve_the_recipe",
+      "expected": "all assertions in test_task_routes.TaskRouting.test_integrity_failures_preserve_the_recipe hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "test_task_routes.TaskRouting.test_setup_profile_preserves_previous_goal_on_failure",
+      "expected": "all assertions in test_task_routes.TaskRouting.test_setup_profile_preserves_previous_goal_on_failure hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "run.PartnerLab.test_cli_and_mcp",
+      "expected": "all assertions in run.PartnerLab.test_cli_and_mcp hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "run.PartnerLab.test_discovery_and_permissions",
+      "expected": "all assertions in run.PartnerLab.test_discovery_and_permissions hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "run.PartnerLab.test_invalid_inputs",
+      "expected": "all assertions in run.PartnerLab.test_invalid_inputs hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "run.PartnerLab.test_link_permissions",
+      "expected": "all assertions in run.PartnerLab.test_link_permissions hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    },
+    {
+      "case": "run.PartnerLab.test_report_replay",
+      "expected": "all assertions in run.PartnerLab.test_report_replay hold",
+      "actual": "All assertions held",
+      "status": "PASS"
+    }
+  ]
+}

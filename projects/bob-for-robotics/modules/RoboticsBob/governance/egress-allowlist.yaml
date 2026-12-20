@@ -1,0 +1,14 @@
+{
+  "direct_cli_hosts": [
+    "openapi.tripo3d.ai",
+    "cad.onshape.com",
+    "raw.githubusercontent.com"
+  ],
+  "methods": [
+    "GET"
+  ],
+  "redirects": "blocked",
+  "public_references": "Links in integrations/catalog.json reviewed as documentation.",
+  "task_sources": "One fixed path at a reviewed public Git revision, SHA-256 verified. The request carries no project files, prompt or account token.",
+  "enterprise": "Offline simulation. Optional read-only API binds to loopback. No outbound enterprise endpoint is configured."
+}

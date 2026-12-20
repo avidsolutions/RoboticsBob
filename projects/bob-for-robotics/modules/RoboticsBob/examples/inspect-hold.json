@@ -1,0 +1,27 @@
+{
+  "expected_frame": "laser",
+  "min_valid_fraction": 0.75,
+  "scan": {
+    "header": {
+      "frame_id": "laser",
+      "stamp": {
+        "sec": 10,
+        "nanosec": 0
+      }
+    },
+    "angle_min": -0.75,
+    "angle_increment": 0.5,
+    "angle_max": 0.75,
+    "time_increment": 0.002,
+    "scan_time": 0.1,
+    "range_min": 0.2,
+    "range_max": 5.0,
+    "ranges": [
+      0.1,
+      null,
+      2.3,
+      5.1
+    ],
+    "intensities": []
+  }
+}

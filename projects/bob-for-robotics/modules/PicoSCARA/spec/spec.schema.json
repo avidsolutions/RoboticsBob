@@ -1,0 +1,34 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "cube_mm": {
+      "const": 20
+    },
+    "link1_mm": {
+      "maximum": 130,
+      "minimum": 110,
+      "type": "integer"
+    },
+    "link2_mm": {
+      "maximum": 110,
+      "minimum": 90,
+      "type": "integer"
+    },
+    "name": {
+      "const": "PicoSCARA"
+    },
+    "payload_g": {
+      "maximum": 20,
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "name",
+    "cube_mm",
+    "link1_mm",
+    "link2_mm",
+    "payload_g"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm"
+            viewBox="0 0 1680 1188">
+    <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#142f44;font-size:18px}
+    .heading {font-size:23px;font-weight:bold}
+    .part {fill:#ddf2f2;stroke:#142f44;stroke-width:2}
+    .hole {fill:white;stroke:#142f44;stroke-width:1.6}
+    .guide {stroke:#688499;stroke-width:1;stroke-dasharray:12 4 2 4;fill:none}
+    .dim {stroke:#00766c;stroke-width:1.6;fill:none}
+    .value {font-size:17px;font-weight:bold;fill:#00766c}
+    .small {font-size:16px}
+    .rule {stroke:#adbfcd;stroke-width:1.2;fill:none}
+    </style>
+    <rect width="1680" height="1188" fill="white"/>
+    <path d="M40 124H1640 M40 1022H1640 M870 150V995 M40 538H840 M910 618H1640"
+          class="rule"/>
+    <text x="50" y="89" style="font-size:45px;font-weight:bold">PicoSCARA</text>
+    <text x="368" y="86" style="font-size:26px">Linkage and mounting profiles</text>
+    <text x="1630" y="86" text-anchor="end" style="fill:#a44513;font-weight:bold">
+    FIT REVIEW ONLY  /  PRODUCTION HOLD</text>
+<text x="55" y="185" text-anchor="start" class="heading">01    Upper     /     1 ×     /     10 thick</text>
+<rect class="part" x="95" y="264" width="640.0" height="160" rx="80"/>
+<circle class="hole" cx="135" cy="304" r="7.2"/>
+<circle class="hole" cx="135" cy="384" r="7.2"/>
+<circle class="hole" cx="215" cy="304" r="7.2"/>
+<circle class="hole" cx="215" cy="384" r="7.2"/>
+<path d="M175 244v200" class="guide"/>
+<path d="M135 284v120" class="guide"/>
+<path d="M215 284v120" class="guide"/>
+<circle class="hole" cx="615.0" cy="304" r="7.2"/>
+<circle class="hole" cx="615.0" cy="384" r="7.2"/>
+<circle class="hole" cx="695.0" cy="304" r="7.2"/>
+<circle class="hole" cx="695.0" cy="384" r="7.2"/>
+<path d="M655.0 244v200" class="guide"/>
+<path d="M615.0 284v120" class="guide"/>
+<path d="M695.0 284v120" class="guide"/>
+<path d="M85 344H745.0" class="guide"/>
+<path d="M175 303V231M655.0 303V231M175 238h480.0 M185 234l-10 4 10 4M645.0 234l10 4 -10 4" class="dim"/>
+<text x="415.0" y="228" text-anchor="middle" class="value">120  ±0.15</text>
+<text x="90" y="473" text-anchor="start" class="small">Ends R20  •  width 40  •  8 × Ø3.6 through  •  pattern P at both centres</text>
+<text x="90" y="502" text-anchor="start" class="small">Overall length 160  •  both end axes on the longitudinal centreline</text>
+<text x="55" y="598" text-anchor="start" class="heading">02    Forearm     /     1 ×     /     10 thick</text>
+<rect class="part" x="95" y="677" width="560.0" height="160" rx="80"/>
+<circle class="hole" cx="135" cy="717" r="7.2"/>
+<circle class="hole" cx="135" cy="797" r="7.2"/>
+<circle class="hole" cx="215" cy="717" r="7.2"/>
+<circle class="hole" cx="215" cy="797" r="7.2"/>
+<path d="M175 657v200" class="guide"/>
+<path d="M135 697v120" class="guide"/>
+<path d="M215 697v120" class="guide"/>
+<circle class="hole" cx="535.0" cy="717" r="7.2"/>
+<circle class="hole" cx="535.0" cy="797" r="7.2"/>
+<circle class="hole" cx="615.0" cy="717" r="7.2"/>
+<circle class="hole" cx="615.0" cy="797" r="7.2"/>
+<path d="M575.0 657v200" class="guide"/>
+<path d="M535.0 697v120" class="guide"/>
+<path d="M615.0 697v120" class="guide"/>
+<path d="M85 757H665.0" class="guide"/>
+<path d="M175 716V644M575.0 716V644M175 651h400.0 M185 647l-10 4 10 4M565.0 647l10 4 -10 4" class="dim"/>
+<text x="375.0" y="641" text-anchor="middle" class="value">100  ±0.15</text>
+<text x="90" y="886" text-anchor="start" class="small">Ends R20  •  width 40  •  8 × Ø3.6 through  •  pattern P at both centres</text>
+<text x="90" y="915" text-anchor="start" class="small">Overall length 140  •  both end axes on the longitudinal centreline</text>
+<text x="916" y="182" text-anchor="start" class="heading">03    Foot     /     1 ×     /     8 thick</text>
+<rect class="part" x="946" y="256" width="320" height="320"/>
+<circle class="hole" cx="978" cy="288" r="11.2"/>
+<circle class="hole" cx="978" cy="544" r="11.2"/>
+<circle class="hole" cx="1234" cy="288" r="11.2"/>
+<circle class="hole" cx="1234" cy="544" r="11.2"/>
+<circle class="hole" cx="1066" cy="376" r="7.2"/>
+<circle class="hole" cx="1066" cy="456" r="7.2"/>
+<circle class="hole" cx="1146" cy="376" r="7.2"/>
+<circle class="hole" cx="1146" cy="456" r="7.2"/>
+<path d="M1106 246V586M936 416h340M978 288H1234M978 544H1234" class="guide"/>
+<path d="M946 254V225M1266 254V225M946 232h320 M956 228l-10 4 10 4M1256 228l10 4 -10 4" class="dim"/>
+<text x="1106.0" y="222" text-anchor="middle" class="value">80</text>
+<text x="1312" y="300" text-anchor="start" class="heading">Centred square</text>
+<text x="1312" y="342" text-anchor="start" class="small">80 × 80 outside</text>
+<text x="1312" y="382" text-anchor="start" class="small">4 × Ø5.6 through</text>
+<text x="1312" y="422" text-anchor="start" class="small">64 × 64 anchor spacing</text>
+<text x="1312" y="462" text-anchor="start" class="small">Pattern P at centre</text>
+<text x="1312" y="502" text-anchor="start" class="small">Keep access from below.</text>
+<text x="916" y="666" text-anchor="start" class="heading">04    Column</text>
+<circle cx="1042" cy="820" r="96" class="part"/>
+<circle class="hole" cx="1002" cy="780" r="7.2"/>
+<circle class="hole" cx="1002" cy="860" r="7.2"/>
+<circle class="hole" cx="1082" cy="780" r="7.2"/>
+<circle class="hole" cx="1082" cy="860" r="7.2"/>
+<path d="M932 820h220 M1042 710v220" class="guide"/>
+<text x="935" y="963" text-anchor="start" class="small">1 ×   Ø48 × 65   •   pattern P</text>
+<text x="1280" y="666" text-anchor="start" class="heading">05    Finger    /    2 ×</text>
+<rect class="part" x="1314" y="766" width="256" height="96"/>
+<circle cx="1378" cy="814" r="19.2" class="hole"/>
+<circle cx="1506" cy="814" r="19.2" class="hole"/>
+<path d="M1300 814h284" class="guide"/>
+<path d="M1378 789V732M1506 789V732M1378 739h128 M1388 735l-10 4 10 4M1496 735l10 4 -10 4" class="dim"/>
+<text x="1442.0" y="729" text-anchor="middle" class="value">8</text>
+<text x="1280" y="910" text-anchor="start" class="small">16 × 6 × 24 high  •  4:1</text>
+<text x="1280" y="942" text-anchor="start" class="small">2 × Ø2.4 through, on centreline</text>
+<text x="1280" y="974" text-anchor="start" class="small">Hole centres ±4 about midplane</text>
+<text x="52" y="1066" text-anchor="start" class="heading">Pattern P    /    4 × Ø3.6 through, centres at X ±10 and Y ±10 from indicated datum</text>
+<text x="52" y="1103" text-anchor="start" class="small">Millimetres   •   A3   •   1:1 unless noted   •   Profile target ±0.2   •   Through holes +0.15 / 0   •   Verify fits by gauge</text>
+<text x="52" y="1142" text-anchor="start" class="small">Flat faces against fixture   /   See FABRICATION.md for materials and inspection holds   /   Do not scale from display</text>
+<path d="M1400 1103V1089M1600 1103V1089M1400 1096h200 M1410 1092l-10 4 10 4M1590 1092l10 4 -10 4" class="dim"/>
+<text x="1500.0" y="1086" text-anchor="middle" class="value">50 mm print check</text>
+<text x="1600" y="1142" text-anchor="end" class="value">PS–M01     /     REV A</text>
+</svg>

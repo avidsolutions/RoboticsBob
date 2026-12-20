@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>RoboticsBob · Enterprise lab</title>
+<style>
+:root{--ink:#142339;--muted:#526477;--line:#d9e1e7;--blue:#1853ba;--green:#006d60;--orange:#984207;--navy:#10283f;--paper:#f1f5f7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header,nav{background:white;border-bottom:1px solid var(--line)}
+.wrap{width:min(1190px,92%);margin:auto}.line,.links,nav .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}
+header .wrap{padding:16px 0}.brand{font-size:21px;font-weight:740;letter-spacing:-.8px}.sub{color:var(--muted);font-size:14px}
+.tag,.cap,.chip{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.2px}.tag{color:var(--orange);background:#fff1da;padding:5px 10px;border-radius:5px}
+button,input,select{font:inherit;color:inherit}button,a,summary{cursor:pointer}button{background:white;border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+a{color:var(--blue);font-weight:600;text-underline-offset:4px}button:hover,summary:hover{color:var(--blue)}:focus-visible{outline:3px solid #669cff;outline-offset:3px}
+nav .wrap{gap:clamp(10px,2.7vw,34px)}nav button{border:0;border-radius:0;border-bottom:3px solid transparent;padding:13px 0 11px;color:var(--muted);font-size:14px;font-weight:600}
+nav button[aria-pressed=true]{border-bottom-color:var(--blue);color:var(--blue)}
+main{padding:28px 0 12px}h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,3.3vw,45px);line-height:1.08;letter-spacing:-1.6px;font-weight:680}h2{font-size:21px;letter-spacing:-.55px;line-height:1.28}h3{font-size:16px}p{color:var(--muted)}.short{max-width:65ch}.cap{color:var(--blue)}
+.hero,.panel,.stats,.notice,details{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.panel{padding:23px;min-width:0}
+.flow>*+*{margin-top:17px}.flow>.links{margin-top:20px}.hero,.grid,.pair{display:grid;gap:18px;grid-template-columns:1.15fr 1fr}.hero{color:#fff;background:var(--navy);border-color:var(--navy);padding:29px 34px;align-items:center;gap:32px}
+.hero p{color:#ccdae8}.hero .cap,.hero .chip{color:#73e4d3}.hero a{color:#aff4e5}.hero .links{font-size:14px}
+.figure{background:#19364f;padding:17px 20px;border-radius:8px;min-width:0;font-size:13px}.figure .line{gap:5px}
+.figure select{background:var(--navy);border:1px solid #698397;border-radius:6px;padding:4px 8px;color:#fff}.figure svg{display:block;width:100%}
+.stats{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:18px 22px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font-size:31px;line-height:1.4;display:block;font-weight:650;letter-spacing:-1px}.stat span,.label{font-size:13px;color:var(--muted);display:block}.stat small{display:block;color:var(--green);font-size:13px}
+.pair{grid-template-columns:1fr 1fr}.trace{max-height:380px;overflow:auto;padding-right:5px}.event{display:grid;grid-template-columns:58px 1fr auto;align-items:center;gap:10px;font-size:14px;padding:11px 0;border-top:1px solid #e7edf2}.event em{font-size:13px;color:var(--muted);font-style:normal}.event time,code{font:12px ui-monospace,monospace;overflow-wrap:anywhere}.event time{color:var(--muted)}.warn{color:var(--orange)}.good{color:var(--green)}
+.notice{background:#fff6e7;color:#753b0c;border-color:#efd6ad;padding:15px 18px;font-size:14px}.links{font-size:14px;gap:12px 22px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.35}td,th{text-align:right;padding:11px 5px;border-bottom:1px solid #e3e9ee}th{color:var(--muted);font-size:12px;font-weight:600}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:600}.scroll{overflow-x:auto}
+.bar{display:grid;gap:6px;font-size:14px}.bar>div{display:grid;grid-template-columns:75px 1fr 76px;gap:10px;align-items:center}.bar b{text-align:right}.bar i{display:block;background:#8ba1b7;height:14px;border-radius:3px}.bar div+div i{background:#08796e}
+.title h1{margin:5px 0 12px}.title{padding:4px 0 6px}input:not([type=range]),select{background:#fff;border:1px solid #abbccd;border-radius:6px;padding:8px;max-width:100%}input[type=range]{width:100%;accent-color:var(--blue);margin:8px 0}label{display:block;font-size:14px;font-weight:550}label input{display:block;width:100%;margin-top:5px}output{color:var(--blue);float:right;font-weight:600}
+.weights{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}.filters{display:flex;flex-wrap:wrap;gap:10px}.filters input{flex:1;min-width:145px}
+details+details{margin-top:7px}summary{display:grid;grid-template-columns:32px 1fr minmax(90px,16%) 55px 18px;align-items:center;gap:12px;padding:15px 20px;font-weight:600}summary:after{content:'+';color:var(--blue);font-size:20px}details[open] summary:after{content:'−'}summary small{display:block;color:var(--muted);font-weight:400}
+progress{max-width:100%;accent-color:var(--blue)}.desc{border-top:1px solid var(--line);padding:18px 24px}.desc b{display:block;margin-bottom:3px}.desc p{font-size:14px}.chip{color:var(--green)}.fine,footer{font-size:13px;color:var(--muted)}footer{padding:10px 0 28px}.active{background:var(--ink);color:white}.active:hover{color:white}
+@media(max-width:860px){.hero,.grid{grid-template-columns:1fr}.hero{gap:22px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.weights{grid-template-columns:repeat(2,1fr);gap:12px}nav .wrap{gap:0;justify-content:space-between}nav button{font-size:13px}}
+@media(max-width:610px){.wrap{width:93%}.hero,.panel{padding:18px}.hero{gap:16px}.pair{grid-template-columns:1fr}main{padding-top:16px}.sub{display:none}.brand{font-size:18px}.tag{font-size:10px;letter-spacing:.5px}.line{gap:9px}.stat{padding:13px}.stat strong{font-size:26px}.stat small{font-size:12px}.figure{padding:12px}.figure svg{margin:8px 0}.figure .chip{font-size:10px}.event{grid-template-columns:45px 1fr}.event em{display:none}summary{grid-template-columns:20px 1fr 34px 10px;gap:9px;padding:10px 14px}progress{display:none}.desc{padding:16px}.weights{gap:8px}label,td{font-size:13px}nav .wrap{justify-content:start;gap:0 17px}nav button{padding:7px 0 5px}nav{padding:3px 0}.panel .links{gap:12px}.filters>*{width:100%}.filters button{width:auto}h1{letter-spacing:-1.1px}.bar>div{grid-template-columns:65px 1fr 67px}}
+</style></head><body>
+<header><div class="wrap line between"><div class="line"><svg width="33" height="33" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#1350b7"/><path d="M7 26h14M12 25l-2-9 9-8 6 4v5m-3 3 3-3 3 3" stroke="white" stroke-width="2.5" fill="none"/><circle cx="10" cy="16" r="3" fill="#86ebdc"/><circle cx="19" cy="8" r="3" fill="#86ebdc"/></svg><span class="brand">RoboticsBob</span><span class="sub">Enterprise lab &nbsp; / &nbsp; 3.1 alpha</span></div><span class="tag">Simulation only</span></div></header>
+<nav aria-label="Workspace"><div class="wrap" id="tabs"></div></nav><main class="wrap flow" id="app"></main>
+<footer class="wrap line between"><span>Offline evidence · Illustrative costs in USD · Physical release on hold</span><div class="links" id="more"></div></footer>
+<script>
+const D=__RESULTS__,base='__ROOT__',R=D.report,M=D.scenario.maintenance,W=D.scenario.warehouse,A=D.scenario.assembly
+const $=s=>document.getElementById(s),fmt=(n,d=2)=>n==null?'—':n.toLocaleString('en-US',{maximumFractionDigits:d}),pct=n=>fmt(n*100,1)+'%',money=n=>n==null?'—':n.toLocaleString('en-US',{style:'currency',currency:'USD'})
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const link=(p,t)=>'<a href="'+base+p+'">'+t+' ↗</a>',links=(...l)=>'<div class="links">'+l.join('')+'</div>'
+const table=(cols,rows)=>'<div class="scroll"><table><thead><tr>'+cols.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const stats=(...rows)=>'<section class="stats">'+rows.map(([k,v,n])=>'<div class="stat"><span>'+k+'</span><strong>'+v+'</strong><small>'+n+'</small></div>').join('')+'</section>'
+const panel=(title,s)=>'<section class="panel flow"><h2>'+title+'</h2>'+s+'</section>',grid=(...items)=>'<div class="grid">'+items.join('')+'</div>'
+const title=(cap,t,p)=>'<div class="title"><div class="cap">'+cap+'</div><h1>'+t+'</h1><p>'+p+'</p></div>'
+const note=t=>'<div class="notice">'+t+'</div>',bar=(title,x,y,l='Fixed',r='Adaptive')=>'<div class="bar"><h3>'+title+'</h3>'+[[l,x],[r,y]].map(([k,v])=>'<div>'+k+'<i style="width:'+100*v/Math.max(1,x,y)+'%"></i><b>'+fmt(v)+'</b></div>').join('')+'</div>'
+function maintenance(){
+ const trial=key=>Object.values(D.trials).reduce((a,r)=>a+r.governed[key],0),count=Object.values(D.trials).reduce((a,r)=>a+r.trials,0)
+ const model=D.sensor.methods.conditioned,raw=D.sensor.methods.rms_threshold
+ $('app').innerHTML='<section class="hero"><div class="flow"><div class="cap">01 &nbsp; / &nbsp; Industrial maintenance</div><h1>Did the repair work?</h1><p>Two inspection feeds flagged a conveyor bearing. The first repair failed its recheck. A second repair brought the readings back within limits, and a separate reviewer approved closure.</p>'+links(link('maintenance/records.json','Closure evidence'),link('maintenance/maximo-exchanges.json','Maximo simulation'))+'</div><div class="figure"><div class="line between"><span class="chip">Bearing anomaly score</span><select aria-label="Conveyor" id="asset"><option>C101</option><option>C102</option></select></div><div id="chart"></div></div></section>'+
+ stats(['Test cases',count,trial('verified')+' verified repairs'],['Duplicate orders',trial('duplicates'),'Across all test cases'],['False closures',trial('false_closures'),'Across all test cases'],['Cost per closure',money(M.governed.per_confirmed_usd),'Two-asset demo'])+
+ grid(panel('Inspection history','<p id="subtitle"></p><div id="timeline" class="trace" tabindex="0"></div>'+links(link('maintenance/events.json','All inspection events'))),
+ panel('Detector under higher load','<p>Thresholds were fixed before evaluation on '+fmt(D.sensor.evaluation_healthy)+' healthy and '+fmt(D.sensor.evaluation_abnormal)+' faulty samples.</p>'+table(['Measurement','Simple RMS','Load-adjusted'],[['Recall',pct(raw.evaluation_recall),pct(model.evaluation_recall)],['False alarm rate',pct(raw.evaluation_false_alarm_rate),pct(model.evaluation_false_alarm_rate)]])+
+ (model.frozen_budget_met?'':note('<b>Model promotion on hold.</b> False alarms exceeded the '+D.sensor.calibration_budget_pct+'% budget. The closure tests check a separate workflow.'))+
+ '<p>A separate candidate recorded '+pct(D.candidate.held_out.false_alarm_rate)+' false alarms and '+pct(D.candidate.held_out.recall)+' recall on 10,000 new synthetic readings. It remains offline.</p>'+
+ links(link('maintenance/candidate.json','Candidate'),link('maintenance/detector-comparison.json','Detector test'),link('maintenance/benchmark.json','All '+count+' cases'))))+
+ panel('What changed in the two-asset demonstration?',table(['Process','New orders','Duplicates','Reviewer time','Verified','Cost'],[['One ticket per alert',M.one_ticket_per_alert],['Governed repair',M.governed]].map(([label,e])=>[label,e.created,e.duplicates,e.review_s+' s',e.verified,money(e.costs_usd)]))+'<p>Evidence collection adds cost here. The simpler rule lacks independent confirmation, so its cost per verified repair is undefined. No IBM tenant was contacted.</p>')
+ $('asset').onchange=historyView;historyView()
+}
+function historyView(){
+ const name=$('asset').value,ev=D.events.filter(e=>e.subject==name),points=ev.filter(e=>e.kind==='reading'),max=Math.ceil(Math.max(...points.map(e=>e.data.score),4)+1),lim=3
+ const x=i=>28+351*i/(points.length-1),y=n=>126-110*n/max
+ $('chart').innerHTML='<svg role="img" aria-label="Sequential anomaly readings and return limit" viewBox="0 0 410 161" font-family="sans-serif" font-size="12" text-anchor="middle"><rect x="5" y="'+y(lim)+'" width="400" height="'+(126-y(lim))+'" fill="#205052"/><path stroke="#81cfbd" stroke-dasharray="4 3" d="M5 '+y(lim)+'H405"/><text x="200" y="'+(y(lim)+16)+'" fill="#b4f5dd">Return limit ≤ 3</text><polyline fill="none" stroke="#adc8e6" stroke-width="2.5" points="'+points.map((e,i)=>x(i)+','+y(e.data.score)).join(' ')+'"/>'+points.map((e,i)=>'<circle r="5" fill="'+(e.data.score>lim?'#ffbe77':'#80f1d8')+'" cx="'+x(i)+'" cy="'+y(e.data.score)+'"/><text x="'+x(i)+'" y="'+(y(e.data.score)-11)+'" fill="white">'+fmt(e.data.score)+'</text><text x="'+x(i)+'" y="149" fill="#c9dbea">'+e.data.at_s+'s</text>').join('')+'</svg><span>Sequential readings · Seconds from start</span>'
+ const names={abnormal:'Anomaly detected',alerts_correlated:'Alerts matched to one incident',ambiguous_held:'Ambiguous match held',approved:'Maintenance request approved',ack_unknown:'Maximo reply lost',ack_reconciled:'Existing commit confirmed',existing_updated:'Open work order updated',repair_reported:'Repair reported',stale_rejected:'Stale reading rejected',reinspection_failed:'Recheck failed · Rework required',verification_passed:'Two fresh readings passed',closure_approved:'Closure approved',closure_confirmed:'Closed in simulated Maximo'}
+ $('subtitle').textContent=name+' · Order '+ev.at(-1).data.order+' · '+ev.length+' events, key decisions shown'
+ $('timeline').innerHTML=ev.filter(e=>names[e.kind]).map(e=>'<div class="event"><time>'+e.data.at_s+'s</time><span class="'+(/held|unknown|failed|rejected/.test(e.kind)?'warn':/passed|confirmed|reconciled/.test(e.kind)?'good':'')+'">'+names[e.kind]+'</span><em>'+esc(e.actor)+'</em></div>').join('')
+ $('timeline').scrollTop=0
+}
+function warehouse(){
+ const b=D.paired,f=W.baseline_metrics,a=W.metrics
+ const q=(k)=>b?[b.mean_per_shift[k].baseline,b.mean_per_shift[k].adaptive]:[f[k],a[k]]
+ const rows=[['Delivered','completed'],['WMS confirmed','verified'],['Verified per hour','throughput_per_hour'],['Utilization (%)','utilization_pct'],['Mean recovery (s)','mean_recovery_s'],['Energy (kWh)','energy_kwh'],['Operating cost ($)','operating_cost_usd'],['Cost with penalties ($)','cost_usd'],['Cost per verified ($)','cost_per_verified_usd']].map(([n,k])=>[n,...q(k).map(v=>fmt(v,3))])
+ $('app').innerHTML=title('02 / Warehouse','Dispatch under disruption','Compare the same releases, inventory and outages under fixed and congestion-aware dispatch. The replay shows seed '+W.seed+'.')+
+ links(link('warehouse/replay.html','Play both shifts'),link('warehouse/orders.csv','Order receipts'),link('warehouse/fleet.csv','Robot log'),link('warehouse/events.json','Incident timeline'))+
+ stats(['Robots',W.robots,W.zones+' warehouse zones'],['Physical deliveries',a.completed,fmt(W.orders)+' orders issued'],['WMS confirmed',a.verified,a.pending_receipts+' pending or held'],['Urgent orders',a.urgent_verified_by_cutoff+' / '+a.urgent_count,'Verified by cutoff'])+
+ grid(panel(b?'Mean across '+b.pairs+' paired shifts':'One shift',bar('Late per 1,000',...q('late_per_1000'))+bar('Late or unverified per 1,000',...q('missed_per_1000'))+bar('95th percentile dispatch wait (s)',...q('p95_wait_s'))+
+ (b?'<p>Seeds '+b.seed_list[0]+'–'+b.seed_list.at(-1)+'. Adaptive dispatch reduced lateness in '+b.mean_per_shift.late_per_1000.lower+' pairs. It used more energy in '+b.mean_per_shift.energy_kwh.higher+' pairs.</p>'+links(link('benchmark/paired.csv','Paired results'),link('benchmark/summary.json','Guardrails and rates')):'')+
+ note('Each late order costs '+money(W.rates.late_usd)+' in this model. Compare operating cost separately. Both policies include the same disruptions.')),
+ panel('Performance and cost',table(['Per shift','Fixed','Adaptive'],rows)+links(link('warehouse/summary.json','Single-shift totals'))))
+}
+function assembly(){
+ const c=A.challenge,b=A.benchmark
+ $('app').innerHTML=title('03 / Learning','Can the arm adapt to a moved camera?','The arm used synthetic waypoints and corrected camera landmarks. A simulated operator reset the missed grasp. The previous model was restored and tested during a rollback drill.')+
+ links(link('assembly/teach.html','Teach virtual waypoints'),link('assembly/recovered-grasp/replay.html','Replay grasp'),D.compare?link('assembly/comparison.html','Compare insertions'):'',link('assembly/summary.json','Evaluation'))+
+ stats(['Transfer',b.transfer_after.passed+' / '+b.transfer_after.total,'Held-out waypoint targets'],['Retained',b.retention_after.passed+' / '+b.retention_after.total,'Original cell targets'],['Assisted retries',A.recovery.passed+' / '+A.recovery.total,'Grasp challenges'],['First-pass yield',pct(A.quality.first_pass_yield),'Two assembly steps'])+
+ grid(panel('Waypoint accuracy',bar('Moved camera · Passed',b.transfer_before.passed,b.transfer_after.passed,'Before','After')+bar('Original cell · Passed',b.retention_before.passed,b.retention_after.passed,'Before','After')+
+ '<p>'+b.transfer_before.refused+' baseline targets were refused. The legacy check retained '+b.legacy_after.held_out+' cases within '+b.legacy_after.limit_mm+' mm.</p>'+links(link('assembly/benchmark.json','Holdout records'),link('assembly/sequence.json','MES step receipts'))),
+ panel('Connector insertion',table(['Measurement','Fixed','Corrected'],[['Depth (mm)','depth_mm'],['Axis error (mm)','axis_error_mm'],['Rim collision','rim_contact']].map(([k,v])=>[k,...[c.fixed_alignment,c.learned_alignment].map(r=>typeof r[v]==='boolean'?(r[v]?'Yes':'No'):fmt(r[v],3))]))+
+ '<p>The simulated kit required the reflective shield before the connector. '+c.correct_refusals+' of '+c.negative_cases+' negative cases were held for missing, obscured or look-alike parts.</p>'+note('An assisted retry completed the kit. '+A.quality.autonomous_completions+' of '+A.metrics.attempted+' attempts succeeded autonomously. Seating measures mechanical depth only.')))
+}
+function portfolio(){
+ const weights=[30,25,20,15,10],labels=['Value','Evidence','Repeatability','AI advantage','Feasibility']
+ $('app').innerHTML=title('04 / Opportunity registry','25 enterprise workflows','Adjust the research weights or search by task, buyer or system. Three workflows include detailed simulations. All 25 have executable outcome checks.')+
+ '<div class="panel flow"><div class="weights">'+labels.map((s,i)=>'<label>'+s+'<output id="o'+i+'"></output><input id="w'+i+'" type="range" min="0" max="100" value="'+weights[i]+'"></label>').join('')+'</div><div class="filters"><input id="q" type="search" aria-label="Search" placeholder="Search cases or buyers"><select id="group" aria-label="Sector"><option value="">All sectors</option>'+[...new Set(D.profiles.map(p=>p.group))].map(g=>'<option>'+esc(g)+'</option>').join('')+'</select><button id="reset">Reset</button></div><p class="fine">Scores use weighted analyst ratings on a 100-point scale. All zero weights give each factor equal weight. The gates are illustrative fixtures.</p></div>'+
+ '<div class="line between"><h2 id="count"></h2>'+links(link('coverage.csv','Full matrix'),link('contracts.json','225 checks'))+'</div><div id="rows"></div>'
+ function update(){
+  const w=weights.map((x,i)=>Number($('w'+i).value));if(!w.some(Boolean))w.fill(1)
+  const total=w.reduce((a,b)=>a+b)
+  w.forEach((v,i)=>$('o'+i).textContent=pct(v/total))
+  const sorted=D.profiles.map(p=>({...p,points:p.ratings.reduce((s,n,i)=>s+n*w[i],0)*20/total})).sort((a,b)=>b.points-a.points||a.rank-b.rank)
+  const list=sorted.filter(p=>(!$('group').value||p.group===$('group').value)&&[p.title,p.users,p.problem,p.system,p.sector,p.skill,p.hardware].join(' ').toLowerCase().includes($('q').value.trim().toLowerCase()))
+  $('count').textContent=list.length+' of 25 cases'
+  $('rows').innerHTML=list.map(p=>'<details><summary><span class="cap">'+(sorted.indexOf(p)+1)+'</span><span>'+esc(p.title)+'<small>'+esc(p.users)+' · '+esc(p.system)+' · '+esc(p.scope)+'</small></span><progress max="100" value="'+p.points+'"></progress><span>'+fmt(p.points,1)+'</span></summary><div class="desc flow"><p>'+esc(p.problem)+'</p><div class="pair">'+[['Robot capability',p.skill+' · '+p.hardware],['AI task',p.ai],['Enterprise path',p.workflow],['Dependencies',p.software],['Failure and recovery',p.failure+'. '+p.recovery],['Safety and access',p.security],['Measure',p.kpi],['Test',p.scenario],['Fixture acceptance',p.gate.unit+' '+p.gate.op+' '+p.gate.limit+' plus fresh independent receipt and review'],['Reference',p.reference+' · '+p.id]].map(([k,v])=>'<div><b>'+k+'</b><p>'+esc(v)+'</p></div>').join('')+'</div>'+links(...p.sources.filter(s=>s[1].startsWith('https://')).map(s=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(s[1])+'">'+esc(s[0])+' ↗</a>'))+'</div></details>').join('')
+ }
+ $('app').oninput=update;$('reset').onclick=()=>{weights.forEach((v,i)=>$('w'+i).value=v);$('q').value=$('group').value='';update()};update()
+}
+function finance(){
+ const inputs=[['Reviews per month',1200],['Minutes saved per review',6],['Loaded hourly cost ($)',45],['Cash realized (%)',50],['Annual support ($)',18000],['Setup ($)',36000]]
+ $('app').innerHTML=title('05 / Economics','What would pay for the work?','Test a maintenance review scenario for an existing fleet. Change the assumptions to distinguish released labor capacity from cash savings.')+
+ grid(panel('Illustrative inputs','<div class="pair">'+inputs.map(([n,v],i)=>'<label>'+n+'<input type="number" id="a'+i+'" min="0" step="any" max="'+(i===3?100:1e8)+'" required value="'+v+'"></label>').join('')+'</div><button id="restore">Restore example</button>'),panel('Annual cash flow','<div aria-live="polite" id="calc"></div><p class="fine">Net savings deduct annual support. First-year return also deducts setup and divides by setup. Taxes, financing, downtime and new equipment are excluded.</p>'))+
+ panel('Scenario counters',table(['Simulation','Attempts','Completed','Verified','Interventions','Cost / verified'],Object.entries(R.kpis).map(([k,m])=>[k==='fixed'?'Warehouse · fixed':k==='warehouse'?'Warehouse · adaptive':k,m.attempted,m.completed,m.verified,m.interventions,money(m.cost_per_verified_usd)]))+'<p>Each workflow counts a different unit of work. Costs use synthetic rates. The maintenance cash model above is a separate illustration.</p>'+links(link('kpis.csv','KPI export'),link('erp-preview.json','ERP preview')))
+ function calc(){
+  if(inputs.some((_,i)=>!$('a'+i).validity.valid)){$('calc').textContent='Enter a nonnegative number for each input and a percentage up to 100.';return}
+  const [reviews,mins,wage,real,support,setup]=inputs.map((_,i)=>Number($('a'+i).value)),h=reviews*mins/5,v=h*wage,cash=v*real/100,net=cash-support
+  $('calc').innerHTML=table(['Measure','Estimate'],[['Hours available',fmt(h)],['Labor capacity',money(v)],['Realized savings',money(cash)],['Net annual savings',money(net)],['Payback',net>0?fmt(setup/net)+' years':'No payback'],['First-year return',setup?pct((net-setup)/setup):'Undefined']])
+ }
+ $('app').oninput=calc;$('restore').onclick=finance;calc()
+}
+function audit(){
+ const j=R.journal
+ $('app').innerHTML=title('06 / Evidence','What still needs review?','The journal records simulated decisions and receiver acknowledgments. Verifying a run checks consistency against the saved revision.')+
+ stats(['Events',fmt(j.event_count),'Hash-linked records'],['Receipts',fmt(j.confirmed),'Local receivers'],['Pending messages',j.pending,'After restart and retry'],['Contract checks',R.contracts,'Nine per case'])+
+ grid(panel('Open issues',R.issues.map(x=>'<div><b>'+esc(x.area)+' · '+esc(x.reason)+'</b><p>'+esc(x.action)+'</p></div>').join('')),panel('Receivers',table(['Projection','Receipts'],Object.entries(j.destinations))+'<code>'+esc(j.tip)+'</code>'))+
+ panel('Verification files',links(link('manifest.json','File digests'),link('events.ndjson','CloudEvents'),link('metrics.prom','Metrics'),link('report.json','Run summary'))+note('No physical release or production access. The supplied evidence was generated offline. Independent authorization remains outstanding.'))
+}
+const views={Maintenance:maintenance,Warehouse:warehouse,Assembly:assembly,Opportunities:portfolio,Economics:finance,Evidence:audit}
+function show(k){$('app').oninput=null;views[k]();for(const el of $('tabs').children)el.setAttribute('aria-pressed',String(el.textContent===k))}
+for(const k of Object.keys(views)){const el=document.createElement('button');el.textContent=k;el.onclick=()=>show(k);$('tabs').appendChild(el)}
+$('more').innerHTML=D.bundle?'<a href="Engineering.html">Engineering desk ↗</a><a href="roboticsbob/docs/enterprise.md">Guide ↗</a><a href="evidence/enterprise/tests.json">Test results ↗</a>':link('manifest.json','Run manifest')
+show('Maintenance')
+</script></body></html>

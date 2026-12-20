@@ -1,0 +1,14 @@
+{
+  "configuration_sha256": "701294fb832a2bb34ae4c4d928d3b5399ae487972b2c43884e0dd690405b9451",
+  "firmware_fixture": "PASS",
+  "kicad_drc": "NOT_RUN",
+  "physical": "BLOCKED",
+  "ros": {
+    "model_sha256": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+    "package": "picoscara_mock",
+    "runtime": "NOT_RUN"
+  },
+  "ros_runtime": "NOT_RUN",
+  "scope": "host HAL regression and design generation",
+  "target": "arduino:avr:uno"
+}

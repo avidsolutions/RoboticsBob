@@ -1,0 +1,235 @@
+{
+  "assumptions": {
+    "active_w": 32,
+    "correction_s": 60,
+    "electricity_usd_kwh": 0.18,
+    "idle_w": 6,
+    "machine_usd_h": 9,
+    "review_usd_h": 32,
+    "verified_step_usd": 1.5
+  },
+  "benchmark": {
+    "legacy_after": {
+      "held_out": 128,
+      "limit_mm": 0.5,
+      "max_mm": 0.005205437278998265,
+      "mean_mm": 0.0008397069658649148,
+      "pass": true
+    },
+    "legacy_before": {
+      "held_out": 128,
+      "limit_mm": 0.5,
+      "max_mm": 0.005205437278998265,
+      "mean_mm": 0.0008397069658649148,
+      "pass": true
+    },
+    "retention_after": {
+      "max_error_mm": 0.17988456176927267,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "retention_before": {
+      "max_error_mm": 0.17988456176927267,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "transfer_after": {
+      "max_error_mm": 0.22269846019663142,
+      "passed": 64,
+      "rate": 1.0,
+      "refused": 0,
+      "total": 64
+    },
+    "transfer_before": {
+      "max_error_mm": 22.478717109282748,
+      "passed": 0,
+      "rate": 0.0,
+      "refused": 59,
+      "total": 64
+    }
+  },
+  "challenge": {
+    "connector_depth_mm": 5.303329152545691,
+    "connector_seated": true,
+    "correct_refusals": 3,
+    "fixed_alignment": {
+      "axis_error_mm": 2.826257947261118,
+      "depth_mm": 0.014287793959421258,
+      "duration_s": 7.847,
+      "engine": "3.6.0",
+      "last_phase": "lower",
+      "lateral_margin_mm": -1.6085829089246566,
+      "peak_lift_mm": 31.92984545890197,
+      "reason": "unexpected contact",
+      "release_settled": false,
+      "rim_contact": true,
+      "scope": "MuJoCo free carrier and mechanical socket only",
+      "steps": 7847,
+      "success": false,
+      "tip_floor_min_mm": 5.284979820296416,
+      "transport_ticks": 4126,
+      "unexpected_pairs": [
+        "pin/wallx1",
+        "pin/wally1"
+      ]
+    },
+    "grasp_recovered": true,
+    "learned_alignment": {
+      "axis_error_mm": 0.03526261558982793,
+      "depth_mm": 5.303329152545691,
+      "duration_s": 10.78,
+      "engine": "3.6.0",
+      "last_phase": "retract",
+      "lateral_margin_mm": 0.6687862157895434,
+      "peak_lift_mm": 31.92984545890197,
+      "reason": null,
+      "release_settled": true,
+      "rim_contact": false,
+      "scope": "MuJoCo free carrier and mechanical socket only",
+      "steps": 10780,
+      "success": true,
+      "tip_floor_min_mm": -0.0033291525456911886,
+      "transport_ticks": 4640,
+      "unexpected_pairs": []
+    },
+    "lookalike_held": true,
+    "missing_held": true,
+    "negative_cases": 3,
+    "occluded_held": true,
+    "sequence_verified": true
+  },
+  "metrics": {
+    "attempted": 3,
+    "available_s": 85.74,
+    "busy_s": 25.74,
+    "completed": 2,
+    "cost_usd": 0.7477425173333333,
+    "defects": 0,
+    "downtime_s": 60,
+    "elapsed_s": 85.74,
+    "energy_kwh": 0.00032879999999999997,
+    "failures": 1,
+    "interventions": 1,
+    "recovered": 1,
+    "value_usd": 3.0,
+    "verified": 2
+  },
+  "quality": {
+    "autonomous_completions": 1,
+    "autonomous_kit": false,
+    "autonomous_per_attempt": 0.3333333333333333,
+    "damage_proxy": "Unexpected contact per attempted operation. Fixed alignment control excluded.",
+    "first_pass_yield": 0.5,
+    "kit_completed": true
+  },
+  "recovery": {
+    "passed": 3,
+    "rate": 1.0,
+    "total": 3,
+    "trials": [
+      {
+        "bin_error_mm": 0.3252612094058515,
+        "marker": {
+          "cloud_points": 1681,
+          "glare_fraction": 0.0,
+          "route": "matte",
+          "xy_m": [
+            0.09400000000000001,
+            0.15100000000000002
+          ]
+        },
+        "miss_duration_s": 3.64,
+        "observed": {
+          "cloud_points": 1669,
+          "glare_fraction": 0.5925704014379868,
+          "route": "reflective",
+          "xy_m": [
+            0.144,
+            0.05200000000000002
+          ]
+        },
+        "retry_duration_s": 11.32,
+        "route": "reflective",
+        "verified": true
+      },
+      {
+        "bin_error_mm": 0.08737183790526427,
+        "marker": {
+          "cloud_points": 1669,
+          "glare_fraction": 0.0,
+          "route": "matte",
+          "xy_m": [
+            0.10829029358897545,
+            0.1511174355901738
+          ]
+        },
+        "miss_duration_s": 3.64,
+        "observed": {
+          "cloud_points": 1679,
+          "glare_fraction": 0.0,
+          "route": "matte",
+          "xy_m": [
+            0.14681328171530672,
+            0.05063073257891604
+          ]
+        },
+        "retry_duration_s": 11.28,
+        "route": "matte",
+        "verified": true
+      },
+      {
+        "bin_error_mm": 0.39267413542454754,
+        "marker": {
+          "cloud_points": 1681,
+          "glare_fraction": 0.0,
+          "route": "matte",
+          "xy_m": [
+            0.09400000000000001,
+            0.15100000000000002
+          ]
+        },
+        "miss_duration_s": 3.64,
+        "observed": {
+          "cloud_points": 1678,
+          "glare_fraction": 0.600715137067938,
+          "route": "reflective",
+          "xy_m": [
+            0.13878694874851014,
+            0.052856376638855805
+          ]
+        },
+        "retry_duration_s": 11.36,
+        "route": "reflective",
+        "verified": true
+      }
+    ]
+  },
+  "release": {
+    "baseline_sha256": "f6e9cf73fde937c9ace88d3ce3caa8b92e0f41ff2427da2a73f5a2ac35f4d3b6",
+    "candidate_sha256": "b813da00c318ffcd88afd0fc3df027f9241ff059c64327c0fdcf3dab32152def",
+    "checks": {
+      "all_retries": true,
+      "fixture_control_stopped": true,
+      "improved_transfer": true,
+      "key_seated": true,
+      "ordered_kit": true,
+      "retained_cell": true,
+      "retained_legacy": true
+    },
+    "physical_authorized": false,
+    "rollback_verified": true
+  },
+  "scope": "PicoSCARA synthetic RGB-D and MuJoCo only",
+  "seed": 42,
+  "training": {
+    "analytic_waypoints": 320,
+    "max_registration_error_mm": 0.16817070636729609,
+    "operator_corrections": 0,
+    "operator_waypoints": 0,
+    "synthetic_corrections": 12
+  }
+}

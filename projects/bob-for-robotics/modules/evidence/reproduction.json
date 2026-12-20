@@ -1,0 +1,21 @@
+{
+  "scope": "macOS arm64, independent source extraction on the same host",
+  "source_zip_sha256": "ceea4dcee371a91e83be63d1f820df22ee0dc566b42cbd58b2bed837087e634b",
+  "source_archives_identical": true,
+  "ledger_equal": true,
+  "reference": "970f1315ec3f12db8fb620937f41e3eac7a1f7183d8ea5a9f49b59f91ec8cd15",
+  "secondary": "b99dde4f2116a4f0656eb53a52fd032d6d259486894060ff233f74a2075d0b1e",
+  "reproduced_stage_artifacts": 126,
+  "excluded_from_comparison": "wall-clock event logs",
+  "test_result": "PASS",
+  "browser": {
+    "widths_px": [
+      1300,
+      850,
+      390
+    ],
+    "links_checked": 37,
+    "simulated_fault_pages": 4,
+    "result": "PASS"
+  }
+}

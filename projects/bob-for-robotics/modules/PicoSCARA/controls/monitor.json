@@ -1,0 +1,56 @@
+{
+  "actuation": {
+    "axis_allocation_A": 1,
+    "bus": "CANopen",
+    "enabled": false,
+    "nominal_volts": 12,
+    "provider": "external",
+    "supply_allocation_A": 6
+  },
+  "baud": 115200,
+  "domain": "observation only",
+  "geometry": {
+    "cube_mm": 20,
+    "link1_mm": 120,
+    "link2_mm": 100,
+    "name": "PicoSCARA",
+    "payload_g": 10
+  },
+  "joints": {
+    "elbow": {
+      "adc": "A1",
+      "lower": 0.15,
+      "proposed_node_id": 2,
+      "unit": "rad",
+      "upper": 2.75,
+      "velocity": 1.0
+    },
+    "gripper": {
+      "adc": "A3",
+      "lower": 0.0,
+      "proposed_node_id": 4,
+      "unit": "m",
+      "upper": 0.032,
+      "velocity": 0.06
+    },
+    "lift": {
+      "adc": "A2",
+      "lower": 0.0,
+      "proposed_node_id": 3,
+      "unit": "m",
+      "upper": 0.04,
+      "velocity": 0.06
+    },
+    "shoulder": {
+      "adc": "A0",
+      "lower": -2.6,
+      "proposed_node_id": 1,
+      "unit": "rad",
+      "upper": 2.6,
+      "velocity": 1.0
+    }
+  },
+  "monitor": "arduino:avr:uno",
+  "profile": "picoscara.monitor/1",
+  "sample_hz": 50
+}

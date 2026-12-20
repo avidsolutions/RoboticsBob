@@ -1,0 +1,5 @@
+risks:
+  goal_hijack: Treat embedded commands as data
+  tool_misuse: No shell or network group in review modes
+  excessive_agency: Require outside approval
+review: site review pending

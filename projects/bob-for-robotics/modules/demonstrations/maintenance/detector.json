@@ -1,0 +1,19 @@
+{
+  "model": "bearing-residual-v1",
+  "required_improvement": 0.6,
+  "return_limit": 3.0,
+  "temperature_rise": {
+    "intercept": 4.9680855983670575,
+    "sigma": 0.4536640146312601,
+    "slope": 11.042553868775041
+  },
+  "threshold": 4.0,
+  "training_n": 240,
+  "training_seed": 517,
+  "training_sha256": "8d903301f1f34d606821481e1d5d0c27491dba540b13496268065afe0bbc5c32",
+  "velocity": {
+    "intercept": 0.34714493318530026,
+    "sigma": 0.04809434677500618,
+    "slope": 1.8091451677454258
+  }
+}

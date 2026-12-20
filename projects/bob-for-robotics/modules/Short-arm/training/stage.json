@@ -1,0 +1,31 @@
+{
+  "held_out": 128,
+  "human_labels": 0,
+  "limit_mm": 0.5,
+  "max_mm": 0.009646326228456131,
+  "mean_mm": 0.0011419848401722857,
+  "pass": true,
+  "policy_sha256": "3422f9b27357a1e19f7796ee295c56e2da3d984af24944225329904270f860bc",
+  "portable": {
+    "boundary": "Require the same input domain, robot revision and residual gates as the JSON runtime. Standalone graphs have no safety or distribution checks.",
+    "heads": {
+      "pick": {
+        "peak_difference_rad": 4.440892098500626e-16,
+        "samples": 64
+      },
+      "place": {
+        "peak_difference_rad": 4.440892098500626e-16,
+        "samples": 64
+      }
+    },
+    "input": "xy_m, float64 [1,2]",
+    "onnx": "1.21.0",
+    "output": "angles_rad, float64 [1,2]",
+    "runtime": "1.25.1",
+    "version": 13
+  },
+  "scope": "Joint waypoint imitation only. Grip timing and trajectory remain analytic.",
+  "torch": "2.10.0",
+  "training": 320,
+  "training_sha256": "3c67d5718aa6ae7538e17191df78dedb0aacec59b9d272706354c4e18c33f6fc"
+}

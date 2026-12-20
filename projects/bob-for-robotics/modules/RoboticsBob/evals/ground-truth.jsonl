@@ -1,0 +1,6 @@
+{"case":"fixture:occluded","expected":"unknown"}
+{"case":"STEP round-trip","dimensions_mm":[20,10,3],"solids":1}
+{"case":"Tripo response missing status","expected":"error"}
+{"case":"maintenance:fixed-100","duplicates":0,"false_closures":0}
+{"case":"warehouse:seed-42","delivered":1000,"verified":999}
+{"case":"assembly:seed-42","assisted_retries":3,"verified_steps":2}

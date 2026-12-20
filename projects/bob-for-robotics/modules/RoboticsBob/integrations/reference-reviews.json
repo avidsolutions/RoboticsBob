@@ -1,0 +1,595 @@
+{
+  "scope": "Initial public source inventory. Reference lookup is distinct from contract and live compatibility tests. Subsequent reviews record only changed references or an explicit rotating cohort with actual inspection.",
+  "records": [
+    {
+      "id": "tripo",
+      "source": "https://developers.tripo3d.ai/en/docs/task-lifecycle",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "direct-probe",
+      "reviewed_version": "v3 task query and billing",
+      "review_source": "https://developers.tripo3d.ai/en/docs/task-query",
+      "source_date": "2026-12-01",
+      "review_note": "Read files_expire_at from the task; re-query for a fresh signed URL within retention. Balance remains credits; balance_amount is USD. Tested a synthetic status response."
+    },
+    {
+      "id": "cadquery",
+      "source": "https://cadquery.readthedocs.io/en/stable/importexport.html",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "direct-probe",
+      "reviewed_version": "upstream v2.8.0; local 2.7.0",
+      "review_source": "https://github.com/CadQuery/cadquery/releases/tag/v2.8.0",
+      "source_date": "2026-06-20",
+      "review_note": "Stable import/export guide retains STEP exchange; parametric construction stays in Python. Executed local 2.7.0 STEP round-trip, one 20 x 10 x 3 mm solid. Upstream 2.8.0 compatibility remains untested.",
+      "release_metadata_source": "https://api.github.com/repos/CadQuery/cadquery/releases/tags/v2.8.0",
+      "source_retrieval_note": "2026-12-07: HTML release page was unavailable through the review reader. Official release metadata confirmed v2.8.0 published 2026-06-20. Local STEP round-trip repeated on the existing installation."
+    },
+    {
+      "id": "openscad",
+      "source": "https://openscad.org/documentation.html",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "guided",
+      "reviewed_version": "2021.01 CLI",
+      "review_source": "https://openscad.org/downloads.html",
+      "source_date": null,
+      "review_note": "Release container listing separates 2021.01 from the development snapshot. Local CLI exported a closed-box fixture to binary STL; measured extents 20 x 10 x 3 mm."
+    },
+    {
+      "id": "freecad",
+      "source": "https://github.com/FreeCAD/FreeCAD",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "guided",
+      "reviewed_version": "26.3 download listing",
+      "review_source": "https://www.freecad.org/download/",
+      "source_date": "2026-12-03",
+      "review_note": "Distribution page lists release 26.3. Keep the prior workstation pin until an owner reopens and exports a saved FCStd fixture on a separate installation. Documentation-only check."
+    },
+    {
+      "id": "onshape",
+      "source": "https://onshape-public.github.io/docs/api-intro/explorer/",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "direct-probe",
+      "reviewed_version": "OAuth2 / API key authentication guide",
+      "review_source": "https://onshape-public.github.io/docs/auth/",
+      "source_date": null,
+      "review_note": "App Store distribution requires OAuth2. Owner scripts can use keys or OAuth2. The local probe remains scoped to one supplied document and bearer token; mock response only."
+    },
+    {
+      "id": "fusion",
+      "source": "https://help.autodesk.com/view/fusion360/ENU/?guid=GUID-7B5A90C8-E94C-48DA-B16B-430729B734DC",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "guided",
+      "prior_unreachable_url": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/ExportManager.htm",
+      "review_source": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/fusion_ExportManager_createSTEPExportOptions.htm",
+      "execute_reference": "https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/fusion_ExportManager_execute.htm",
+      "reviewed_version": "Fusion API, STEP method introduced January 2015",
+      "source_date": null,
+      "review_note": "The method constructs options; execute(options) returns a Boolean. Verify the returned result and a readable STEP file. Source publication date unspecified. Documentation-only; host entitlement, runtime and export untested."
+    },
+    {
+      "id": "blender",
+      "source": "https://docs.blender.org/api/current/",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "guided",
+      "prior_unreachable_url": "https://docs.blender.org/api/current/bpy.ops.wm.html",
+      "review_source": "https://github.com/KhronosGroup/glTF-Blender-IO",
+      "reviewed_version": "glTF 2.0; local Blender 4.3.2",
+      "source_date": null,
+      "review_note": "Background export and reimport of a generated asymmetric box preserved one mesh and world extents [0.020, 0.010, 0.003] in scene units. No authenticated endpoint or hardware. Specific current bpy.ops URL remains unverified."
+    },
+    {
+      "id": "kicad",
+      "source": "https://dev-docs.kicad.org/en/apis-and-binding/ipc-api/index.html",
+      "checked_utc": "2026-12-07",
+      "evidence": "public upstream reference",
+      "support": "guided",
+      "reviewed_version": "KiCad 10.0.8 release; KiCad 9/10 IPC versus documented 11 capabilities; kicad-python 0.7.1 API reference",
+      "review_source": "https://dev-docs.kicad.org/en/apis-and-binding/ipc-api/for-addon-developers/",
+      "source_date": "2026-09-19",
+      "release_source": "https://www.kicad.org/blog/2026/10/KiCad-10.0.8-Release/",
+      "release_date": "2026-10-30",
+      "sdk_reference": "https://docs.kicad.org/kicad-python-0.7.1/kicad.html",
+      "review_note": "KiCad 9/10 uses a running PCB Editor for IPC. Headless IPC and IPC export are documented for 11. Use the selected editor-issued session and keep the socket/token local. PCB inspection uses local IPC; there is no cloud call, firmware operation, provider retention or metered request in this check. Synthetic client tests exercise track count, mismatch and closed-session handling. Installed editor and PCB compatibility remain unverified.",
+      "release_note": "The 10.0.8 IPC changes include footprint unit metadata and default handling for an unset stroke style. The track-count check leaves both capabilities for separate host qualification."
+    },
+    {
+      "id": "moonraker",
+      "source": "https://moonraker.readthedocs.io/en/latest/external_api/introduction/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "octoprint",
+      "source": "https://docs.octoprint.org/en/master/api/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "pyvisa",
+      "source": "https://pyvisa.readthedocs.io/en/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "phidget",
+      "source": "https://www.phidgets.com/docs/Programming_Resources",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "nidaqmx",
+      "source": "https://nidaqmx-python.readthedocs.io/en/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "ros2",
+      "source": "https://github.com/ros2/ros2_documentation",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "description",
+      "source": "https://github.com/ros/xacro",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "tf2",
+      "source": "https://github.com/ros2/geometry2",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "rosbag2",
+      "source": "https://github.com/ros2/rosbag2",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "ros2control",
+      "source": "https://control.ros.org/jazzy/index.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "moveit",
+      "source": "https://moveit.picknik.ai/main/index.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "nav2",
+      "source": "https://docs.nav2.org/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "micro-ros",
+      "source": "https://github.com/micro-ROS/micro_ros_setup",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "slamtb",
+      "source": "https://github.com/SteveMacenski/slam_toolbox",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "gazebo",
+      "source": "https://gazebosim.org/docs/harmonic/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "webots",
+      "source": "https://cyberbotics.com/doc/reference/index",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "mujoco",
+      "source": "https://mujoco.readthedocs.io/en/stable/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "isaacsim",
+      "source": "https://docs.isaacsim.omniverse.nvidia.com/latest/index.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "isaaclab",
+      "source": "https://isaac-sim.github.io/IsaacLab/main/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "opencv",
+      "source": "https://docs.opencv.org/4.x/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "apriltag",
+      "source": "https://github.com/AprilRobotics/apriltag",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "realsense",
+      "source": "https://dev.realsenseai.com/docs/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "depthai",
+      "source": "https://docs.luxonis.com/software-v3/depthai/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "ouster",
+      "source": "https://docs.ouster.com/sdk-docs/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "open3d",
+      "source": "https://www.open3d.org/docs/release/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "pyserial",
+      "source": "https://pyserial.readthedocs.io/en/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "dynamixel",
+      "source": "https://emanual.robotis.com/docs/en/software/dynamixel/dynamixel_sdk/overview/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "socketcan",
+      "source": "https://docs.kernel.org/networking/can.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "pythoncan",
+      "source": "https://python-can.readthedocs.io/en/stable/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "modbus",
+      "source": "https://pymodbus.readthedocs.io/en/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "opcua",
+      "source": "https://github.com/open62541/open62541",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "ethercat",
+      "source": "https://github.com/OpenEtherCATsociety/SOEM",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "ur-rtde",
+      "source": "https://docs.universal-robots.com/tutorials/communication-protocol-tutorials/rtde-guide.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "abb-rws",
+      "source": "https://robotwebservices.robotics.abb.com/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "libfranka",
+      "source": "https://github.com/frankarobotics/libfranka",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "lerobot",
+      "source": "https://huggingface.co/docs/lerobot/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "torch",
+      "source": "https://pytorch.org/docs/stable/index.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "onnx",
+      "source": "https://onnxruntime.ai/docs/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "botorch",
+      "source": "https://botorch.org/docs/introduction",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "huggingface",
+      "source": "https://huggingface.co/docs/huggingface_hub/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "mcap",
+      "source": "https://mcap.dev/guides",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "rerun",
+      "source": "https://rerun.io/docs",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "foxglove",
+      "source": "https://docs.foxglove.dev/docs",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "dvc",
+      "source": "https://dvc.org/doc",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "mlflow",
+      "source": "https://mlflow.org/docs/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "openrmf",
+      "source": "https://github.com/open-rmf/rmf_ros2",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "vda5050",
+      "source": "https://github.com/VDA5050/VDA5050",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "mqtt",
+      "source": "https://eclipse.dev/paho/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "otel",
+      "source": "https://opentelemetry.io/docs/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "prometheus",
+      "source": "https://prometheus.io/docs/prometheus/latest/querying/api/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "mender",
+      "source": "https://docs.mender.io/api/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "github",
+      "source": "https://docs.github.com/en/rest/releases/releases",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "openapi",
+      "source": "https://spec.openapis.org/oas/latest.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "digit",
+      "source": "https://github.com/facebookresearch/digit-interface",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "realsdk",
+      "source": "https://gpiozero.readthedocs.io/en/stable/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "zephyr",
+      "source": "https://docs.zephyrproject.org/latest/",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "chrony",
+      "source": "https://chrony-project.org/documentation.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "sqlite",
+      "source": "https://docs.python.org/3/library/sqlite3.html",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "digikey",
+      "source": "https://developer.digikey.com/products/product-information-v4",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "rosdistro",
+      "source": "https://github.com/ros/rosdistro",
+      "checked_utc": "2026-12-03",
+      "evidence": "public upstream reference",
+      "support": "guided"
+    },
+    {
+      "id": "microduck",
+      "source": "https://github.com/pollen-robotics/microduck",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/pollen-robotics/microduck/blob/7b560444a3858e8df07c9909e3384cd98a259031/docs/robot/simulation.md"
+    },
+    {
+      "id": "oomwoo",
+      "source": "https://github.com/makerspet/oomwoo",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/makerspet/oomwoo/blob/fee5da6525f83ad269386a8c856e8715eeaeabfc/contributions/clean-and-map/yugeeklab/README.md"
+    },
+    {
+      "id": "rebot",
+      "source": "https://github.com/Seeed-Projects/reBot-DevArm",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/Seeed-Projects/reBot-DevArm/blob/dbf903cca3361c5cff408da42d3efed0150439a9/Rebot_Arm_description/DM/urdf/ReBot_Arm_DM.urdf"
+    },
+    {
+      "id": "lerobot",
+      "source": "https://huggingface.co/docs/lerobot/",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/huggingface/lerobot/blob/9fda2ddb130ac4a9b5187da776013bdef5c2e609/examples/dataset/load_lerobot_dataset.py"
+    },
+    {
+      "id": "text-to-cad",
+      "source": "https://github.com/earthtojake/text-to-cad",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/earthtojake/text-to-cad/blob/5b6f37afd5619b95b931b6967fa02f90900dc17b/apps/docs/content/first-model.md"
+    },
+    {
+      "id": "lingbot-map",
+      "source": "https://github.com/Robbyant/lingbot-map",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/Robbyant/lingbot-map/blob/0d9b790b395b7aa09860e9b4c08d8b46cf7620fe/README.md"
+    },
+    {
+      "id": "supermimic",
+      "source": "https://github.com/HybridRobotics/supermimic",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/HybridRobotics/supermimic/blob/5fb92297ab4fe3d86629d9f0c635334791bb0d5f/README.md"
+    },
+    {
+      "id": "lingbot-vla",
+      "source": "https://github.com/Robbyant/lingbot-vla",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/Robbyant/lingbot-vla/blob/4eb34b7693a0565c67433f8fac9c59a2e67eb60b/configs/robot_configs/robotwin.yaml"
+    },
+    {
+      "id": "aspire",
+      "source": "https://github.com/NVlabs/ASPIRE",
+      "checked_utc": "2026-12-03",
+      "evidence": "Read the selected upstream file and verified its Git blob and SHA-256.",
+      "support": "task-specific source",
+      "reviewed_file": "https://github.com/NVlabs/ASPIRE/blob/fa00f0ef2bc1d91d594b9aa502c22133c9f538f7/docs/run-artifacts.md"
+    }
+  ],
+  "retry_queue": []
+}

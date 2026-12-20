@@ -1,0 +1,41 @@
+name: RoboticsBob digital checks
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: macos-15
+    timeout-minutes: 35
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: mkdir source-export && git archive HEAD | tar -xf - -C source-export
+      - working-directory: source-export
+        run: shasum -a 256 -c SHA256SUMS
+      - working-directory: source-export
+        run: python -m pip install -r requirements-macos-arm64.lock
+      - working-directory: source-export
+        run: python -B tools/check.py ../checks
+      - working-directory: source-export
+        run: python -B -m rb demo ../digital && python -B -m rb verify ../digital
+      - working-directory: source-export
+        run: python -B -m enterprise demo ../simulated --benchmark && python -B -m enterprise verify ../simulated
+      - working-directory: source-export
+        run: python -B tools/archive.py ../roboticsbob.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: digital-review
+          path: |
+            checks
+            digital/analysis
+            simulated
+            roboticsbob.zip

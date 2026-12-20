@@ -1,0 +1,15 @@
+{
+  "enabled": false,
+  "export": "Optional site-owned local collector after qualification.",
+  "attributes": [
+    "run_id",
+    "integration_id",
+    "scope",
+    "context_revision"
+  ],
+  "excluded": [
+    "bearer token",
+    "signed URL",
+    "raw camera frame"
+  ]
+}

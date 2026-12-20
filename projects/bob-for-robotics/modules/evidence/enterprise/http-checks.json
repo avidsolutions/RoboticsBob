@@ -1,0 +1,78 @@
+{
+  "scope": "socket pair only, no listener or tenant",
+  "checks": [
+    {
+      "operation": "GET",
+      "path": "/v1/review/maintenance",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/maintenance",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/maintenance",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "POST",
+      "path": "/v1/review/maintenance",
+      "expected": 405,
+      "actual": 405
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/warehouse",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/warehouse",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/warehouse",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "POST",
+      "path": "/v1/review/warehouse",
+      "expected": 405,
+      "actual": 405
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/assembly",
+      "expected": 200,
+      "actual": 200
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/assembly",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "GET",
+      "path": "/v1/review/assembly",
+      "expected": 401,
+      "actual": 401
+    },
+    {
+      "operation": "POST",
+      "path": "/v1/review/assembly",
+      "expected": 405,
+      "actual": 405
+    }
+  ],
+  "revision": "788103c8a6c73f737bb93e8ce43a6cb1a9b65ed4738605960a0baea763dbe820"
+}

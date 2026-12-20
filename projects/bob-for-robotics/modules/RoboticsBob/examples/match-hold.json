@@ -1,0 +1,14 @@
+{
+  "publisher": {
+    "topic": "/sim/scan",
+    "topic_type": "sensor_msgs/msg/LaserScan",
+    "reliability": "BEST_EFFORT",
+    "durability": "VOLATILE"
+  },
+  "subscriber": {
+    "topic": "/sim/scan",
+    "topic_type": "sensor_msgs/msg/LaserScan",
+    "reliability": "RELIABLE",
+    "durability": "VOLATILE"
+  }
+}

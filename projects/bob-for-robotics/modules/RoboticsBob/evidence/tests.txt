@@ -1,0 +1,10 @@
+RoboticsBob 3.1.0-alpha.1 — integrated package validation on 2026-12-20
+macOS arm64, CPython 3.12.13. Local simulation and fixture tests only.
+Run python -B tools/check.py ../regression from a clean source folder.
+Original diagnostic and engineering suites passed 138 tests. Enterprise passed 96.
+The separate 15 diagnostic checks passed. The 18 live IBM Bob trials remain unscored.
+Aggregate of five unittest runs, excluding setup and external checks.
+
+Ran 234 tests in 67.960s
+
+OK

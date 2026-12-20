@@ -1,0 +1,47 @@
+{
+  "model": {
+    "model": "teaching_arm",
+    "links": 3,
+    "movable_joints": [
+      {
+        "name": "elbow",
+        "type": "revolute",
+        "limits": {
+          "lower": "-1.2",
+          "upper": "1.2",
+          "effort": "2",
+          "velocity": "1"
+        }
+      },
+      {
+        "name": "slide",
+        "type": "prismatic",
+        "limits": {
+          "lower": "0",
+          "upper": "0.04",
+          "effort": "1",
+          "velocity": "0.02"
+        }
+      }
+    ]
+  },
+  "state": {
+    "header": {
+      "stamp": {
+        "sec": 12,
+        "nanosec": 0
+      },
+      "frame_id": ""
+    },
+    "name": [
+      "slide",
+      "elbow"
+    ],
+    "position": [
+      0.03,
+      -1.2
+    ],
+    "velocity": [],
+    "effort": []
+  }
+}

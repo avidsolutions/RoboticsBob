@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoboticsBob · Offline guide</title>
+<style>:root{--accent:#2952a3}
+:root {color-scheme:light; --ink:#15243a; --quiet:#495e72; --edge:#d4dde5; --paper:#f5f7f9}
+* {box-sizing:border-box}
+body {margin:0; background:var(--paper); color:var(--ink); font:16px/1.55 system-ui,sans-serif}
+a {color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.21em}
+a:hover {text-decoration-thickness:2px}
+a,button,summary {cursor:pointer}
+:focus-visible {outline:3px solid #cc6800; outline-offset:3px}
+[hidden] {display:none!important}
+.wrap {width:min(1120px,92%); margin:auto}
+.line,.mast,.brand,.mast nav,.command {display:flex; align-items:center; gap:12px}
+.mast,.line {justify-content:space-between}
+.line,.mast,.mast nav {flex-wrap:wrap}
+.mast {padding:20px 0; border-bottom:1px solid var(--edge); font-size:.9rem}
+.mast nav {gap:20px}
+.brand,.label,.number,.state {font:600 .77rem/1.4 ui-monospace,monospace; letter-spacing:.075em}
+.brand,.label {text-transform:uppercase}
+.brand b {color:var(--accent)}
+.brand span {border-left:1px solid var(--edge); padding-left:12px; color:var(--quiet)}
+.intro {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:4%; padding:40px 0}
+.identity {display:flex; align-items:center; gap:20px}
+.identity svg {color:var(--accent); width:60px; flex:none}
+h1,h2,h3,h4,p,blockquote {margin:0}
+.identity>div,.identity,article,.line>*,.intro>p{min-width:0;overflow-wrap:anywhere}
+article,aside{overflow-wrap:anywhere}
+h1 {font-size:clamp(1.9rem,4vw,3.35rem); line-height:1.05; letter-spacing:-.055em}
+.tagline {font-size:1.13rem; color:var(--accent); margin-top:7px}
+.intro p,.label,.role,.side p {color:var(--quiet)}
+.intro p {font-size:.97rem}
+main {display:grid; grid-template-columns:clamp(265px,26vw,320px) minmax(0,1fr); gap:32px; align-items:start}
+aside {position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; padding:5px; margin:-5px}
+#start,article {scroll-margin-top:20px}
+.search {display:none}
+.js .search {display:block; margin-bottom:12px}
+label {font-size:.92rem; font-weight:650}
+input {width:100%; margin:8px 0; background:white; color:var(--ink); padding:12px;
+ border-radius:6px; border:1px solid #899baa; font:inherit; font-size:1rem}
+#count,.side,.links,.line a,.exception a {font-size:.88rem}
+#count {color:var(--quiet)}
+.index {border-top:1px solid var(--edge)}
+.index a {display:flex; gap:12px; padding:13px 5px; border-bottom:1px solid var(--edge); text-decoration:none}
+.index a:hover,.index a[aria-current] {background:white}
+.index small {display:block; font-size:.84rem; color:var(--quiet); margin-top:2px}
+.number {color:var(--accent); padding:3px 0}
+.side {margin-top:19px}
+.side p {margin-top:5px}
+article,#empty {background:white; border:1px solid var(--edge); border-radius:12px;
+ margin-bottom:26px; box-shadow:0 3px 8px #15243a06; overflow-wrap:anywhere}
+article:target {border-color:var(--accent)}
+article header {border-bottom:1px solid var(--edge); padding:24px 30px}
+article header .line {justify-content:start; font-size:.92rem; font-weight:600}
+article .number {border-right:1px solid var(--edge); padding-right:12px}
+h2 {font-size:clamp(1.3rem,2.2vw,1.7rem); line-height:1.24; letter-spacing:-.025em; margin-top:11px}
+blockquote {color:var(--quiet); margin-top:13px; font-size:1.02rem}
+.body,#empty {padding:22px 30px}
+code {font: .90em/1.5 ui-monospace,SFMono-Regular,Consolas,monospace; overflow-wrap:anywhere}
+.command {background:#eef2f6; border-radius:7px; padding:10px 12px; justify-content:space-between; margin:6px 0 18px}
+.command code {white-space:pre-wrap; user-select:all; min-width:0}
+.copy {display:none; border:1px solid #b5c3d1; border-radius:5px; font:600 .84rem system-ui,sans-serif;
+ background:white; padding:8px 11px; color:var(--accent); flex:none}
+.js .copy {display:block}
+.copy:hover {border-color:var(--accent)}
+.outcome {margin:22px 0}
+h3,summary {font-size:1rem; font-weight:650}
+.state {background:#dff5e9; color:#115736; display:inline-block; padding:3px 7px; border-radius:4px; margin-right:5px}
+.exception .state {color:#774007; background:#ffefcf}
+.outcome p,details p {margin-top:9px}
+details {padding:17px 0; border-top:1px solid var(--edge)}
+details .command {margin-top:14px}
+details a {display:inline-block; margin-top:10px}
+summary::marker {color:var(--accent)}
+h4 {font-weight:650; margin-top:14px}
+ol {padding-left:1.6em}
+li {margin:9px 0; padding-left:5px}
+li::marker {color:var(--accent); font-weight:650}
+.links {padding-top:16px; border-top:1px solid var(--edge)}
+footer {padding:16px 0 26px; font-size:.84rem; color:var(--quiet)}
+#notice {position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--ink);
+ color:white; padding:10px 16px; border-radius:6px; width:max-content; max-width:92%}
+#notice:empty {display:none}
+@media (max-width:790px) {
+ .intro,main {grid-template-columns:minmax(0,1fr); gap:20px}
+ .intro {padding:26px 0}
+ .identity {gap:13px}
+ .identity svg {width:42px}
+ .mast {padding:15px 0}
+ .mast nav {gap:13px}
+ aside {position:static; max-height:none; overflow:visible}
+ .index {display:flex; gap:7px; flex-wrap:wrap; border:0}
+ .index a {padding:7px 10px; border:1px solid var(--edge); border-radius:6px; font-size:.91rem}
+ .index small,.index .number {display:none}
+ .side {margin-top:10px}
+ .side strong {margin-right:6px}
+ .side p {display:inline}
+ article header,.body {padding:19px}
+ .command {align-items:start; gap:8px}
+}
+@media (max-width:400px) {
+ .identity svg {display:none}
+ .command {flex-wrap:wrap}
+}
+@media print {
+ body {background:white; font-size:10pt}
+ aside,.mast nav,.links,.js .copy,#notice {display:none}
+ article {break-inside:avoid; box-shadow:none}
+ main {display:block}
+}
+</style>
+</head>
+<body><div class="wrap" style="padding:12px 0"><b>PicoSCARA engineering preview</b> · <a href="../README.md">Start here</a> · <a href="../docs/quickstart.md">Run the arm</a> · <a href="../docs/safety.md">Review boundaries</a><br>Use this guide for the five original diagnostic workflows.</div>
+<div class="wrap">
+  <header class="mast">
+    <div class="brand"><b>IBM Bob</b><span>Offline guide</span></div>
+    <nav aria-label="Project documents">
+      <a href="../README.md">Setup</a>
+      <a href="../GUIDE.md">User guide</a>
+      <a href="../RESEARCH.md">Research</a>
+      <a href="../DOMAIN.md">Sector review</a>
+      <a href="../ASSURANCE.md">Testing</a>
+    </nav>
+  </header>
+  <div class="intro">
+    <div class="identity">
+      <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor"
+           stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 38V16H40V38Z M24 16V9 M24 4a2.5 2.5 0 1 0 .1 0 M16 23V26 M32 23V26 M19 32H29 M3 23V31 M45 23V31"/></svg>
+      <div><h1>RoboticsBob</h1><div class="tagline">Your personal robotics partner</div></div>
+    </div>
+    <p>Open the project in IBM Bob and select <strong>RoboticsBob</strong>. Enter a slash command to try its
+    bundled example, or run the terminal command from the project folder. Compare your result with the
+    expected check, then try the hold example.</p>
+  </div>
+  <main>
+    <aside id="start">
+      <div class="search">
+        <label for="query">Find a workflow</label>
+        <input id="query" type="search" placeholder="Search by task, role or command" autocomplete="off">
+        <div id="count" role="status"></div>
+      </div>
+      <nav class="index" aria-label="Workflow index"><a href="#match"><span class="number">01</span>
+          <span><strong>Match</strong><small>ROS 2 integration engineer</small></span></a><a href="#inspect"><span class="number">02</span>
+          <span><strong>Inspect</strong><small>Perception engineer</small></span></a><a href="#trace"><span class="number">03</span>
+          <span><strong>Trace</strong><small>Navigation developer</small></span></a><a href="#reconcile"><span class="number">04</span>
+          <span><strong>Reconcile</strong><small>Simulation lead</small></span></a><a href="#compare"><span class="number">05</span>
+          <span><strong>Compare</strong><small>Robotics lab instructor</small></span></a></nav>
+      <div class="side"><strong>Working rule</strong><p>Use de-identified simulation exports. Preserve the clock, capture, frame, units and model revision. Never send device commands, change firmware, start a controller or infer physical safety from an offline check.</p></div>
+      <div class="side"><strong>Reviewer</strong><p>Simulation lead or independent robotics engineer</p></div>
+      <div class="side"><strong>Also included</strong><p>Use the RoboticsBob task resolver and integration catalog alongside ROS 2 message and joint-limit checks.</p></div>
+    </aside>
+    <div>
+      <div id="empty" hidden>No workflows match your search. <button type="button" id="clear">Clear search</button></div>
+      <article id="match" tabindex="-1">
+      <header>
+        <div class="line"><span class="number">01</span>
+        <span class="role">ROS 2 integration engineer</span></div>
+        <h2>Diagnose why a simulated lidar topic has a silent subscriber</h2>
+        <blockquote>“My simulated scan subscriber is silent. Does this publisher meet its QoS requests?”</blockquote>
+      </header>
+      <div class="body">
+        <div class="label">In Bob</div><div class="command"><code>/roboticsbob-match</code>
+      <button type="button" class="copy" aria-label="Copy /roboticsbob-match">Copy</button></div>
+        <div class="line"><span class="label">In the terminal</span>
+          <a href="../examples/match.json">Example JSON</a></div>
+        <div class="command"><code>python3 -B partner.py match examples/match.json</code>
+      <button type="button" class="copy" aria-label="Copy match terminal example">Copy</button></div>
+        <section class="outcome">
+          <h3><span class="state">REVIEW</span> What to check</h3>
+          <p>The reliable publisher meets the best-effort subscriber request. The supplied LaserScan endpoints match on /sim/scan.</p>
+        </section>
+        <details>
+          <summary>Inputs, steps and output</summary>
+          <h4>Bring</h4><p>One publisher and one subscriber with resolved topic, type, reliability and durability from the same simulation</p>
+          <ol><li>Confirm a single topic pair, ROS distribution, namespace and simulation session. Use resolved remappings.</li><li>Compare the offered and requested profiles in that order. Record the verdict for each policy and both names and types.</li><li>Explain whether historical samples are eligible under these policies. Ask the owner to verify other QoS settings and actual message delivery.</li></ol>
+          <h4>Deliver</h4><p>An endpoint comparison with policy verdicts and historical sample eligibility</p>
+        </details>
+        <details class="exception" open>
+          <summary><span class="state">HOLD</span> When to pause</summary>
+          <p>Hold on unresolved profiles or any name, type or policy mismatch. Never change endpoint settings.</p>
+          <div class="command"><code>python3 -B partner.py match examples/match-hold.json</code>
+      <button type="button" class="copy" aria-label="Copy match hold example">Copy</button></div>
+          <h4>How to recover</h4><p>Recover the effective policies and remapped names from the original simulator. Recheck the same pair.</p>
+          <a href="../examples/match-hold.json">Hold example JSON</a>
+        </details>
+        <div class="line links"><a href="../workflows/match.md">Full workflow ↗</a>
+          <a href="#start">Back to search ↑</a></div>
+      </div>
+    </article><article id="inspect" tabindex="-1">
+      <header>
+        <div class="line"><span class="number">02</span>
+        <span class="role">Perception engineer</span></div>
+        <h2>Measure usable lidar returns before interpreting a recorded scan</h2>
+        <blockquote>“How many beams in this simulated scan survive the sensor limits and our 75 percent threshold?”</blockquote>
+      </header>
+      <div class="body">
+        <div class="label">In Bob</div><div class="command"><code>/roboticsbob-inspect</code>
+      <button type="button" class="copy" aria-label="Copy /roboticsbob-inspect">Copy</button></div>
+        <div class="line"><span class="label">In the terminal</span>
+          <a href="../examples/inspect.json">Example JSON</a></div>
+        <div class="command"><code>python3 -B partner.py inspect examples/inspect.json</code>
+      <button type="button" class="copy" aria-label="Copy inspect terminal example">Copy</button></div>
+        <section class="outcome">
+          <h3><span class="state">REVIEW</span> What to check</h3>
+          <p>Three of four rays are usable, exactly the 0.75 threshold. One is missing.</p>
+        </section>
+        <details>
+          <summary>Inputs, steps and output</summary>
+          <h4>Bring</h4><p>One LaserScan JSON export, expected frame and project-defined minimum usable fraction</p>
+          <ol><li>Recover the agreed threshold and frame from the experiment plan. Preserve units, beam positions and missing values.</li><li>Compare ray count with angular coverage. Report missing, outside-bound and usable rays separately.</li><li>Retain the first-ray timestamp with its frame. Use these for trace only if both exports share a clock and recording.</li></ol>
+          <h4>Deliver</h4><p>A scan quality report with counts, range extrema in meters, frame and first-ray timestamp</p>
+        </details>
+        <details class="exception" open>
+          <summary><span class="state">HOLD</span> When to pause</summary>
+          <p>Hold for a frame or array mismatch, empty scan or insufficient usable fraction. Never infer a clear path from absent returns.</p>
+          <div class="command"><code>python3 -B partner.py inspect examples/inspect-hold.json</code>
+      <button type="button" class="copy" aria-label="Copy inspect hold example">Copy</button></div>
+          <h4>How to recover</h4><p>Check the sensor export against its range limits and inclusive angle convention. Recheck with an independently captured sample.</p>
+          <a href="../examples/inspect-hold.json">Hold example JSON</a>
+        </details>
+        <div class="line links"><a href="../workflows/inspect.md">Full workflow ↗</a>
+          <a href="#start">Back to search ↑</a></div>
+      </div>
+    </article><article id="trace" tabindex="-1">
+      <header>
+        <div class="line"><span class="number">03</span>
+        <span class="role">Navigation developer</span></div>
+        <h2>Find a missing frame link or timing gap at the instant of a sensor reading</h2>
+        <blockquote>“Nav2 dropped this simulated laser scan. Can we trace it to map at its first-ray timestamp?”</blockquote>
+      </header>
+      <div class="body">
+        <div class="label">In Bob</div><div class="command"><code>/roboticsbob-trace</code>
+      <button type="button" class="copy" aria-label="Copy /roboticsbob-trace">Copy</button></div>
+        <div class="line"><span class="label">In the terminal</span>
+          <a href="../examples/trace.json">Example JSON</a></div>
+        <div class="command"><code>python3 -B partner.py trace examples/trace.json</code>
+      <button type="button" class="copy" aria-label="Copy trace terminal example">Copy</button></div>
+        <section class="outcome">
+          <h3><span class="state">REVIEW</span> What to check</h3>
+          <p>The path goes from laser to base_link to odom to map. The requested 10-second stamp is inside both dynamic windows.</p>
+        </section>
+        <details>
+          <summary>Inputs, steps and output</summary>
+          <h4>Bring</h4><p>Sensor and ancestor frame IDs, first-ray stamp and two TFMessage exports for dynamic and static transforms</p>
+          <ol><li>Confirm both TF streams and the sensor use one clock epoch. Keep namespaces intact and preserve arrival order per edge.</li><li>Trace child to parent until the ancestor. Compare the request with each dynamic edge&#x27;s earliest and latest observed stamp.</li><li>Identify the first unresolved edge and separate timing gaps from topology errors. Send the bounded result to a reviewer for a simulator lookup.</li></ol>
+          <h4>Deliver</h4><p>A sensor-to-ancestor path, dynamic time windows in nanoseconds and specific blocking issues</p>
+        </details>
+        <details class="exception" open>
+          <summary><span class="state">HOLD</span> When to pause</summary>
+          <p>Hold on a broken chain, cycle, conflicting definitions, non-increasing history or out-of-window timestamp. No physical actuation.</p>
+          <div class="command"><code>python3 -B partner.py trace examples/trace-hold.json</code>
+      <button type="button" class="copy" aria-label="Copy trace hold example">Copy</button></div>
+          <h4>How to recover</h4><p>Obtain one clock epoch with distinct static and dynamic sources. Repeat at the original sensor stamp.</p>
+          <a href="../examples/trace-hold.json">Hold example JSON</a>
+        </details>
+        <div class="line links"><a href="../workflows/trace.md">Full workflow ↗</a>
+          <a href="#start">Back to search ↑</a></div>
+      </div>
+    </article><article id="reconcile" tabindex="-1">
+      <header>
+        <div class="line"><span class="number">04</span>
+        <span class="role">Simulation lead</span></div>
+        <h2>Check whether a lidar handoff describes one capture</h2>
+        <blockquote>“Our lidar checks passed separately. Can the team reproduce them from the same simulation run?”</blockquote>
+      </header>
+      <div class="body">
+        <div class="label">In Bob</div><div class="command"><code>/roboticsbob-reconcile</code>
+      <button type="button" class="copy" aria-label="Copy /roboticsbob-reconcile">Copy</button></div>
+        <div class="line"><span class="label">In the terminal</span>
+          <a href="../examples/reconcile.json">Example JSON</a></div>
+        <div class="command"><code>python3 -B partner.py reconcile examples/reconcile.json</code>
+      <button type="button" class="copy" aria-label="Copy reconcile terminal example">Copy</button></div>
+        <section class="outcome">
+          <h3><span class="state">REVIEW</span> What to check</h3>
+          <p>All three exports identify run_27. The three subreports return REVIEW with no cross-capture discrepancy.</p>
+        </section>
+        <details>
+          <summary>Inputs, steps and output</summary>
+          <h4>Bring</h4><p>Raw match, inspect and trace inputs, a capture alias for each export and the recorded scan topic</p>
+          <ol><li>Recover recording metadata and the original clock epoch for each export. Keep its capture alias independent of the others.</li><li>Rerun match, inspect and trace. Review every held subreport before combining the evidence.</li><li>Compare the recording aliases, resolved topic, LaserScan type, sensor frame and first-ray stamp. Give the reviewer any discrepancies with the original exports.</li></ol>
+          <h4>Deliver</h4><p>A combined capture report with three component decisions and discrepancies across exports</p>
+        </details>
+        <details class="exception" open>
+          <summary><span class="state">HOLD</span> When to pause</summary>
+          <p>Hold on a failed subcheck or conflicting capture, topic, type, frame or time. Never relabel independent recordings to force agreement.</p>
+          <div class="command"><code>python3 -B partner.py reconcile examples/reconcile-hold.json</code>
+      <button type="button" class="copy" aria-label="Copy reconcile hold example">Copy</button></div>
+          <h4>How to recover</h4><p>Recover all three inputs from the same session. Preserve the earlier report and rerun with the corrected evidence.</p>
+          <a href="../examples/reconcile-hold.json">Hold example JSON</a>
+        </details>
+        <div class="line links"><a href="../workflows/reconcile.md">Full workflow ↗</a>
+          <a href="#start">Back to search ↑</a></div>
+      </div>
+    </article><article id="compare" tabindex="-1">
+      <header>
+        <div class="line"><span class="number">05</span>
+        <span class="role">Robotics lab instructor</span></div>
+        <h2>Check a recorded arm posture against a pinned model</h2>
+        <blockquote>“Does this simulated gripper posture fit the joint limits of our tabletop arm model?”</blockquote>
+      </header>
+      <div class="body">
+        <div class="label">In Bob</div><div class="command"><code>/roboticsbob-compare</code>
+      <button type="button" class="copy" aria-label="Copy /roboticsbob-compare">Copy</button></div>
+        <div class="line"><span class="label">In the terminal</span>
+          <a href="../examples/compare.json">Example JSON</a></div>
+        <div class="command"><code>python3 -B partner.py compare examples/compare.json</code>
+      <button type="button" class="copy" aria-label="Copy compare terminal example">Copy</button></div>
+        <section class="outcome">
+          <h3><span class="state">REVIEW</span> What to check</h3>
+          <p>Both named joints match despite reversed ordering. The elbow is exactly at its lower bound and the slide is inside its range.</p>
+        </section>
+        <details>
+          <summary>Inputs, steps and output</summary>
+          <h4>Bring</h4><p>RoboticsBob model metadata with movable joint limits and one simulated JointState export including positions</p>
+          <ol><li>Confirm the exported model and simulation describe the same arm revision. Preserve the original names, timestamps and units.</li><li>Match joints by name and inspect inclusive position bounds in radians for revolute joints and meters for prismatic joints.</li><li>Flag unknown joints and report each comparison. Separate the sample check from trajectory, collision and hardware review.</li></ol>
+          <h4>Deliver</h4><p>A per-joint table with units, captured positions, declared bounds and exceptions</p>
+        </details>
+        <details class="exception" open>
+          <summary><span class="state">HOLD</span> When to pause</summary>
+          <p>Hold on absent, unsupported, ambiguous or out-of-range joints. Do not propose movement or change model limits.</p>
+          <div class="command"><code>python3 -B partner.py compare examples/compare-hold.json</code>
+      <button type="button" class="copy" aria-label="Copy compare hold example">Copy</button></div>
+          <h4>How to recover</h4><p>Verify the pinned model, export namespace and units. Obtain a complete simulated sample and rerun the comparison.</p>
+          <a href="../examples/compare-hold.json">Hold example JSON</a>
+        </details>
+        <div class="line links"><a href="../workflows/compare.md">Full workflow ↗</a>
+          <a href="#start">Back to search ↑</a></div>
+      </div>
+    </article>
+    </div>
+  </main>
+  <footer>RoboticsBob · Version 3.0.0-alpha.1 · Independent workspace for IBM Bob</footer>
+</div>
+<div id="notice" role="status"></div>
+<script>
+const query = document.getElementById("query");
+const cards = Array.from(document.querySelectorAll("article"));
+const index = Array.from(document.querySelectorAll(".index a"));
+const text = cards.map(card => card.textContent.toLowerCase());
+function filter() {
+  const words = query.value.trim().toLowerCase().split(/\s+/);
+  let count = 0;
+  cards.forEach((card, i) => {
+    const match = words.every(word => text[i].includes(word));
+    card.hidden = index[i].hidden = !match;
+    if (match) count++;
+  });
+  document.getElementById("empty").hidden = count !== 0;
+  document.getElementById("count").textContent = count + " of " + cards.length + " workflows";
+}
+function current() {
+  index.forEach(link => {
+    if (location.hash === link.hash) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+}
+let timer;
+function notify(text) {
+  const message = document.getElementById("notice");
+  message.textContent = text;
+  clearTimeout(timer);
+  timer = setTimeout(() => {message.textContent = "";}, 3500);
+}
+document.querySelectorAll(".copy").forEach(button => {
+  button.addEventListener("click", async () => {
+    const source = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      notify("Command copied.");
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      notify("Command selected. Press Ctrl+C or ⌘C to copy.");
+    }
+  });
+});
+document.getElementById("clear").addEventListener("click", () => {
+  query.value = "";
+  filter();
+  query.focus();
+});
+query.addEventListener("input", filter);
+window.addEventListener("hashchange", current);
+document.documentElement.classList.add("js");
+filter();
+current();
+</script>
+</body></html>

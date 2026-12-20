@@ -1,0 +1,41 @@
+{
+  "acceptance": {
+    "max_alarm_upper95": 0.01,
+    "min_recall_lower95": 0.95
+  },
+  "calibration_false_alarms": 25,
+  "calibration_max_false_alarms": 25,
+  "candidate": "conservative-quantile-v1",
+  "held_out": {
+    "cutoff": 2.81963,
+    "false_alarm_rate": 0.007,
+    "false_alarm_rate_wilson95": [
+      0.005038,
+      0.009719
+    ],
+    "fn": 50,
+    "fp": 35,
+    "observed_fpr_at_most_1pct": true,
+    "operator": ">",
+    "precision": 0.9929789368104313,
+    "recall": 0.99,
+    "recall_wilson95": [
+      0.986841,
+      0.992406
+    ],
+    "tn": 4965,
+    "tp": 4950
+  },
+  "input_scores_sha256": "4e4de4463a47c4e47f32e7d09eff8005f507ceec46311658fe645658bd09234b",
+  "model": "bearing-residual-v1",
+  "original_workflow_cutoff": 4.0,
+  "passes_simulation": true,
+  "promoted": false,
+  "rows_per_set": 5000,
+  "scope": "New synthetic noise under the same high-load generator. No field validation.",
+  "seeds": {
+    "calibration": 27001,
+    "faults": 80002,
+    "healthy": 80001
+  }
+}

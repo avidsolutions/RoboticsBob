@@ -1,0 +1,18 @@
+{
+  "boundary": "Require the same input domain, robot revision and residual gates as the JSON runtime. Standalone graphs have no safety or distribution checks.",
+  "heads": {
+    "pick": {
+      "peak_difference_rad": 4.440892098500626e-16,
+      "samples": 64
+    },
+    "place": {
+      "peak_difference_rad": 4.440892098500626e-16,
+      "samples": 64
+    }
+  },
+  "input": "xy_m, float64 [1,2]",
+  "onnx": "1.21.0",
+  "output": "angles_rad, float64 [1,2]",
+  "runtime": "1.25.1",
+  "version": 13
+}

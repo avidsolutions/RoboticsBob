@@ -1,0 +1,5 @@
+runtime: Python 3.12
+host: Bob IDE for interactive use
+system: []
+optional: TAF Core 0.1.0 on POSIX with Git for day_one/assess.py. See the module guide
+  for connected tools.

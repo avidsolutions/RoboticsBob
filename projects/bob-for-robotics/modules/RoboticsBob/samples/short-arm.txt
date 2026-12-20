@@ -1,0 +1,1 @@
+Model a tabletop arm with first link 115 mm and second link 95 mm to pick and place an 8 gram cube.

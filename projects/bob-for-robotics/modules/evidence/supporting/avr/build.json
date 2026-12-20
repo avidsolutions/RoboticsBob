@@ -1,0 +1,11 @@
+{
+  "arduino_cli": "1.4.1",
+  "board": "arduino:avr:uno",
+  "core": "1.8.6",
+  "firmware_sha256": "fe2a2673be2f6cf1046c6480b8f251f78b64bdb160e85c2d414de67dc3f9560e",
+  "flash_bytes": 3842,
+  "scope": "compile only",
+  "source_sha256": "3708413b10ebf48ed3fea9bc27132a1985caebde0bf4922415849cdde31d9086",
+  "status": "PASS",
+  "uploaded": false
+}

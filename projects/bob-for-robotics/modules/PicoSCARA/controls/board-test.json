@@ -1,0 +1,9 @@
+{
+  "kicad_drc": "NOT_RUN",
+  "nominal_pad_gap_mm": 0.74,
+  "pads": 16,
+  "safety_rated": false,
+  "scope": "straight-through connector geometry only",
+  "status": "PASS",
+  "tracks": 8
+}

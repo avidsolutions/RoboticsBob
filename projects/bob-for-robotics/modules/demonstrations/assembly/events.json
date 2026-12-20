@@ -1,0 +1,160 @@
+[
+  {
+    "actor": "learner",
+    "data": {
+      "analytic_labels": 320,
+      "version": "f6e9cf73fde937c9ace88d3ce3caa8b92e0f41ff2427da2a73f5a2ac35f4d3b6"
+    },
+    "kind": "baseline",
+    "subject": "original-cell"
+  },
+  {
+    "actor": "vision",
+    "data": {
+      "reason": "missing",
+      "route": "HOLD"
+    },
+    "kind": "inspection",
+    "subject": "missing"
+  },
+  {
+    "actor": "vision",
+    "data": {
+      "reason": "occluded",
+      "route": "HOLD"
+    },
+    "kind": "inspection",
+    "subject": "occluded"
+  },
+  {
+    "actor": "vision",
+    "data": {
+      "pin_mm": [
+        9.0,
+        7.0
+      ],
+      "route": "HOLD"
+    },
+    "kind": "inspection",
+    "subject": "lookalike"
+  },
+  {
+    "actor": "gripper",
+    "data": {
+      "evidence": "failed-grasp/result.json",
+      "reason": "no bilateral grip"
+    },
+    "kind": "stop",
+    "subject": "kit-001"
+  },
+  {
+    "actor": "learner",
+    "data": {
+      "analytic_waypoints": 320,
+      "max_registration_error_mm": 0.16817070636729609,
+      "operator_corrections": 0,
+      "operator_waypoints": 0,
+      "synthetic_corrections": 12,
+      "version": "b813da00c318ffcd88afd0fc3df027f9241ff059c64327c0fdcf3dab32152def"
+    },
+    "kind": "candidate",
+    "subject": "moved-cell"
+  },
+  {
+    "actor": "evaluator",
+    "data": {
+      "improved_transfer": true,
+      "retained_cell": true,
+      "retained_legacy": true
+    },
+    "kind": "waypoint-tests",
+    "subject": "moved-cell"
+  },
+  {
+    "actor": "gripper",
+    "data": {
+      "bin_error_mm": 0.3252612094058515,
+      "marker": {
+        "cloud_points": 1681,
+        "glare_fraction": 0.0,
+        "route": "matte",
+        "xy_m": [
+          0.09400000000000001,
+          0.15100000000000002
+        ]
+      },
+      "miss_duration_s": 3.64,
+      "observed": {
+        "cloud_points": 1669,
+        "glare_fraction": 0.5925704014379868,
+        "route": "reflective",
+        "xy_m": [
+          0.144,
+          0.05200000000000002
+        ]
+      },
+      "retry_duration_s": 11.32,
+      "route": "reflective",
+      "verified": true
+    },
+    "kind": "recovery",
+    "subject": "kit-001"
+  },
+  {
+    "actor": "evaluator",
+    "data": {
+      "rim_contact": true,
+      "success": false
+    },
+    "kind": "fixed-fixture",
+    "subject": "connector"
+  },
+  {
+    "actor": "gripper",
+    "data": {
+      "axis_error_mm": 0.03526261558982793,
+      "depth_mm": 5.303329152545691
+    },
+    "kind": "insertion",
+    "subject": "kit-001"
+  },
+  {
+    "actor": "evaluator",
+    "data": {
+      "all_retries": true,
+      "fixture_control_stopped": true,
+      "improved_transfer": true,
+      "key_seated": true,
+      "ordered_kit": true,
+      "retained_cell": true,
+      "retained_legacy": true
+    },
+    "kind": "physics-tests",
+    "subject": "moved-cell"
+  },
+  {
+    "actor": "model-store",
+    "data": {
+      "version": "b813da00c318ffcd88afd0fc3df027f9241ff059c64327c0fdcf3dab32152def"
+    },
+    "kind": "simulation-selected",
+    "subject": "moved-cell"
+  },
+  {
+    "actor": "model-store",
+    "data": {
+      "verified": true,
+      "version": "f6e9cf73fde937c9ace88d3ce3caa8b92e0f41ff2427da2a73f5a2ac35f4d3b6"
+    },
+    "kind": "rollback-drill",
+    "subject": "original-cell"
+  },
+  {
+    "actor": "model-store",
+    "data": {
+      "version": "b813da00c318ffcd88afd0fc3df027f9241ff059c64327c0fdcf3dab32152def"
+    },
+    "kind": "simulation-restored",
+    "subject": "moved-cell"
+  }
+]

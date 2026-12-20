@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+<title>PicoSCARA diagnostic harness and power domains</title>
+<rect width="1000" height="660" fill="#ffffff"/>
+<g font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#203454">
+<text x="28" y="38" font-size="26" font-weight="bold">PicoSCARA   /   Monitor harness</text>
+<text x="28" y="70">Isolated 5 V sensing domain</text><text x="810" y="70">Uno R3 · USB isolated</text>
+<rect x="28" y="90" width="282" height="320" fill="#ebf6f6"/>
+<rect x="825" y="90" width="147" height="320" fill="#ebf6f6"/>
+<text x="45" y="127">Transducer excitation only</text>
+<path d="M310 121 H825" stroke="#9d4b0c" stroke-width="2"/>
+<rect x="476" y="109" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="126" fill="#9d4b0c" font-weight="bold">VREF5</text>
+<text x="837" y="127">J1.1  →  5V</text>
+<text x="317" y="116" font-size="13">J2.1</text>
+<text x="45" y="164">Isolated monitor return</text>
+<path d="M310 158 H825" stroke="#3f5166" stroke-width="2"/>
+<rect x="476" y="146" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="163" fill="#3f5166" font-weight="bold">GND5</text>
+<text x="837" y="164">J1.2  →  GND</text>
+<text x="317" y="153" font-size="13">J2.2</text>
+<text x="45" y="201">Shoulder wiper</text>
+<path d="M310 195 H825" stroke="#006676" stroke-width="2"/>
+<rect x="476" y="183" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="200" fill="#006676" font-weight="bold">SHOULDER</text>
+<text x="837" y="201">J1.3  →  A0</text>
+<text x="317" y="190" font-size="13">J2.3</text>
+<text x="45" y="238">Elbow wiper</text>
+<path d="M310 232 H825" stroke="#006676" stroke-width="2"/>
+<rect x="476" y="220" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="237" fill="#006676" font-weight="bold">ELBOW</text>
+<text x="837" y="238">J1.4  →  A1</text>
+<text x="317" y="227" font-size="13">J2.4</text>
+<text x="45" y="275">Lift wiper</text>
+<path d="M310 269 H825" stroke="#006676" stroke-width="2"/>
+<rect x="476" y="257" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="274" fill="#006676" font-weight="bold">LIFT</text>
+<text x="837" y="275">J1.5  →  A2</text>
+<text x="317" y="264" font-size="13">J2.5</text>
+<text x="45" y="312">Jaw aperture wiper</text>
+<path d="M310 306 H825" stroke="#006676" stroke-width="2"/>
+<rect x="476" y="294" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="311" fill="#006676" font-weight="bold">GRIP</text>
+<text x="837" y="312">J1.6  →  A3</text>
+<text x="317" y="301" font-size="13">J2.6</text>
+<text x="45" y="349">Isolated interlock mirror</text>
+<path d="M310 343 H825" stroke="#644594" stroke-width="2"/>
+<rect x="476" y="331" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="348" fill="#644594" font-weight="bold">PERMIT_N</text>
+<text x="837" y="349">J1.7  →  D2</text>
+<text x="317" y="338" font-size="13">J2.7</text>
+<text x="45" y="386">Isolated supply mirror</text>
+<path d="M310 380 H825" stroke="#644594" stroke-width="2"/>
+<rect x="476" y="368" width="174" height="24" fill="#ffffff"/>
+<text text-anchor="middle" x="563" y="385" fill="#644594" font-weight="bold">SUPPLY_N</text>
+<text x="837" y="386">J1.8  →  D3</text>
+<text x="317" y="375" font-size="13">J2.8</text>
+<text x="28" y="444">D2 and D3 use dry auxiliary contacts to GND5. Open indicates a fault. No drive connection.</text>
+<path d="M28 471 H972" stroke="#8e4b14" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="28" y="503" font-weight="bold">Independent 12 V actuation domain   /   Site design required</text>
+<rect x="28" y="520" width="944" height="95" fill="#fff5e7"/>
+<text x="46" y="549">Limited supply → site protection and interlocks → protected branches → four CANopen drives</text>
+<text x="46" y="587">Site operator station → independent motion controller → isolated drive bus</text>
+<text x="28" y="642" font-size="14">Concept only. Verify parts, protection, load retention and stop performance before any physical test.</text>
+</g></svg>

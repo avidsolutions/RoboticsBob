@@ -1,0 +1,1538 @@
+[
+  {
+    "action_rad": [
+      -0.4009035388617142,
+      1.6437360194081345
+    ],
+    "observation_m": [
+      0.13648253448115746,
+      0.04505772169361175
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3601143927991074,
+      1.520155927308084
+    ],
+    "observation_m": [
+      0.145557137549697,
+      0.046574022518321365
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4632729850386534,
+      1.6306857668822083
+    ],
+    "observation_m": [
+      0.14016897955457958,
+      0.03598409404347959
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4277903996668583,
+      1.5333282254077503
+    ],
+    "observation_m": [
+      0.14725884932946853,
+      0.037192980138059994
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4528227121906293,
+      1.5793601716768484
+    ],
+    "observation_m": [
+      0.14423974618316268,
+      0.035465164563985116
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3995029334420124,
+      1.713007774672245
+    ],
+    "observation_m": [
+      0.1301181638464653,
+      0.04714240665399588
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4085266096073429,
+      1.5002323654713123
+    ],
+    "observation_m": [
+      0.14932869138608446,
+      0.03861975241437358
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.48916655849604207,
+      1.6131567489360006
+    ],
+    "observation_m": [
+      0.14256165544428476,
+      0.031636623680347635
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4288566268684485,
+      1.6862927868523445
+    ],
+    "observation_m": [
+      0.13387021259607343,
+      0.042553206064064104
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5319571562322993,
+      1.603259610911363
+    ],
+    "observation_m": [
+      0.1446120655386076,
+      0.025062967193267248
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.44055888743380645,
+      1.5135687246528824
+    ],
+    "observation_m": [
+      0.14937982263349434,
+      0.03442977325301818
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.48378498318653324,
+      1.7314998215587656
+    ],
+    "observation_m": [
+      0.13196424734229042,
+      0.03659454119077038
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4982353634514928,
+      1.690507023465113
+    ],
+    "observation_m": [
+      0.136126376557242,
+      0.033319270770140415
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5590286450726003,
+      1.69487283461512
+    ],
+    "observation_m": [
+      0.13752349296035937,
+      0.02516282942316942
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4341901675653635,
+      1.5936069369868504
+    ],
+    "observation_m": [
+      0.14231731298133987,
+      0.03869643154806249
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5333431898352233,
+      1.754222777152056
+    ],
+    "observation_m": [
+      0.13159575955989367,
+      0.030775390218361273
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.487236381768323,
+      1.5996656141058683
+    ],
+    "observation_m": [
+      0.14365347647902707,
+      0.03135239042128459
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4269397442312186,
+      1.5316236343971044
+    ],
+    "observation_m": [
+      0.1473718807499995,
+      0.03724557970454068
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.32865968733107487,
+      1.5597674639108507
+    ],
+    "observation_m": [
+      0.14049809669865293,
+      0.0524524603120672
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.47183894517278263,
+      1.5900191569990563
+    ],
+    "observation_m": [
+      0.14397977706131682,
+      0.03316369738583228
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3815524532480349,
+      1.6412165733992417
+    ],
+    "observation_m": [
+      0.1358130677160027,
+      0.04761722018161886
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.41952736244615396,
+      1.5683390418834258
+    ],
+    "observation_m": [
+      0.14393670133614284,
+      0.03982358132754661
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.528998648510387,
+      1.6635719376668683
+    ],
+    "observation_m": [
+      0.13942030435900685,
+      0.028066678325212913
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3906658857199298,
+      1.6341549686752006
+    ],
+    "observation_m": [
+      0.13687737222553928,
+      0.04616410607132441
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3724688105906435,
+      1.6743632645029123
+    ],
+    "observation_m": [
+      0.1323535793476366,
+      0.0497356581913464
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3308253537140845,
+      1.4604341862989487
+    ],
+    "observation_m": [
+      0.14933036311625142,
+      0.04854856654148284
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3336262155667741,
+      1.5738849783954822
+    ],
+    "observation_m": [
+      0.13949142005476828,
+      0.05219824519017026
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4599108050441257,
+      1.5388234302884225
+    ],
+    "observation_m": [
+      0.14791786544711927,
+      0.03269241271518867
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.30901352127563536,
+      1.5357287942031672
+    ],
+    "observation_m": [
+      0.14159942964400324,
+      0.054457966169124496
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.425102894493599,
+      1.6301325902206536
+    ],
+    "observation_m": [
+      0.13874277999014828,
+      0.04128806478620134
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5101196189543238,
+      1.7470921437601556
+    ],
+    "observation_m": [
+      0.13148642447992676,
+      0.03360326500211581
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.2952483896921506,
+      1.4413908633478076
+    ],
+    "observation_m": [
+      0.14916445140854273,
+      0.05309982057372424
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4174978710453025,
+      1.6576499418886794
+    ],
+    "observation_m": [
+      0.13596421345413248,
+      0.04322460218727968
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4268059236197855,
+      1.6019326644948713
+    ],
+    "observation_m": [
+      0.1412991343695999,
+      0.040054157948012814
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.36125372910114945,
+      1.47500883025994
+    ],
+    "observation_m": [
+      0.1495002799484299,
+      0.04460295951559627
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.38850948584706646,
+      1.670613116566119
+    ],
+    "observation_m": [
+      0.13347602165998065,
+      0.04750552251195803
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.41397241670908047,
+      1.7206376151666112
+    ],
+    "observation_m": [
+      0.1300876767258695,
+      0.045446695363894396
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3453378829266736,
+      1.6584647301357693
+    ],
+    "observation_m": [
+      0.13241915782119798,
+      0.052934533448997644
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.38999847671507615,
+      1.547436805232936
+    ],
+    "observation_m": [
+      0.14452485115444375,
+      0.04327732116920947
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4283045192883664,
+      1.58029459704558
+    ],
+    "observation_m": [
+      0.14324585790294952,
+      0.039026787072794715
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4251322172482435,
+      1.644997889366869
+    ],
+    "observation_m": [
+      0.13742151363528302,
+      0.04177931091601066
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4981226337641161,
+      1.742510423881542
+    ],
+    "observation_m": [
+      0.13148643389805037,
+      0.03503963034932995
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4125085605921524,
+      1.6912440681163232
+    ],
+    "observation_m": [
+      0.13270657676728062,
+      0.0448724884786439
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3594328543481068,
+      1.5081343089454762
+    ],
+    "observation_m": [
+      0.1465699677032796,
+      0.046211619993353256
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5251705433989197,
+      1.7226088349918165
+    ],
+    "observation_m": [
+      0.134153118454601,
+      0.03079877266291584
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.49412933702941586,
+      1.6914496740757468
+    ],
+    "observation_m": [
+      0.13590505650990872,
+      0.03391063945554689
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3104268662856725,
+      1.5012761914565553
+    ],
+    "observation_m": [
+      0.14473614420754968,
+      0.05309651809405845
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.41125832383361477,
+      1.4937917391065618
+    ],
+    "observation_m": [
+      0.14997491590609485,
+      0.03792640893489606
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.49704406749840074,
+      1.5924063551236278
+    ],
+    "observation_m": [
+      0.14456834290811774,
+      0.029628564928281868
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3369141838491966,
+      1.5067175765702248
+    ],
+    "observation_m": [
+      0.14561622113362682,
+      0.04944773869942071
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.40346993958999455,
+      1.5918452595799066
+    ],
+    "observation_m": [
+      0.14121691220336316,
+      0.0429871898060581
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.49865370300280815,
+      1.7078945810956438
+    ],
+    "observation_m": [
+      0.13460043666099772,
+      0.03386001995076218
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4460649549260022,
+      1.648344482853514
+    ],
+    "observation_m": [
+      0.1379695091168696,
+      0.03900878278543622
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4973032234803465,
+      1.5978454472549788
+    ],
+    "observation_m": [
+      0.14411602935142492,
+      0.029826479345346713
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.3113513861382788,
+      1.4608725950231125
+    ],
+    "observation_m": [
+      0.14831867121076756,
+      0.05146427156512605
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4764037902172581,
+      1.5646170323768775
+    ],
+    "observation_m": [
+      0.14628126887298717,
+      0.031413485968601204
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.33848660330630354,
+      1.4619260887870373
+    ],
+    "observation_m": [
+      0.14957018198268934,
+      0.04746450152908281
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4752152710481357,
+      1.7276140184209863
+    ],
+    "observation_m": [
+      0.13199662155688463,
+      0.03760919968512093
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.411250277927025,
+      1.6134435259150048
+    ],
+    "observation_m": [
+      0.1396412050883155,
+      0.04264709819710699
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.43677176422129815,
+      1.6765049694943461
+    ],
+    "observation_m": [
+      0.13508364492389566,
+      0.04119434724282219
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.5071074036526092,
+      1.7037906790561974
+    ],
+    "observation_m": [
+      0.13524506164078648,
+      0.03257921976468123
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.475621396830513,
+      1.5499259915207833
+    ],
+    "observation_m": [
+      0.14748862253128028,
+      0.03087215485962093
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.378790330715689,
+      1.6060753978021323
+    ],
+    "observation_m": [
+      0.13884350659137892,
+      0.04692326573364668
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      -0.4450011090502315,
+      1.5542029650939337
+    ],
+    "observation_m": [
+      0.14611091741455268,
+      0.03555486081519874
+    ],
+    "source": "analytic-expert",
+    "stage": "pick"
+  },
+  {
+    "action_rad": [
+      0.30674817777250285,
+      1.2808793494299593
+    ],
+    "observation_m": [
+      0.10803297234109938,
+      0.12971196817199163
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.35128867843065215,
+      1.2385845148834218
+    ],
+    "observation_m": [
+      0.10616476311797296,
+      0.13455514225077508
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3806593723527433,
+      1.2642842835042833
+    ],
+    "observation_m": [
+      0.0997307401963296,
+      0.13746523618866066
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.34723900089122894,
+      1.3260442668113486
+    ],
+    "observation_m": [
+      0.09841710116379809,
+      0.1336363499339206
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.31396384492448015,
+      1.4510533965066705
+    ],
+    "observation_m": [
+      0.09104323707896128,
+      0.12872942183345792
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.38246224977051513,
+      1.268830912824559
+    ],
+    "observation_m": [
+      0.09905213666334164,
+      0.13761106239099696
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3902632063791489,
+      1.3325146514866677
+    ],
+    "observation_m": [
+      0.09197030412737607,
+      0.1376545990111206
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.25783659478640997,
+      1.4115539836835669
+    ],
+    "observation_m": [
+      0.10184726050638626,
+      0.12386239942398376
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.31825810416819567,
+      1.282664892604273
+    ],
+    "observation_m": [
+      0.10636332005912612,
+      0.13094184221465063
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.26122131058558773,
+      1.3406424689054381
+    ],
+    "observation_m": [
+      0.1081477242097241,
+      0.12465412887359614
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3514949448827067,
+      1.2162702481984713
+    ],
+    "observation_m": [
+      0.10825674801560632,
+      0.13459426301397012
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3764284006205486,
+      1.187041460534261
+    ],
+    "observation_m": [
+      0.10764410923403625,
+      0.13727159900288052
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.25602013743150276,
+      1.464062588781518
+    ],
+    "observation_m": [
+      0.09712204057966081,
+      0.12306508828184387
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2942126569869876,
+      1.4757379943824664
+    ],
+    "observation_m": [
+      0.09126369518289437,
+      0.12647069181739795
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2801971463236116,
+      1.4881709449123874
+    ],
+    "observation_m": [
+      0.09186766085402572,
+      0.12495456772095043
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.28536579081411295,
+      1.4750081375521233
+    ],
+    "observation_m": [
+      0.09244706781504163,
+      0.1256714463229081
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3783802169410775,
+      1.3200076441002768
+    ],
+    "observation_m": [
+      0.09477705171238247,
+      0.1367105785551344
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.22273811571626667,
+      1.3808180237392977
+    ],
+    "observation_m": [
+      0.10904744362643651,
+      0.12035263331547719
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3497135202896319,
+      1.2944073285225564
+    ],
+    "observation_m": [
+      0.10107956504734683,
+      0.13414702978784382
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3360859516465705,
+      1.3955779541900812
+    ],
+    "observation_m": [
+      0.09334947221903532,
+      0.1316997999888174
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.24241156435675348,
+      1.4115524601093974
+    ],
+    "observation_m": [
+      0.10374579416340572,
+      0.1222767415579187
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3568193787077095,
+      1.1979469899251236
+    ],
+    "observation_m": [
+      0.10927922276867334,
+      0.13515680283488027
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2715610415236537,
+      1.4404627174422697
+    ],
+    "observation_m": [
+      0.09741358343322812,
+      0.12490127091869532
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.40696659661452517,
+      1.2935047348410607
+    ],
+    "observation_m": [
+      0.09332283174029647,
+      0.13972230993233556
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.30585629154354177,
+      1.3883503166262487
+    ],
+    "observation_m": [
+      0.09796854857259331,
+      0.12890511921012446
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2576517013269449,
+      1.4626044336623152
+    ],
+    "observation_m": [
+      0.09705808817264822,
+      0.12324411197399214
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3270271486517229,
+      1.377519096443816
+    ],
+    "observation_m": [
+      0.09623677937651062,
+      0.1310928896477729
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.29468126747238876,
+      1.4033888238174206
+    ],
+    "observation_m": [
+      0.09798450649252732,
+      0.12763161426807965
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.260719062827918,
+      1.4362740377284338
+    ],
+    "observation_m": [
+      0.09915666259772593,
+      0.12388870493587714
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.31808327099810885,
+      1.4421048753736319
+    ],
+    "observation_m": [
+      0.09134635617051648,
+      0.12926715084559953
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.372982773990999,
+      1.3583190861251575
+    ],
+    "observation_m": [
+      0.09191048706773888,
+      0.1356843237848008
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.24420218978877872,
+      1.5513037280918613
+    ],
+    "observation_m": [
+      0.09041980089978945,
+      0.1204165516681493
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3427333361670565,
+      1.3287880998546957
+    ],
+    "observation_m": [
+      0.09875884213207181,
+      0.13316570527796898
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.30053705014743926,
+      1.4750879406395005
+    ],
+    "observation_m": [
+      0.09052248504299208,
+      0.12705792678714017
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.34161449986177395,
+      1.341184027405237
+    ],
+    "observation_m": [
+      0.09773675056374352,
+      0.13293076365067386
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.28204885064348784,
+      1.4531077047504908
+    ],
+    "observation_m": [
+      0.09491201372137488,
+      0.12572698206668056
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3912891963345715,
+      1.3160467151646738
+    ],
+    "observation_m": [
+      0.09337709358951769,
+      0.1379745857993135
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2563560251383684,
+      1.36764006579923
+    ],
+    "observation_m": [
+      0.10619024686866878,
+      0.124024691983991
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.22163910410918686,
+      1.4004277224923178
+    ],
+    "observation_m": [
+      0.107318356451122,
+      0.12015549237592511
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.26178897898737497,
+      1.471357742685119
+    ],
+    "observation_m": [
+      0.09572615668262793,
+      0.1235137930911675
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.29118928860015814,
+      1.4737454160025092
+    ],
+    "observation_m": [
+      0.09183134737645478,
+      0.12623089447646216
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2408529674160328,
+      1.5191417611148512
+    ],
+    "observation_m": [
+      0.09381370208517671,
+      0.12073582615602338
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.31814200820630123,
+      1.3228644544953867
+    ],
+    "observation_m": [
+      0.10256461338778367,
+      0.13073821657976983
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.28721726567219996,
+      1.3457321612774926
+    ],
+    "observation_m": [
+      0.1043883840455573,
+      0.12739429326455556
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2970268227076558,
+      1.438652933156472
+    ],
+    "observation_m": [
+      0.09437120591556399,
+      0.1273695918819026
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.273655866818333,
+      1.4231447774877921
+    ],
+    "observation_m": [
+      0.09878201276262533,
+      0.1253259380210339
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.27983886360215204,
+      1.318169723767433
+    ],
+    "observation_m": [
+      0.10794164931963421,
+      0.12672791823807392
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3998513437901,
+      1.3337063212962883
+    ],
+    "observation_m": [
+      0.09053452232345251,
+      0.13851180382956446
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3117548162260092,
+      1.4308753240444558
+    ],
+    "observation_m": [
+      0.0932126329218749,
+      0.1288747954698809
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.37738377498891496,
+      1.217649648226018
+    ],
+    "observation_m": [
+      0.10460536604977584,
+      0.1373484029360108
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.29950048213775604,
+      1.3530525055985387
+    ],
+    "observation_m": [
+      0.10212242539174168,
+      0.12861262025889383
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.26818631885614574,
+      1.5077188922445424
+    ],
+    "observation_m": [
+      0.09154009633373839,
+      0.12348173524986997
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.400224806037899,
+      1.1603960202856445
+    ],
+    "observation_m": [
+      0.1068785999836935,
+      0.13980200199600717
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2779643334022953,
+      1.453616293147125
+    ],
+    "observation_m": [
+      0.09537705991317824,
+      0.12533054173872077
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.28778064359232236,
+      1.4889875089666689
+    ],
+    "observation_m": [
+      0.09084149534045372,
+      0.12563181195052997
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.31261210132448114,
+      1.376611163274684
+    ],
+    "observation_m": [
+      0.09820207048944686,
+      0.12970228984284887
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.33001776918212333,
+      1.3191013249970258
+    ],
+    "observation_m": [
+      0.10136114948947038,
+      0.1319756437283266
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3228721309952114,
+      1.352691209670048
+    ],
+    "observation_m": [
+      0.09912305420754992,
+      0.13096764327204663
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3381402376636551,
+      1.231364229045699
+    ],
+    "observation_m": [
+      0.10861064945162123,
+      0.1331492406607244
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.2334343262052987,
+      1.4002908016499094
+    ],
+    "observation_m": [
+      0.10590664490485592,
+      0.12141376741138066
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.4057151934694273,
+      1.2785768016729686
+    ],
+    "observation_m": [
+      0.09490538611489616,
+      0.1397765358339842
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.30536601001308106,
+      1.44317510228337
+    ],
+    "observation_m": [
+      0.09288277007252431,
+      0.12807713071108534
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.26106099888085377,
+      1.3267311593103772
+    ],
+    "observation_m": [
+      0.10948889103580559,
+      0.12466844031550746
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  },
+  {
+    "action_rad": [
+      0.3027915537404494,
+      1.4207106770172155
+    ],
+    "observation_m": [
+      0.09531765317812914,
+      0.12818587523001795
+    ],
+    "source": "analytic-expert",
+    "stage": "place"
+  }
+]

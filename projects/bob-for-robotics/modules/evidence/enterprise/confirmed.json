@@ -1,0 +1,10 @@
+{
+  "case": "inv",
+  "status": "VERIFIED_SIMULATION",
+  "record": "receipt-inv",
+  "issues": [],
+  "route": "INVENTORY",
+  "next": "retain evidence",
+  "evidence_sha256": "e8ed11b297aaba10dad6a952671290217237df1ffa1c0c2f048f6f7f37ddccf0",
+  "physical_authorized": false
+}

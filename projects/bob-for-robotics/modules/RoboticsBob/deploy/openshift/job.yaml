@@ -1,0 +1,57 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: roboticsbob-offline
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 1800
+  parallelism: 1
+  completions: 1
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: roboticsbob-offline
+    spec:
+      restartPolicy: Never
+      serviceAccountName: roboticsbob-offline
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: simulator
+          # Non-resolving placeholder for local rendering. A site supplies its own image digest.
+          image: images.invalid/roboticsbob/offline@sha256:0000000000000000000000000000000000000000000000000000000000000000
+          imagePullPolicy: Never
+          command: ["python", "-B", "-m", "enterprise"]
+          args: ["demo", "/results/flight", "--benchmark"]
+          securityContext:
+            runAsNonRoot: true
+            readOnlyRootFilesystem: true
+            privileged: false
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: "1"
+              memory: 1Gi
+              ephemeral-storage: 256Mi
+            limits:
+              cpu: "2"
+              memory: 4Gi
+              ephemeral-storage: 1Gi
+          volumeMounts:
+            - name: temporary
+              mountPath: /tmp
+            - name: results
+              mountPath: /results
+      volumes:
+        - name: temporary
+          emptyDir:
+            sizeLimit: 256Mi
+        - name: results
+          emptyDir:
+            sizeLimit: 512Mi

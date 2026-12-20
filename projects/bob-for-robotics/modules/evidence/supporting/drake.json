@@ -1,0 +1,117 @@
+[
+  {
+    "name": "simulation",
+    "expected": "PASS",
+    "actual": "PASS",
+    "evidence": {
+      "status": "PASS",
+      "drake": "1.60.0",
+      "numpy": "2.5.5",
+      "urdf_sha256": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+      "telemetry_sha256": "e69251f523c4dd772fbaefa9fd4af7a19a2e2113f92abdc3b0a8f59f472cb44b",
+      "samples": 550,
+      "joint_limits_verified": 5,
+      "max_pose_error_m": 7.561466520353958e-10,
+      "minimum_mass_matrix_eigenvalue": 0.0011678651957979774,
+      "maximum_unloaded_lift_force_N": 0.74556,
+      "sampled_self_penetrations": 0,
+      "scope": "URDF kinematics, unloaded inertia and sampled self-collision only"
+    },
+    "test": "PASS"
+  },
+  {
+    "name": "operation",
+    "expected": "PASS",
+    "actual": "PASS",
+    "evidence": {
+      "status": "PASS",
+      "drake": "1.60.0",
+      "numpy": "2.5.5",
+      "urdf_sha256": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+      "telemetry_sha256": "43c41ad49cefe071d983e94f47afc75e571710b714cdeab41bf70e8313099a9d",
+      "samples": 550,
+      "joint_limits_verified": 5,
+      "max_pose_error_m": 6.703437119698054e-10,
+      "minimum_mass_matrix_eigenvalue": 0.0011678651957979774,
+      "maximum_unloaded_lift_force_N": 0.74556,
+      "sampled_self_penetrations": 0,
+      "scope": "URDF kinematics, unloaded inertia and sampled self-collision only"
+    },
+    "test": "PASS"
+  },
+  {
+    "name": "generalization-1",
+    "expected": "PASS",
+    "actual": "PASS",
+    "evidence": {
+      "status": "PASS",
+      "drake": "1.60.0",
+      "numpy": "2.5.5",
+      "urdf_sha256": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+      "telemetry_sha256": "b3588d7a43c4274ef06412834ae94508f118ff514f23195bf29bf3f9c0095d63",
+      "samples": 560,
+      "joint_limits_verified": 5,
+      "max_pose_error_m": 7.651292762506398e-10,
+      "minimum_mass_matrix_eigenvalue": 0.0011678651579978931,
+      "maximum_unloaded_lift_force_N": 0.74556,
+      "sampled_self_penetrations": 0,
+      "scope": "URDF kinematics, unloaded inertia and sampled self-collision only"
+    },
+    "test": "PASS"
+  },
+  {
+    "name": "generalization-2",
+    "expected": "PASS",
+    "actual": "PASS",
+    "evidence": {
+      "status": "PASS",
+      "drake": "1.60.0",
+      "numpy": "2.5.5",
+      "urdf_sha256": "6b2005ae5fcff3df05661cb46319d80efda46b5ebf10229a785cf2a398a61cf7",
+      "telemetry_sha256": "76d7acbc2e2e7a6c5e06e6d78222a21d265c5cd61c61a4f9d080a47672dab647",
+      "samples": 537,
+      "joint_limits_verified": 5,
+      "max_pose_error_m": 6.8908841759971e-10,
+      "minimum_mass_matrix_eigenvalue": 0.001108517070462154,
+      "maximum_unloaded_lift_force_N": 0.74556,
+      "sampled_self_penetrations": 0,
+      "scope": "URDF kinematics, unloaded inertia and sampled self-collision only"
+    },
+    "test": "PASS"
+  },
+  {
+    "name": "obstacle",
+    "expected": "HOLD",
+    "actual": "HOLD",
+    "evidence": "only completed, passing trials can be cross-checked",
+    "test": "PASS"
+  },
+  {
+    "name": "xml",
+    "expected": "HOLD",
+    "actual": "HOLD",
+    "evidence": "generated URDF differs from the pinned design",
+    "test": "PASS"
+  },
+  {
+    "name": "row",
+    "expected": "HOLD",
+    "actual": "HOLD",
+    "evidence": "tool position mismatch at sample 5",
+    "test": "PASS"
+  },
+  {
+    "name": "bound",
+    "expected": "HOLD",
+    "actual": "HOLD",
+    "evidence": "joint position outside URDF limits",
+    "test": "PASS"
+  },
+  {
+    "name": "truncated",
+    "expected": "HOLD",
+    "actual": "HOLD",
+    "evidence": "incomplete trial",
+    "test": "PASS"
+  }
+]

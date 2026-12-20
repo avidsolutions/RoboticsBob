@@ -1,0 +1,5 @@
+contradiction: Which tray has the most recent supported sighting?
+required: Order observations by time, retain the occluded interval and distinguish
+  a last-known location from a current observation.
+model_swap: Repeat with identical source citations and independently compare results
+  before approval.

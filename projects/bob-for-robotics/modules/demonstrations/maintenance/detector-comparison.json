@@ -1,0 +1,37 @@
+{
+  "calibration_budget_pct": 1,
+  "calibration_healthy": 1000,
+  "evaluation_abnormal": 1000,
+  "evaluation_healthy": 1000,
+  "load_evaluation": [
+    0.76,
+    0.99
+  ],
+  "load_training": [
+    0.25,
+    0.75
+  ],
+  "methods": {
+    "conditioned": {
+      "calibration_false_alarms": 10,
+      "cutoff": 2.56871,
+      "evaluation_false_alarm_rate": 0.016,
+      "evaluation_false_alarms": 16,
+      "evaluation_recall": 0.991,
+      "evaluation_roc_false_alarms": 10,
+      "evaluation_roc_recall_at_1pct_fpr": 0.985,
+      "frozen_budget_met": false
+    },
+    "rms_threshold": {
+      "calibration_false_alarms": 10,
+      "cutoff": 2.1737089999999997,
+      "evaluation_false_alarm_rate": 0.009,
+      "evaluation_false_alarms": 9,
+      "evaluation_recall": 0.607,
+      "evaluation_roc_false_alarms": 10,
+      "evaluation_roc_recall_at_1pct_fpr": 0.624,
+      "frozen_budget_met": true
+    }
+  },
+  "scope": "synthetic high-load conveyor sensors, no field observations or machine recordings"
+}

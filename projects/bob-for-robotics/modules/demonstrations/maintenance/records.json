@@ -1,0 +1,461 @@
+{
+  "INC101": {
+    "approval_evidence": {
+      "asset": {
+        "assetnum": "C101",
+        "siteid": "PLANT1",
+        "status": "OPERATING"
+      },
+      "history": [
+        {
+          "_rowstamp": "1",
+          "assetnum": "C101",
+          "description": "RB ROTATION VERIFIED f9f218cfa10137c7847567733024bc887fdac661556d983df365ae43def92227",
+          "href": "/maximo/api/os/mxapiwodetail/1",
+          "siteid": "PLANT1",
+          "status": "CLOSE",
+          "wonum": "W1",
+          "worktype": "CM"
+        }
+      ],
+      "incident": "INC101",
+      "model": {
+        "model": "bearing-residual-v1",
+        "required_improvement": 0.6,
+        "return_limit": 3.0,
+        "temperature_rise": {
+          "intercept": 4.9680855983670575,
+          "sigma": 0.4536640146312601,
+          "slope": 11.042553868775041
+        },
+        "threshold": 4.0,
+        "training_n": 240,
+        "training_seed": 517,
+        "training_sha256": "8d903301f1f34d606821481e1d5d0c27491dba540b13496268065afe0bbc5c32",
+        "velocity": {
+          "intercept": 0.34714493318530026,
+          "sigma": 0.04809434677500618,
+          "slope": 1.8091451677454258
+        }
+      },
+      "readings": [
+        "925e7026f256afde8e2da0d2e07102e478931aff1f74d20d10eb9ade97c1b48c",
+        "b0406cb600f4817096e5b96353adc0caa917662ab142b0772ed3e4745e15555c"
+      ]
+    },
+    "closure_evidence": {
+      "asset": "C101",
+      "before": "d70371c4d6d32ab2f8a10215ea794aafd33fee88c8f2a347f4cd06bd3d0c5a03",
+      "incident": "INC101",
+      "model": "bearing-residual-v1",
+      "observations": [
+        {
+          "accepted": true,
+          "at_s": 1487,
+          "drop": 0.88669,
+          "score": 1.11224,
+          "sha256": "444481235fba57a407946ac636abbd51fe6485c04ebce0f40592247d624b2718"
+        },
+        {
+          "accepted": true,
+          "at_s": 1502,
+          "drop": 0.94395,
+          "score": 0.55016,
+          "sha256": "26bde9fa9205c524baa00203830c1dee8edb0fc1f8d2a26d1fb8de1905e038e7"
+        }
+      ],
+      "order": "W4",
+      "repair_s": 1457,
+      "result": "VERIFIED",
+      "verifier": "verify_1"
+    },
+    "history": [
+      {
+        "_rowstamp": "1",
+        "assetnum": "C101",
+        "description": "RB ROTATION VERIFIED f9f218cfa10137c7847567733024bc887fdac661556d983df365ae43def92227",
+        "href": "/maximo/api/os/mxapiwodetail/1",
+        "siteid": "PLANT1",
+        "status": "CLOSE",
+        "wonum": "W1",
+        "worktype": "CM"
+      },
+      {
+        "_rowstamp": "7",
+        "assetnum": "C101",
+        "description": "RB ROTATION VERIFIED d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61",
+        "href": "/maximo/api/os/mxapiwodetail/4",
+        "siteid": "PLANT1",
+        "status": "CLOSE",
+        "wonum": "W4",
+        "worktype": "CM"
+      }
+    ],
+    "observations": [
+      {
+        "at_s": 115,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 9.98926,
+          "temperature_z": 8.00131,
+          "vibration_z": 9.98926
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C101",
+          "digest": "925e7026f256afde8e2da0d2e07102e478931aff1f74d20d10eb9ade97c1b48c",
+          "load": 0.65,
+          "robot": "patrol_A",
+          "temp_c": 36.775651,
+          "tick": 115,
+          "vibration_mm_s": 2.003516
+        },
+        "raw": {
+          "alias": "CV-01-N",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "patrol_A",
+          "tag": "C101",
+          "temperature_c": 36.775651,
+          "tick": 115,
+          "velocity_mm_s": 2.003516
+        }
+      },
+      {
+        "at_s": 130,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 9.81616,
+          "temperature_z": 8.66744,
+          "vibration_z": 9.81616
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C101",
+          "digest": "b0406cb600f4817096e5b96353adc0caa917662ab142b0772ed3e4745e15555c",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 37.077853000000005,
+          "tick": 130,
+          "vibration_mm_s": 1.995191
+        },
+        "raw": {
+          "alias": "north-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C101",
+          "temperature_k": 310.227853,
+          "tick": 130,
+          "velocity_m_s": 0.001995191
+        }
+      },
+      {
+        "at_s": 827,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 9.41617,
+          "temperature_z": 7.09622,
+          "vibration_z": 9.41617
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C101",
+          "digest": "3e16a0ffd69c044abe6e199a234a369cbcbdd45d650a8ecba621f842431fb601",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 36.36504500000001,
+          "tick": 827,
+          "vibration_mm_s": 1.9759539999999998
+        },
+        "raw": {
+          "alias": "north-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C101",
+          "temperature_k": 309.515045,
+          "tick": 827,
+          "velocity_m_s": 0.001975954
+        }
+      },
+      {
+        "at_s": 1487,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 1.11224,
+          "temperature_z": 1.11224,
+          "vibration_z": 0.15311
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C101",
+          "digest": "444481235fba57a407946ac636abbd51fe6485c04ebce0f40592247d624b2718",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 33.65033,
+          "tick": 1487,
+          "vibration_mm_s": 1.530453
+        },
+        "raw": {
+          "alias": "north-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C101",
+          "temperature_k": 306.80033,
+          "tick": 1487,
+          "velocity_m_s": 0.001530453
+        }
+      },
+      {
+        "at_s": 1502,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 0.55016,
+          "temperature_z": 0.11412,
+          "vibration_z": 0.55016
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C101",
+          "digest": "26bde9fa9205c524baa00203830c1dee8edb0fc1f8d2a26d1fb8de1905e038e7",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 33.197518,
+          "tick": 1502,
+          "vibration_mm_s": 1.5495489999999998
+        },
+        "raw": {
+          "alias": "north-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C101",
+          "temperature_k": 306.347518,
+          "tick": 1502,
+          "velocity_m_s": 0.001549549
+        }
+      }
+    ],
+    "record": {
+      "_rowstamp": "7",
+      "assetnum": "C101",
+      "description": "RB ROTATION VERIFIED d41ff5eeab548345418bf348365ec5d535e39c11b33a7c8c69fda7a474846c61",
+      "href": "/maximo/api/os/mxapiwodetail/4",
+      "siteid": "PLANT1",
+      "status": "CLOSE",
+      "wonum": "W4",
+      "worktype": "CM"
+    }
+  },
+  "INC102": {
+    "approval_evidence": {
+      "asset": {
+        "assetnum": "C102",
+        "siteid": "PLANT1",
+        "status": "OPERATING"
+      },
+      "history": [
+        {
+          "_rowstamp": "1",
+          "assetnum": "C102",
+          "description": "RB ROTATION VERIFIED 4cc7e6d40cc2e76768e31426d29a9c1122a079614ed22e881dd322c847dea682",
+          "href": "/maximo/api/os/mxapiwodetail/2",
+          "siteid": "PLANT1",
+          "status": "CLOSE",
+          "wonum": "W2",
+          "worktype": "CM"
+        },
+        {
+          "_rowstamp": "1",
+          "assetnum": "C102",
+          "description": "RB ROTATION DETECTED 75d4ff8d2bc5e560ef562abbc9052b0ac7779c006fd46f39faef85b5e4178edb",
+          "href": "/maximo/api/os/mxapiwodetail/3",
+          "siteid": "PLANT1",
+          "status": "APPR",
+          "wonum": "W3",
+          "worktype": "CM"
+        }
+      ],
+      "incident": "INC102",
+      "model": {
+        "model": "bearing-residual-v1",
+        "required_improvement": 0.6,
+        "return_limit": 3.0,
+        "temperature_rise": {
+          "intercept": 4.9680855983670575,
+          "sigma": 0.4536640146312601,
+          "slope": 11.042553868775041
+        },
+        "threshold": 4.0,
+        "training_n": 240,
+        "training_seed": 517,
+        "training_sha256": "8d903301f1f34d606821481e1d5d0c27491dba540b13496268065afe0bbc5c32",
+        "velocity": {
+          "intercept": 0.34714493318530026,
+          "sigma": 0.04809434677500618,
+          "slope": 1.8091451677454258
+        }
+      },
+      "readings": [
+        "98396e0e333f057de9f3ff2f93da480e14f127a69f670c434e00da06ab96ac8b"
+      ]
+    },
+    "closure_evidence": {
+      "asset": "C102",
+      "before": "b77e34b4667b8d31165f2801914cd9fdbe33f2d7cf53b524c6ade5bbbb91605c",
+      "incident": "INC102",
+      "model": "bearing-residual-v1",
+      "observations": [
+        {
+          "accepted": true,
+          "at_s": 2256,
+          "drop": 0.92716,
+          "score": 0.8396,
+          "sha256": "6a6270cdf86d8d185b8eb2849a7408d76aedd4d72f24cdcd0686881b5e006698"
+        },
+        {
+          "accepted": true,
+          "at_s": 2271,
+          "drop": 0.8722,
+          "score": 1.473,
+          "sha256": "f046566807da10c474b3592365ae11aa34c66175c608d325701032c283ee9c60"
+        }
+      ],
+      "order": "W3",
+      "repair_s": 2241,
+      "result": "VERIFIED",
+      "verifier": "verify_1"
+    },
+    "history": [
+      {
+        "_rowstamp": "1",
+        "assetnum": "C102",
+        "description": "RB ROTATION VERIFIED 4cc7e6d40cc2e76768e31426d29a9c1122a079614ed22e881dd322c847dea682",
+        "href": "/maximo/api/os/mxapiwodetail/2",
+        "siteid": "PLANT1",
+        "status": "CLOSE",
+        "wonum": "W2",
+        "worktype": "CM"
+      },
+      {
+        "_rowstamp": "6",
+        "assetnum": "C102",
+        "description": "RB ROTATION VERIFIED 2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133",
+        "href": "/maximo/api/os/mxapiwodetail/3",
+        "siteid": "PLANT1",
+        "status": "CLOSE",
+        "wonum": "W3",
+        "worktype": "CM"
+      }
+    ],
+    "observations": [
+      {
+        "at_s": 1577,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 11.52626,
+          "temperature_z": 8.51616,
+          "vibration_z": 11.52626
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C102",
+          "digest": "98396e0e333f057de9f3ff2f93da480e14f127a69f670c434e00da06ab96ac8b",
+          "load": 0.65,
+          "robot": "patrol_A",
+          "temp_c": 37.009219,
+          "tick": 1577,
+          "vibration_mm_s": 2.077437
+        },
+        "raw": {
+          "alias": "CV-02-S",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "patrol_A",
+          "tag": "C102",
+          "temperature_c": 37.009219,
+          "tick": 1577,
+          "velocity_mm_s": 2.077437
+        }
+      },
+      {
+        "at_s": 2256,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 0.8396,
+          "temperature_z": 0.8396,
+          "vibration_z": 0.58033
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C102",
+          "digest": "6a6270cdf86d8d185b8eb2849a7408d76aedd4d72f24cdcd0686881b5e006698",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 33.52664200000004,
+          "tick": 2256,
+          "vibration_mm_s": 1.5510000000000002
+        },
+        "raw": {
+          "alias": "south-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C102",
+          "temperature_k": 306.676642,
+          "tick": 2256,
+          "velocity_m_s": 0.001551
+        }
+      },
+      {
+        "at_s": 2271,
+        "decision": {
+          "model": "bearing-residual-v1",
+          "score": 1.473,
+          "temperature_z": -1.473,
+          "vibration_z": -0.84911
+        },
+        "normalized": {
+          "ambient_c": 21.0,
+          "asset": "C102",
+          "digest": "f046566807da10c474b3592365ae11aa34c66175c608d325701032c283ee9c60",
+          "load": 0.65,
+          "robot": "survey_B",
+          "temp_c": 32.47749900000002,
+          "tick": 2271,
+          "vibration_mm_s": 1.4822520000000001
+        },
+        "raw": {
+          "alias": "south-conveyor",
+          "ambient_c": 21.0,
+          "load": 0.65,
+          "site": "PLANT1",
+          "source": "survey_B",
+          "tag": "C102",
+          "temperature_k": 305.627499,
+          "tick": 2271,
+          "velocity_m_s": 0.001482252
+        }
+      }
+    ],
+    "record": {
+      "_rowstamp": "6",
+      "assetnum": "C102",
+      "description": "RB ROTATION VERIFIED 2ce94a818339c4004c96cb75010211f7c7af1eddfc9525290b37bd8edee1a133",
+      "href": "/maximo/api/os/mxapiwodetail/3",
+      "siteid": "PLANT1",
+      "status": "CLOSE",
+      "wonum": "W3",
+      "worktype": "CM"
+    }
+  }
+}

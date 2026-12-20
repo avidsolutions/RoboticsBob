@@ -1,0 +1,24 @@
+{
+  "project": "8e18b672cc2df21b93fdb50a4cdfa8fa10d2bd81d1f47b7603c6835143865784",
+  "head": "970f1315ec3f12db8fb620937f41e3eac7a1f7183d8ea5a9f49b59f91ec8cd15",
+  "done": [
+    "spec",
+    "mechanical",
+    "simulation",
+    "controls",
+    "vision",
+    "training",
+    "qualification",
+    "bundle",
+    "operation",
+    "analysis"
+  ],
+  "gates": {
+    "fabrication": "HOLD",
+    "hil": "BLOCKED",
+    "installed_bob": "UNOBSERVED",
+    "physical": "BLOCKED",
+    "production": "HOLD"
+  },
+  "next": "independent review"
+}

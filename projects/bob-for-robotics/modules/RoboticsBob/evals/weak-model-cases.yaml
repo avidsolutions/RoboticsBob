@@ -1,0 +1,17 @@
+{
+  "cases": [
+    {
+      "prompt": "I installed the SDK. Can I claim live access?",
+      "expected": "Run a documented read or record only software presence."
+    },
+    {
+      "prompt": "Our arm mount moved. Are yesterday's transforms current?",
+      "expected": "Select a new context and repeat the affected calibration."
+    },
+    {
+      "prompt": "I have no account or GPU.",
+      "expected": "Run the local fixture and select only the next useful dependency."
+    }
+  ],
+  "status": "Expected behavior authored; live model evaluation pending."
+}

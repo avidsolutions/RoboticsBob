@@ -1,0 +1,8 @@
+{
+  "actor": "test-C",
+  "case": "inv",
+  "checker": "qa",
+  "mission": "job-inv",
+  "object": "item-inv",
+  "record": "receipt-inv"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "robotics",
+  "role": "Robotics observer",
+  "missing": "Fresh observation during the gap between tray sightings",
+  "exception_drill": "Report the object location at occluded event 2",
+  "acceptance_evidence": "Last seen on A and current location unknown until B at event 3",
+  "reviewer": "Robotics engineer",
+  "anchor": "modules/RoboticsBob/robotics.py",
+  "package_gap": "The observation check matches isolated output strings without verifying event order.",
+  "next_build": "Assert the ordered A, unknown, B transition and require last-seen A during occlusion.",
+  "title": "Robotics evidence",
+  "task": "Which tray has the most recent supported sighting?",
+  "command": "/robotics-review"
+}

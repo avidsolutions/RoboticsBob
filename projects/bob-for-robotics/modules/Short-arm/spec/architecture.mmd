@@ -1,0 +1,11 @@
+flowchart LR
+  B[IBM Bob / CLI] --> I[Bounded design intent]
+  I --> C[Parametric CAD and BOM]
+  I --> S[MuJoCo scene and ROS mock]
+  S --> L[Camera observations and imitation model]
+  L --> V[Held-out error and rollout gates]
+  V --> D[Simulation bundle only]
+  D --> M[Telemetry and regression]
+  M --> R[Human change review]
+  G[Independent gateway] -->|signed read-only evidence| R
+  E[Independent stop and interlocks] --> H[Physical cell outside platform]

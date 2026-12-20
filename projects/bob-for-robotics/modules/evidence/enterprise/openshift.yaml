@@ -1,0 +1,84 @@
+apiVersion: v1
+automountServiceAccountToken: false
+kind: ServiceAccount
+metadata:
+  name: roboticsbob-offline
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: roboticsbob-offline
+spec:
+  activeDeadlineSeconds: 1800
+  backoffLimit: 0
+  completions: 1
+  parallelism: 1
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: roboticsbob-offline
+    spec:
+      automountServiceAccountToken: false
+      containers:
+      - args:
+        - demo
+        - /results/flight
+        - --benchmark
+        command:
+        - python
+        - -B
+        - -m
+        - enterprise
+        image: images.invalid/roboticsbob/offline@sha256:0000000000000000000000000000000000000000000000000000000000000000
+        imagePullPolicy: Never
+        name: simulator
+        resources:
+          limits:
+            cpu: "2"
+            ephemeral-storage: 1Gi
+            memory: 4Gi
+          requests:
+            cpu: "1"
+            ephemeral-storage: 256Mi
+            memory: 1Gi
+        securityContext:
+          allowPrivilegeEscalation: false
+          capabilities:
+            drop:
+            - ALL
+          privileged: false
+          readOnlyRootFilesystem: true
+          runAsNonRoot: true
+        volumeMounts:
+        - mountPath: /tmp
+          name: temporary
+        - mountPath: /results
+          name: results
+      enableServiceLinks: false
+      restartPolicy: Never
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      serviceAccountName: roboticsbob-offline
+      volumes:
+      - emptyDir:
+          sizeLimit: 256Mi
+        name: temporary
+      - emptyDir:
+          sizeLimit: 512Mi
+        name: results
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: roboticsbob-deny-traffic
+spec:
+  egress: []
+  ingress: []
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: roboticsbob-offline
+  policyTypes:
+  - Ingress
+  - Egress

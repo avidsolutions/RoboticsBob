@@ -1,0 +1,9 @@
+J1_J2_pin,net,uno_pin,endpoint
+1,VREF5,5V,Transducer excitation only
+2,GND5,GND,Isolated monitor return
+3,SHOULDER,A0,Shoulder wiper
+4,ELBOW,A1,Elbow wiper
+5,LIFT,A2,Lift wiper
+6,GRIP,A3,Jaw aperture wiper
+7,PERMIT_N,D2,Isolated interlock mirror
+8,SUPPLY_N,D3,Isolated supply mirror

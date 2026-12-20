@@ -1,0 +1,24 @@
+{
+  "key": {
+    "pin_mm": [
+      9.0,
+      6.0
+    ],
+    "route": "insert"
+  },
+  "lookalike": {
+    "pin_mm": [
+      9.0,
+      7.0
+    ],
+    "route": "HOLD"
+  },
+  "missing": {
+    "reason": "missing",
+    "route": "HOLD"
+  },
+  "occluded": {
+    "reason": "occluded",
+    "route": "HOLD"
+  }
+}

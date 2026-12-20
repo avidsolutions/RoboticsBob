@@ -1,0 +1,30 @@
+{
+  "actual": {
+    "elapsed_ms": 100,
+    "first_fault_frame": {
+      "external interlock open": 4,
+      "supply fault": 5
+    },
+    "last_position": {
+      "elbow": 1.45,
+      "gripper": 0.016,
+      "lift": 0.02,
+      "shoulder": 0.0
+    },
+    "max_speed": {
+      "elbow": 0.0,
+      "gripper": 0.0,
+      "lift": 0.0,
+      "shoulder": 0.0
+    },
+    "max_tracking_error": null,
+    "samples": 6
+  },
+  "compiler": "clang++",
+  "expected": {
+    "external interlock open": 4,
+    "supply fault": 5
+  },
+  "scope": "synthetic C++ input fixture",
+  "status": "PASS"
+}

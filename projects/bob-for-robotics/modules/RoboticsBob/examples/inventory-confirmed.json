@@ -1,0 +1,17 @@
+{
+  "ack": true,
+  "actor": "test-C",
+  "case": "inv",
+  "checker": "qa",
+  "completed": true,
+  "defect": false,
+  "inspected": 101,
+  "mission": "job-inv",
+  "object": "item-inv",
+  "readback": "item-inv",
+  "record": "receipt-inv",
+  "review": true,
+  "sequence": 100,
+  "unit": "unconfirmed_adjustments",
+  "value": 0.0
+}

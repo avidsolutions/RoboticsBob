@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+input*.json
+reports/*.json
+reports/*.md
+.bob/learning/
+*.sqlite*
+*.db
+.env*
+
+.learning-studio/
+.venv/
+.ruff_cache/
+build/
+*.log
+*.pem
+*.key

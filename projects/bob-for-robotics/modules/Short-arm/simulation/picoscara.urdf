@@ -1,0 +1,377 @@
+<robot name="PicoSCARA">
+  <link name="world" />
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0.044673913043478" />
+      <mass value="0.23" />
+      <inertia ixx="0.00038187887681159413" iyy="0.00038187887681159413" izz="0.00011845333333333333" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual name="foot">
+      <origin xyz="0 0 0.004" />
+      <geometry>
+        <box size="0.08 0.08 0.008" />
+      </geometry>
+      <material name="foot_color">
+        <color rgba="0.09 0.17 0.24 1" />
+      </material>
+    </visual>
+    <collision name="foot">
+      <origin xyz="0 0 0.004" />
+      <geometry>
+        <box size="0.08 0.08 0.008" />
+      </geometry>
+    </collision>
+    <visual name="post">
+      <origin xyz="0 0 0.0405" />
+      <geometry>
+        <cylinder radius="0.024" length="0.065" />
+      </geometry>
+      <material name="post_color">
+        <color rgba="0.65 0.78 0.85 1" />
+      </material>
+    </visual>
+    <collision name="post">
+      <origin xyz="0 0 0.0405" />
+      <geometry>
+        <cylinder radius="0.024" length="0.065" />
+      </geometry>
+    </collision>
+    <visual name="shoulder_case">
+      <origin xyz="0 0 0.089" />
+      <geometry>
+        <cylinder radius="0.018" length="0.032" />
+      </geometry>
+      <material name="shoulder_case_color">
+        <color rgba="0.09 0.17 0.24 1" />
+      </material>
+    </visual>
+    <collision name="shoulder_case">
+      <origin xyz="0 0 0.089" />
+      <geometry>
+        <cylinder radius="0.018" length="0.032" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="base_fixed" type="fixed">
+    <origin xyz="0 0 0" />
+    <parent link="world" />
+    <child link="base_link" />
+  </joint>
+  <link name="upper">
+    <inertial>
+      <origin xyz="0.088044488711819 0 0.011155378486056" />
+      <mass value="0.1506" />
+      <inertia ixx="3.9180630810092964e-05" iyy="0.00027831973273572373" izz="0.00026959243525896416" ixy="0.0" ixz="-4.5285258964143435e-05" iyz="0.0" />
+    </inertial>
+    <visual name="first">
+      <origin xyz="0.0575 0 0" />
+      <geometry>
+        <box size="0.115 0.04 0.01" />
+      </geometry>
+      <material name="first_color">
+        <color rgba="0.09 0.34 0.61 1" />
+      </material>
+    </visual>
+    <collision name="first">
+      <origin xyz="0.0575 0 0" />
+      <geometry>
+        <box size="0.115 0.04 0.01" />
+      </geometry>
+    </collision>
+    <visual name="first_hub">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+      <material name="first_hub_color">
+        <color rgba="0.09 0.34 0.61 1" />
+      </material>
+    </visual>
+    <collision name="first_hub">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+    </collision>
+    <visual name="first_end">
+      <origin xyz="0.115 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+      <material name="first_end_color">
+        <color rgba="0.09 0.34 0.61 1" />
+      </material>
+    </visual>
+    <collision name="first_end">
+      <origin xyz="0.115 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+    </collision>
+    <visual name="elbow_case">
+      <origin xyz="0.115 0 0.021" />
+      <geometry>
+        <cylinder radius="0.018" length="0.032" />
+      </geometry>
+      <material name="elbow_case_color">
+        <color rgba="0.09 0.17 0.24 1" />
+      </material>
+    </visual>
+    <collision name="elbow_case">
+      <origin xyz="0.115 0 0.021" />
+      <geometry>
+        <cylinder radius="0.018" length="0.032" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="shoulder" type="revolute">
+    <origin xyz="0 0 0.11" />
+    <parent link="base_link" />
+    <child link="upper" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.6" upper="2.6" velocity="1.0" effort="0.3" />
+  </joint>
+  <link name="forearm">
+    <inertial>
+      <origin xyz="0.076857231149567 0 -0.021940667490729" />
+      <mass value="0.1618" />
+      <inertia ixx="9.533229707457767e-05" iyy="0.0002524991991141327" izz="0.00018851356870622167" ixy="0.0" ixz="6.440682941903585e-05" iyz="0.0" />
+    </inertial>
+    <visual name="second">
+      <origin xyz="0.0475 0 0" />
+      <geometry>
+        <box size="0.095 0.04 0.01" />
+      </geometry>
+      <material name="second_color">
+        <color rgba="0.65 0.78 0.85 1" />
+      </material>
+    </visual>
+    <collision name="second">
+      <origin xyz="0.0475 0 0" />
+      <geometry>
+        <box size="0.095 0.04 0.01" />
+      </geometry>
+    </collision>
+    <visual name="second_hub">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+      <material name="second_hub_color">
+        <color rgba="0.65 0.78 0.85 1" />
+      </material>
+    </visual>
+    <collision name="second_hub">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+    </collision>
+    <visual name="second_end">
+      <origin xyz="0.095 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+      <material name="second_end_color">
+        <color rgba="0.65 0.78 0.85 1" />
+      </material>
+    </visual>
+    <collision name="second_end">
+      <origin xyz="0.095 0 0" />
+      <geometry>
+        <cylinder radius="0.02" length="0.01" />
+      </geometry>
+    </collision>
+    <visual name="lift_case">
+      <origin xyz="0.095 0 -0.0355" />
+      <geometry>
+        <cylinder radius="0.018" length="0.061" />
+      </geometry>
+      <material name="lift_case_color">
+        <color rgba="0.09 0.17 0.24 1" />
+      </material>
+    </visual>
+    <collision name="lift_case">
+      <origin xyz="0.095 0 -0.0355" />
+      <geometry>
+        <cylinder radius="0.018" length="0.061" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="elbow" type="revolute">
+    <origin xyz="0.115 0 0.042" />
+    <parent link="upper" />
+    <child link="forearm" />
+    <axis xyz="0 0 1" />
+    <limit lower="0.15" upper="2.75" velocity="1.0" effort="0.3" />
+  </joint>
+  <link name="carriage">
+    <inertial>
+      <origin xyz="0 0 0.039142857142857" />
+      <mass value="0.07" />
+      <inertia ixx="2.5299238095238095e-05" iyy="1.6019238095238096e-05" izz="1.7074666666666668e-05" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual name="rod">
+      <origin xyz="0 0 0.064" />
+      <geometry>
+        <cylinder radius="0.006" length="0.044" />
+      </geometry>
+      <material name="rod_color">
+        <color rgba="0.65 0.78 0.85 1" />
+      </material>
+    </visual>
+    <collision name="rod">
+      <origin xyz="0 0 0.064" />
+      <geometry>
+        <cylinder radius="0.006" length="0.044" />
+      </geometry>
+    </collision>
+    <visual name="palm">
+      <origin xyz="0 0 0.034" />
+      <geometry>
+        <box size="0.028 0.052 0.016" />
+      </geometry>
+      <material name="palm_color">
+        <color rgba="0.09 0.34 0.61 1" />
+      </material>
+    </visual>
+    <collision name="palm">
+      <origin xyz="0 0 0.034" />
+      <geometry>
+        <box size="0.028 0.052 0.016" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lift" type="prismatic">
+    <origin xyz="0.095 0 -0.152" />
+    <parent link="forearm" />
+    <child link="carriage" />
+    <axis xyz="0 0 1" />
+    <limit lower="0.0" upper="0.04" velocity="0.06" effort="8.0" />
+  </joint>
+  <link name="jaw_left_pad">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="1.53e-07" iyy="2.0800000000000004e-07" izz="7.3e-08" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual name="jaw_left_face">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <box size="0.016 0.006 0.024" />
+      </geometry>
+      <material name="jaw_left_face_color">
+        <color rgba="0.99 0.64 0.16 1" />
+      </material>
+    </visual>
+    <collision name="jaw_left_face">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <box size="0.016 0.006 0.024" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="jaw_left" type="prismatic">
+    <origin xyz="0 0.003 0.014" />
+    <parent link="carriage" />
+    <child link="jaw_left_pad" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="0.016" velocity="0.03" effort="2.0" />
+    <mimic joint="gripper" multiplier="0.5" offset="0" />
+  </joint>
+  <link name="jaw_right_pad">
+    <inertial>
+      <origin xyz="0 0 0" />
+      <mass value="0.003" />
+      <inertia ixx="1.53e-07" iyy="2.0800000000000004e-07" izz="7.3e-08" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual name="jaw_right_face">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <box size="0.016 0.006 0.024" />
+      </geometry>
+      <material name="jaw_right_face_color">
+        <color rgba="0.99 0.64 0.16 1" />
+      </material>
+    </visual>
+    <collision name="jaw_right_face">
+      <origin xyz="0 0 0" />
+      <geometry>
+        <box size="0.016 0.006 0.024" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="jaw_right" type="prismatic">
+    <origin xyz="0 -0.003 0.014" />
+    <parent link="carriage" />
+    <child link="jaw_right_pad" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0.0" upper="0.016" velocity="0.03" effort="2.0" />
+    <mimic joint="gripper" multiplier="0.5" offset="0" />
+  </joint>
+  <link name="gap_state" />
+  <joint name="gripper" type="prismatic">
+    <origin xyz="0 0 0" />
+    <parent link="carriage" />
+    <child link="gap_state" />
+    <axis xyz="0 1 0" />
+    <limit lower="0.0" upper="0.032" velocity="0.06" effort="4.0" />
+  </joint>
+  <ros2_control name="PicoSCARAMock" type="system">
+    <hardware>
+      <plugin>mock_components/GenericSystem</plugin>
+    </hardware>
+    <joint name="shoulder">
+      <command_interface name="position">
+        <param name="min">-2.6</param>
+        <param name="max">2.6</param>
+      </command_interface>
+      <state_interface name="position">
+        <param name="initial_value">0</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="elbow">
+      <command_interface name="position">
+        <param name="min">0.15</param>
+        <param name="max">2.75</param>
+      </command_interface>
+      <state_interface name="position">
+        <param name="initial_value">0.5</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="lift">
+      <command_interface name="position">
+        <param name="min">0.0</param>
+        <param name="max">0.04</param>
+      </command_interface>
+      <state_interface name="position">
+        <param name="initial_value">0</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="gripper">
+      <command_interface name="position">
+        <param name="min">0.0</param>
+        <param name="max">0.032</param>
+      </command_interface>
+      <state_interface name="position">
+        <param name="initial_value">0</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="jaw_left">
+      <state_interface name="position">
+        <param name="initial_value">0</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+    <joint name="jaw_right">
+      <state_interface name="position">
+        <param name="initial_value">0</param>
+      </state_interface>
+      <state_interface name="velocity" />
+    </joint>
+  </ros2_control>
+</robot>

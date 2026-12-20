@@ -1,0 +1,11 @@
+{
+  "id": "RoboticsBob",
+  "version": "3.1.0-alpha.1",
+  "entry": "AGENTS.md",
+  "runtime": "Python 3.12 for engineering and enterprise simulation. Python 3.10+ for the native onboarding demo.",
+  "catalog": "integrations/catalog.json",
+  "display_name": "RoboticsBob",
+  "description": "Design digital arms, simulate industrial maintenance, coordinate warehouse robots and verify assembly outcomes.",
+  "capability_registry": "registry/enterprise.json",
+  "license_scope": "NOTICE.md"
+}

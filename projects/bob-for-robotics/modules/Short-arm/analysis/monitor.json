@@ -1,0 +1,29 @@
+{
+  "diagnosis": {
+    "next": "Inspect residuals against the previous revision. Verify real clearances and stiffness separately.",
+    "observed": "task passed",
+    "pairs": [],
+    "phase": "retract",
+    "restart": false,
+    "scope": "simulation",
+    "status": "REVIEW"
+  },
+  "legacy_compare_passes": 548,
+  "max_tracking_error_SI": {
+    "elbow": 0.005386153000000116,
+    "gripper": 0.0028960689999999976,
+    "lift": 0.0005392159999999986,
+    "shoulder": 0.015104952999999997
+  },
+  "phase_history": [
+    "approach",
+    "descend",
+    "grip",
+    "raise",
+    "transfer",
+    "lower",
+    "release",
+    "retract"
+  ],
+  "samples": 548
+}

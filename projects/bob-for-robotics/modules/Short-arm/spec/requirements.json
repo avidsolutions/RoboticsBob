@@ -1,0 +1,51 @@
+{
+  "acceptance": {
+    "maximum_final_error_mm": 3,
+    "peak_cube_lift_min_mm": 24,
+    "physical_acceptance": "requires independent evidence outside this workflow",
+    "policy_max_xy_error_mm": 0.5,
+    "unplanned_contacts": 0
+  },
+  "architecture_comparison": "Planar SCARA vs XYZ gantry",
+  "assumed": [
+    "cube_mm"
+  ],
+  "family": "arm",
+  "hardware_targets": {
+    "compute": "CPU workstation for simulation and host monitoring",
+    "drive": "two geared yaw stages, counterbalanced vertical module and parallel gripper",
+    "monitor": "Uno R3 telemetry only",
+    "motion_controller": "site-selected independent CANopen controller, unqualified",
+    "sensing": "fixed overhead RGB-D and four independent position channels"
+  },
+  "needs": "payload, reach, workpiece",
+  "physical": "BLOCKED",
+  "pick_mm": [
+    140,
+    40
+  ],
+  "place_mm": [
+    100,
+    130
+  ],
+  "risks": {
+    "alignment": "one cube size and aligned yaw, no clutter",
+    "floor_clearance": "verify fitted deflection, joint compliance, mass and tolerance stack",
+    "pinch_or_drop": "protective measures and retained load require site validation",
+    "power": "nominal allocation only, verify transient and stall current separately"
+  },
+  "scope": "SIMULATION_ONLY",
+  "skill": "robotics-design",
+  "spec": {
+    "cube_mm": 20,
+    "link1_mm": 115,
+    "link2_mm": 95,
+    "name": "PicoSCARA",
+    "payload_g": 8
+  },
+  "task": "aligned cube, fixed table and overhead camera",
+  "tradeoffs": [
+    "Two rotary axes reduce rail length but couple XY motion and tool yaw. Gantry gives constant yaw at the cost of rails.",
+    "Use a regulated bench supply for this prototype. No battery or untethered operation qualified."
+  ]
+}

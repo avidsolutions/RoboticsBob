@@ -1,0 +1,405 @@
+{
+  "capabilities": [
+    {
+      "boundary": "No physical construction or actuation",
+      "checks": "rb_tests",
+      "classification": "tested",
+      "implementation": "rb.workflow",
+      "layer": "Build",
+      "name": "Design, fabrication package and mock controls"
+    },
+    {
+      "boundary": "PicoSCARA geometry and bounded scenes",
+      "checks": "rb_tests",
+      "classification": "simulation-only",
+      "implementation": "rb.sim, rb.vision, rb.learning",
+      "layer": "Build",
+      "name": "Dynamics, synthetic perception and learning"
+    },
+    {
+      "boundary": "File replay, no connected controller",
+      "checks": "rb_tests",
+      "classification": "partially implemented",
+      "implementation": "rb.hardware",
+      "layer": "Build",
+      "name": "Signed hardware evidence and sim comparison"
+    },
+    {
+      "boundary": "See tool-specific constraints",
+      "checks": "docs/controls.md",
+      "classification": "guided",
+      "implementation": "integrations/audit.csv",
+      "layer": "Build",
+      "name": "External CAD, ROS, Gazebo, MoveIt and Isaac"
+    },
+    {
+      "boundary": "Two synthetic formats and proposal only",
+      "checks": "test_foundations",
+      "classification": "tested",
+      "implementation": "enterprise.core, enterprise.registry",
+      "layer": "Operate",
+      "name": "Fleet discovery, allocation and constraints"
+    },
+    {
+      "boundary": "Two local patrol identities and conveyor sensor model",
+      "checks": "test_maintenance",
+      "classification": "simulation-only",
+      "implementation": "enterprise.maintenance",
+      "layer": "Operate",
+      "name": "Inspection and recovery"
+    },
+    {
+      "boundary": "30 AMRs on one directed layout",
+      "checks": "test_warehouse",
+      "classification": "simulation-only",
+      "implementation": "enterprise.warehouse",
+      "layer": "Operate",
+      "name": "Multi-robot warehouse and WMS"
+    },
+    {
+      "boundary": "Synthetic demonstrations and assisted reset",
+      "checks": "test_assembly",
+      "classification": "simulation-only",
+      "implementation": "enterprise.assembly",
+      "layer": "Operate",
+      "name": "Learning, operator teaching and rollback"
+    },
+    {
+      "boundary": "Offline REST double. No site sender or live status change",
+      "checks": "test_maintenance",
+      "classification": "partially implemented",
+      "implementation": "enterprise.maximo",
+      "layer": "Business",
+      "name": "Maximo work request and readback"
+    },
+    {
+      "boundary": "OpenAPI and local API tested. Tenant unavailable",
+      "checks": "test_suite",
+      "classification": "partially implemented",
+      "implementation": "enterprise.review_api",
+      "layer": "Business",
+      "name": "Read-only Orchestrate tool candidate"
+    },
+    {
+      "boundary": "Local fixtures and cost preview only",
+      "checks": "test_suite",
+      "classification": "tested",
+      "implementation": "enterprise.reconcile",
+      "layer": "Business",
+      "name": "Asset, inventory, MES, WMS and ERP readbacks"
+    },
+    {
+      "boundary": "Illustrative inputs and externally supplied trust",
+      "checks": "test_foundations",
+      "classification": "tested",
+      "implementation": "enterprise.core",
+      "layer": "Business",
+      "name": "Economics, KPIs and human review"
+    },
+    {
+      "boundary": "225 fixtures. 22 workflows have contract coverage only",
+      "checks": "test_foundations",
+      "classification": "tested",
+      "implementation": "enterprise.registry",
+      "layer": "Business",
+      "name": "Outcome contracts and reassignment"
+    },
+    {
+      "boundary": "Local SQLite and CloudEvents. No broker",
+      "checks": "test_suite",
+      "classification": "tested",
+      "implementation": "enterprise.ledger, enterprise.suite",
+      "layer": "Shared",
+      "name": "Evidence, event recovery and audit"
+    },
+    {
+      "boundary": "Local commands, skills and protocol tests. No authenticated inference",
+      "checks": "tests",
+      "classification": "partially implemented",
+      "implementation": "manifest/package.json",
+      "layer": "Shared",
+      "name": "Bob assistant"
+    },
+    {
+      "boundary": "Static render only",
+      "checks": "test_openshift",
+      "classification": "partially implemented",
+      "implementation": "deploy/openshift",
+      "layer": "Shared",
+      "name": "OpenShift isolation"
+    },
+    {
+      "boundary": "Require independent site evidence",
+      "checks": "docs/safety.md",
+      "classification": "missing",
+      "implementation": "docs/environment-review.md",
+      "layer": "Shared",
+      "name": "Live site authorization and physical acceptance"
+    }
+  ],
+  "catalog": "enterprise/opportunities.json",
+  "license": "MIT for project-owner code. See NOTICE.md.",
+  "phases": [
+    {
+      "acceptance": "Original suites pass and engineering artifacts verify",
+      "evidence_relative_to_bundle_evidence": "baseline/tests.json",
+      "implementation": "3.0.0-alpha.1",
+      "number": 1,
+      "phase": "Audit"
+    },
+    {
+      "acceptance": "Input, roles, budget, tamper and restart tests pass",
+      "evidence_relative_to_bundle_evidence": "enterprise/tests.json",
+      "implementation": "enterprise/core.py",
+      "number": 2,
+      "phase": "Shared runtime"
+    },
+    {
+      "acceptance": "100 expected states with zero duplicate orders and false closures",
+      "evidence_relative_to_bundle_evidence": "../demonstrations/maintenance/benchmark.json",
+      "implementation": "enterprise/maintenance.py",
+      "number": 3,
+      "phase": "Maintenance"
+    },
+    {
+      "acceptance": "20 paired shifts. Guardrails met. Report misses and adverse outcomes",
+      "evidence_relative_to_bundle_evidence": "../demonstrations/benchmark/summary.json",
+      "implementation": "enterprise/warehouse.py",
+      "number": 4,
+      "phase": "Warehouse"
+    },
+    {
+      "acceptance": "Retention, transfer, refusal, recovery and rollback pass",
+      "evidence_relative_to_bundle_evidence": "../demonstrations/assembly/summary.json",
+      "implementation": "enterprise/assembly.py",
+      "number": 5,
+      "phase": "Learning"
+    },
+    {
+      "acceptance": "25 nominal and 200 negative fixtures match expected decisions",
+      "evidence_relative_to_bundle_evidence": "../demonstrations/contracts.json",
+      "implementation": "enterprise/opportunities.json",
+      "number": 6,
+      "phase": "Coverage"
+    },
+    {
+      "acceptance": "No skipped or failed tests. Separate recorded simulation holds",
+      "evidence_relative_to_bundle_evidence": "enterprise/tests.json",
+      "implementation": "tools/check.py",
+      "number": 7,
+      "phase": "Integration"
+    },
+    {
+      "acceptance": "Identical source archive rebuilds and matching repeated workflow evidence",
+      "evidence_relative_to_bundle_evidence": "enterprise/reproduction.json",
+      "implementation": "tools/archive.py",
+      "number": 8,
+      "phase": "Release"
+    }
+  ],
+  "physical_authorized": false,
+  "production": "HOLD",
+  "use_cases": {
+    "bin": {
+      "number": 11,
+      "rank": 13,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "cnc": {
+      "number": 10,
+      "rank": 11,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "drone": {
+      "number": 24,
+      "rank": 20,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "aviation",
+      "scope": "outcome contract only",
+      "system": "ERP"
+    },
+    "fleet": {
+      "number": 1,
+      "rank": 1,
+      "reference": "enterprise.warehouse.run",
+      "review_route": "trucks",
+      "scope": "flagship simulation",
+      "system": "WMS"
+    },
+    "grid": {
+      "number": 19,
+      "rank": 10,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "grid",
+      "scope": "outcome contract only",
+      "system": "EAM"
+    },
+    "haul": {
+      "number": 20,
+      "rank": 12,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "mine",
+      "scope": "outcome contract only",
+      "system": "ERP"
+    },
+    "hospital": {
+      "number": 25,
+      "rank": 23,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "health",
+      "scope": "outcome contract only",
+      "system": "INVENTORY"
+    },
+    "inspect": {
+      "number": 17,
+      "rank": 2,
+      "reference": "enterprise.maintenance.run",
+      "review_route": "industrial",
+      "scope": "flagship simulation",
+      "system": "EAM"
+    },
+    "inv": {
+      "number": 2,
+      "rank": 4,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "trucks",
+      "scope": "outcome contract only",
+      "system": "INVENTORY"
+    },
+    "kit": {
+      "number": 14,
+      "rank": 22,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "pallet": {
+      "number": 4,
+      "rank": 6,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    },
+    "parcel": {
+      "number": 6,
+      "rank": 14,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    },
+    "pick": {
+      "number": 3,
+      "rank": 5,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    },
+    "plug": {
+      "number": 15,
+      "rank": 24,
+      "reference": "enterprise.assembly.run",
+      "review_route": "cell",
+      "scope": "flagship simulation",
+      "system": "MES"
+    },
+    "quality": {
+      "number": 9,
+      "rank": 3,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "robot": {
+      "number": 18,
+      "rank": 7,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "industrial",
+      "scope": "outcome contract only",
+      "system": "EAM"
+    },
+    "sim": {
+      "number": 13,
+      "rank": 18,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "cell",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "solar": {
+      "number": 21,
+      "rank": 21,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "construction",
+      "scope": "outcome contract only",
+      "system": "EAM"
+    },
+    "sort": {
+      "number": 23,
+      "rank": 19,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "industrial",
+      "scope": "outcome contract only",
+      "system": "ERP"
+    },
+    "spray": {
+      "number": 22,
+      "rank": 9,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "agriculture",
+      "scope": "outcome contract only",
+      "system": "ERP"
+    },
+    "store": {
+      "number": 7,
+      "rank": 16,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "trucks",
+      "scope": "outcome contract only",
+      "system": "INVENTORY"
+    },
+    "tote": {
+      "number": 16,
+      "rank": 25,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "mobile",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    },
+    "unload": {
+      "number": 5,
+      "rank": 8,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "trucks",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    },
+    "weld": {
+      "number": 12,
+      "rank": 15,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "welding",
+      "scope": "outcome contract only",
+      "system": "MES"
+    },
+    "yard": {
+      "number": 8,
+      "rank": 17,
+      "reference": "enterprise.registry.verify_evidence",
+      "review_route": "trucks",
+      "scope": "outcome contract only",
+      "system": "WMS"
+    }
+  },
+  "version": "3.1.0-alpha.1"
+}

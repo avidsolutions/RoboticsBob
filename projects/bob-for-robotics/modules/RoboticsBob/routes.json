@@ -1,0 +1,82 @@
+[
+  {
+    "id": "match",
+    "actor": "ROS 2 integration engineer",
+    "goal": "Diagnose why a simulated lidar topic has a silent subscriber",
+    "inputs": "One publisher and one subscriber with resolved topic, type, reliability and durability from the same simulation",
+    "steps": [
+      "Confirm a single topic pair, ROS distribution, namespace and simulation session. Use resolved remappings.",
+      "Compare the offered and requested profiles in that order. Record the verdict for each policy and both names and types.",
+      "Explain whether historical samples are eligible under these policies. Ask the owner to verify other QoS settings and actual message delivery."
+    ],
+    "output": "An endpoint comparison with policy verdicts and historical sample eligibility",
+    "stop": "Hold on unresolved profiles or any name, type or policy mismatch. Never change endpoint settings.",
+    "recovery": "Recover the effective policies and remapped names from the original simulator. Recheck the same pair.",
+    "example": "My simulated scan subscriber is silent. Does this publisher meet its QoS requests?",
+    "check": "The reliable publisher meets the best-effort subscriber request. The supplied LaserScan endpoints match on /sim/scan."
+  },
+  {
+    "id": "inspect",
+    "actor": "Perception engineer",
+    "goal": "Measure usable lidar returns before interpreting a recorded scan",
+    "inputs": "One LaserScan JSON export, expected frame and project-defined minimum usable fraction",
+    "steps": [
+      "Recover the agreed threshold and frame from the experiment plan. Preserve units, beam positions and missing values.",
+      "Compare ray count with angular coverage. Report missing, outside-bound and usable rays separately.",
+      "Retain the first-ray timestamp with its frame. Use these for trace only if both exports share a clock and recording."
+    ],
+    "output": "A scan quality report with counts, range extrema in meters, frame and first-ray timestamp",
+    "stop": "Hold for a frame or array mismatch, empty scan or insufficient usable fraction. Never infer a clear path from absent returns.",
+    "recovery": "Check the sensor export against its range limits and inclusive angle convention. Recheck with an independently captured sample.",
+    "example": "How many beams in this simulated scan survive the sensor limits and our 75 percent threshold?",
+    "check": "Three of four rays are usable, exactly the 0.75 threshold. One is missing."
+  },
+  {
+    "id": "trace",
+    "actor": "Navigation developer",
+    "goal": "Find a missing frame link or timing gap at the instant of a sensor reading",
+    "inputs": "Sensor and ancestor frame IDs, first-ray stamp and two TFMessage exports for dynamic and static transforms",
+    "steps": [
+      "Confirm both TF streams and the sensor use one clock epoch. Keep namespaces intact and preserve arrival order per edge.",
+      "Trace child to parent until the ancestor. Compare the request with each dynamic edge's earliest and latest observed stamp.",
+      "Identify the first unresolved edge and separate timing gaps from topology errors. Send the bounded result to a reviewer for a simulator lookup."
+    ],
+    "output": "A sensor-to-ancestor path, dynamic time windows in nanoseconds and specific blocking issues",
+    "stop": "Hold on a broken chain, cycle, conflicting definitions, non-increasing history or out-of-window timestamp. No physical actuation.",
+    "recovery": "Obtain one clock epoch with distinct static and dynamic sources. Repeat at the original sensor stamp.",
+    "example": "Nav2 dropped this simulated laser scan. Can we trace it to map at its first-ray timestamp?",
+    "check": "The path goes from laser to base_link to odom to map. The requested 10-second stamp is inside both dynamic windows."
+  },
+  {
+    "id": "reconcile",
+    "actor": "Simulation lead",
+    "goal": "Check whether a lidar handoff describes one capture",
+    "inputs": "Raw match, inspect and trace inputs, a capture alias for each export and the recorded scan topic",
+    "steps": [
+      "Recover recording metadata and the original clock epoch for each export. Keep its capture alias independent of the others.",
+      "Rerun match, inspect and trace. Review every held subreport before combining the evidence.",
+      "Compare the recording aliases, resolved topic, LaserScan type, sensor frame and first-ray stamp. Give the reviewer any discrepancies with the original exports."
+    ],
+    "output": "A combined capture report with three component decisions and discrepancies across exports",
+    "stop": "Hold on a failed subcheck or conflicting capture, topic, type, frame or time. Never relabel independent recordings to force agreement.",
+    "recovery": "Recover all three inputs from the same session. Preserve the earlier report and rerun with the corrected evidence.",
+    "example": "Our lidar checks passed separately. Can the team reproduce them from the same simulation run?",
+    "check": "All three exports identify run_27. The three subreports return REVIEW with no cross-capture discrepancy."
+  },
+  {
+    "id": "compare",
+    "actor": "Robotics lab instructor",
+    "goal": "Check a recorded arm posture against a pinned model",
+    "inputs": "RoboticsBob model metadata with movable joint limits and one simulated JointState export including positions",
+    "steps": [
+      "Confirm the exported model and simulation describe the same arm revision. Preserve the original names, timestamps and units.",
+      "Match joints by name and inspect inclusive position bounds in radians for revolute joints and meters for prismatic joints.",
+      "Flag unknown joints and report each comparison. Separate the sample check from trajectory, collision and hardware review."
+    ],
+    "output": "A per-joint table with units, captured positions, declared bounds and exceptions",
+    "stop": "Hold on absent, unsupported, ambiguous or out-of-range joints. Do not propose movement or change model limits.",
+    "recovery": "Verify the pinned model, export namespace and units. Obtain a complete simulated sample and rerun the comparison.",
+    "example": "Does this simulated gripper posture fit the joint limits of our tabletop arm model?",
+    "check": "Both named joints match despite reversed ordering. The elbow is exactly at its lower bound and the slide is inside its range."
+  }
+]

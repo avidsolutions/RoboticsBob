@@ -1,0 +1,66 @@
+{
+  "ancestor": "map",
+  "sensor": "laser",
+  "stamp": {
+    "sec": 10,
+    "nanosec": 0
+  },
+  "tf": {
+    "transforms": [
+      {
+        "header": {
+          "frame_id": "map",
+          "stamp": {
+            "sec": 9,
+            "nanosec": 0
+          }
+        },
+        "child_frame_id": "odom"
+      },
+      {
+        "header": {
+          "frame_id": "odom",
+          "stamp": {
+            "sec": 9,
+            "nanosec": 0
+          }
+        },
+        "child_frame_id": "base_link"
+      },
+      {
+        "header": {
+          "frame_id": "map",
+          "stamp": {
+            "sec": 11,
+            "nanosec": 0
+          }
+        },
+        "child_frame_id": "odom"
+      },
+      {
+        "header": {
+          "frame_id": "odom",
+          "stamp": {
+            "sec": 11,
+            "nanosec": 0
+          }
+        },
+        "child_frame_id": "base_link"
+      }
+    ]
+  },
+  "tf_static": {
+    "transforms": [
+      {
+        "header": {
+          "frame_id": "base_link",
+          "stamp": {
+            "sec": 0,
+            "nanosec": 0
+          }
+        },
+        "child_frame_id": "laser"
+      }
+    ]
+  }
+}

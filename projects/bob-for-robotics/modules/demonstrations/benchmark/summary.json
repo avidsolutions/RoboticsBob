@@ -1,0 +1,220 @@
+{
+  "guardrails_accepted": true,
+  "mean_per_shift": {
+    "completed": {
+      "adaptive": 999.75,
+      "baseline": 999.5,
+      "delta": 0.25,
+      "equal": 13,
+      "higher": 6,
+      "lower": 1,
+      "max_delta": 1,
+      "min_delta": -1
+    },
+    "cost_per_completed_usd": {
+      "adaptive": 0.998332,
+      "baseline": 1.712665,
+      "delta": -0.714333,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -0.54765,
+      "min_delta": -0.969498
+    },
+    "cost_per_verified_usd": {
+      "adaptive": 0.999331,
+      "baseline": 1.714884,
+      "delta": -0.715553,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -0.548198,
+      "min_delta": -0.97047
+    },
+    "cost_usd": {
+      "adaptive": 998.072,
+      "baseline": 1711.8035,
+      "delta": -713.7315,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -547.65,
+      "min_delta": -967.54
+    },
+    "damages": {
+      "adaptive": 1,
+      "baseline": 1,
+      "delta": 0,
+      "equal": 20,
+      "higher": 0,
+      "lower": 0,
+      "max_delta": 0,
+      "min_delta": 0
+    },
+    "energy_kwh": {
+      "adaptive": 55.134881,
+      "baseline": 55.798788,
+      "delta": -0.663907,
+      "equal": 0,
+      "higher": 2,
+      "lower": 18,
+      "max_delta": 0.26019,
+      "min_delta": -1.48448
+    },
+    "human_labor_s": {
+      "adaptive": 450,
+      "baseline": 450,
+      "delta": 0,
+      "equal": 20,
+      "higher": 0,
+      "lower": 0,
+      "max_delta": 0,
+      "min_delta": 0
+    },
+    "late_per_1000": {
+      "adaptive": 24.8,
+      "baseline": 118.85,
+      "delta": -94.05,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -70,
+      "min_delta": -127
+    },
+    "mean_recovery_s": {
+      "adaptive": 1221.25,
+      "baseline": 1210,
+      "delta": 11.25,
+      "equal": 17,
+      "higher": 3,
+      "lower": 0,
+      "max_delta": 75.0,
+      "min_delta": 0
+    },
+    "missed_per_1000": {
+      "adaptive": 26.05,
+      "baseline": 120.65,
+      "delta": -94.6,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -72,
+      "min_delta": -128
+    },
+    "operating_cost_usd": {
+      "adaptive": 793.322,
+      "baseline": 793.4285,
+      "delta": -0.1065,
+      "equal": 0,
+      "higher": 2,
+      "lower": 18,
+      "max_delta": 0.04,
+      "min_delta": -0.24
+    },
+    "p95_wait_s": {
+      "adaptive": 1921,
+      "baseline": 2302.5,
+      "delta": -381.5,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -30,
+      "min_delta": -810
+    },
+    "stock_variance_units": {
+      "adaptive": 0,
+      "baseline": 0,
+      "delta": 0,
+      "equal": 20,
+      "higher": 0,
+      "lower": 0,
+      "max_delta": 0,
+      "min_delta": 0
+    },
+    "throughput_per_hour": {
+      "adaptive": 124.84375,
+      "baseline": 124.775,
+      "delta": 0.06875,
+      "equal": 11,
+      "higher": 9,
+      "lower": 0,
+      "max_delta": 0.25,
+      "min_delta": 0.0
+    },
+    "unresolved_stock": {
+      "adaptive": 0,
+      "baseline": 0,
+      "delta": 0,
+      "equal": 20,
+      "higher": 0,
+      "lower": 0,
+      "max_delta": 0,
+      "min_delta": 0
+    },
+    "urgent_verified_by_cutoff": {
+      "adaptive": 78.65,
+      "baseline": 1.85,
+      "delta": 76.8,
+      "equal": 0,
+      "higher": 20,
+      "lower": 0,
+      "max_delta": 82,
+      "min_delta": 71
+    },
+    "utilization_pct": {
+      "adaptive": 67.18995,
+      "baseline": 78.5093,
+      "delta": -11.31935,
+      "equal": 0,
+      "higher": 0,
+      "lower": 20,
+      "max_delta": -8.792,
+      "min_delta": -14.991
+    },
+    "verified": {
+      "adaptive": 998.75,
+      "baseline": 998.2,
+      "delta": 0.55,
+      "equal": 11,
+      "higher": 9,
+      "lower": 0,
+      "max_delta": 2,
+      "min_delta": 0
+    }
+  },
+  "orders_per_pair": 1000,
+  "pairs": 20,
+  "physical_authorized": false,
+  "rates": {
+    "electricity_usd_per_kwh": 0.16,
+    "fleet_usd_per_hour": 3.25,
+    "late_usd": 7.5,
+    "operator_usd_per_hour": 36,
+    "unverified_usd": 15,
+    "verified_value_usd": 20
+  },
+  "rejected_seeds": [],
+  "scope": "Paired synthetic shifts. Positive deltas mean higher under adaptive dispatch.",
+  "seed_list": [
+    1042,
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061
+  ]
+}

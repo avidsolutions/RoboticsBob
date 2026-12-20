@@ -1,0 +1,5 @@
+# Scope of the MIT license
+
+The project owner applies LICENSE to the RoboticsBob code they own in this release, including the enterprise modules and their supporting instructions. The generic copyright line identifies the owner without assuming a legal name. Retain existing attribution. Resolve uncertain provenance before redistribution. The older mock ROS manifest retains its NOASSERTION metadata so its verified engineering revision and existing design records stay reproducible.
+
+This grant covers only rights held by that owner. It does not relicense third-party code or data, employer-owned contributions, user inputs, research publications, models, product documentation, brand names or services. Package dependencies have their own terms. The dependency lists do not distribute those packages. The opportunity ratings and links derive from the supplied enterprise opportunity scorecard. Treat them as research inputs and review rights to that material separately before publishing. No vendor affiliation, endorsement or deployment authorization is implied.

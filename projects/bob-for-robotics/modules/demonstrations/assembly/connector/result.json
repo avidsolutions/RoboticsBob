@@ -1,0 +1,18 @@
+{
+  "axis_error_mm": 0.03526261558982793,
+  "depth_mm": 5.303329152545691,
+  "duration_s": 10.78,
+  "engine": "3.6.0",
+  "last_phase": "retract",
+  "lateral_margin_mm": 0.6687862157895434,
+  "peak_lift_mm": 31.92984545890197,
+  "reason": null,
+  "release_settled": true,
+  "rim_contact": false,
+  "scope": "MuJoCo free carrier and mechanical socket only",
+  "steps": 10780,
+  "success": true,
+  "tip_floor_min_mm": -0.0033291525456911886,
+  "transport_ticks": 4640,
+  "unexpected_pairs": []
+}

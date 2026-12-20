@@ -1,0 +1,82 @@
+{
+  "faults": {
+    "encoder": {
+      "actual": "encoder timeout",
+      "diagnosis": {
+        "next": "Recover timestamped feedback and verify the clock before a new trial.",
+        "observed": "encoder timeout",
+        "pairs": [],
+        "phase": "approach",
+        "restart": false,
+        "scope": "simulation",
+        "status": "HOLD"
+      },
+      "expected": "encoder timeout",
+      "test": "PASS"
+    },
+    "jam": {
+      "actual": "no bilateral grip",
+      "diagnosis": {
+        "next": "Inspect aperture, alignment and both finger contacts before repeating.",
+        "observed": "no bilateral grip",
+        "pairs": [],
+        "phase": "grip",
+        "restart": false,
+        "scope": "simulation",
+        "status": "HOLD"
+      },
+      "expected": "no bilateral grip",
+      "test": "PASS"
+    },
+    "obstacle": {
+      "actual": "unexpected contact",
+      "diagnosis": {
+        "next": "Review the reported body pair, clearance and obstacle pose before replanning.",
+        "observed": "unexpected contact",
+        "pairs": [
+          "barrier/cube"
+        ],
+        "phase": "transfer",
+        "restart": false,
+        "scope": "simulation",
+        "status": "HOLD"
+      },
+      "expected": "unexpected contact",
+      "test": "PASS"
+    },
+    "stop": {
+      "actual": "operator stop",
+      "diagnosis": {
+        "next": "Preserve the stop record. No automatic restart.",
+        "observed": "operator stop",
+        "pairs": [],
+        "phase": "approach",
+        "restart": false,
+        "scope": "simulation",
+        "status": "HOLD"
+      },
+      "expected": "operator stop",
+      "test": "PASS"
+    }
+  },
+  "goal_errors_mm": [
+    0.014531542607296647,
+    0.02286334578602031
+  ],
+  "physical": "BLOCKED",
+  "prior": {
+    "held_out": 128,
+    "limit_mm": 0.5,
+    "max_mm": 0.005205437278998265,
+    "mean_mm": 0.0008397069658649148,
+    "pass": true
+  },
+  "score": {
+    "held_out": 128,
+    "limit_mm": 0.5,
+    "max_mm": 0.009646326228456131,
+    "mean_mm": 0.0011419848401722857,
+    "pass": true
+  },
+  "status": "SIMULATION_ONLY"
+}

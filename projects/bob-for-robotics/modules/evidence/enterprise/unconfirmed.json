@@ -1,0 +1,12 @@
+{
+  "case": "inv",
+  "status": "HOLD",
+  "record": "receipt-inv",
+  "issues": [
+    "missing acknowledgment"
+  ],
+  "route": "INVENTORY",
+  "next": "Hold the adjustment and require an independent count",
+  "evidence_sha256": "fc72e003c20a2a31940585b58c5b5ecb3732948b7c146801d471d00850248069",
+  "physical_authorized": false
+}
