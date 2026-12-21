@@ -42,6 +42,7 @@ canvas{display:block;width:100%;aspect-ratio:1.76;margin:10px auto;border-radius
 #incidents time{font:12px ui-monospace,monospace;color:var(--soft)}
 #focus{margin-top:14px;padding:12px 14px;border-left:3px solid var(--teal);background:#142d40;font-size:14px}
 #robot{padding:5px 8px}#readout{color:var(--blue);font-size:13px}
+#fleet{margin-top:12px;font-size:14px}#fleet summary{cursor:pointer}#fleet summary:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin-top:12px}th,td{padding:9px 8px;border-top:1px solid var(--line);text-align:right}
 th{color:var(--soft);font-weight:500}td:first-child,th:first-child{text-align:left}td:last-child{color:var(--teal)}
 #compare{margin-top:15px}footer{padding:16px 0}
@@ -52,7 +53,7 @@ th{color:var(--soft);font-weight:500}td:first-child,th:first-child{text-align:le
 <header><div><div class="eyebrow">RoboticsBob &nbsp; / &nbsp; Simulated operations</div>
 <h1>Warehouse replay</h1>
 <p class="muted" id="subtitle"></p></div>
-<div class="chooser" aria-label="Dispatch policy"><button id="baseline" aria-pressed="false">Fixed nearest</button><button id="adaptive" aria-pressed="true">Congestion-aware</button></div>
+<div class="chooser" role="group" aria-label="Dispatch policy"><button id="baseline" aria-pressed="false">Fixed nearest</button><button id="adaptive" aria-pressed="true">Congestion-aware</button></div>
 </header>
 <section class="stats" aria-label="Current shift totals">
 <div><small>WMS verified</small><strong id="confirmed"></strong></div>
@@ -63,12 +64,13 @@ th{color:var(--soft);font-weight:500}td:first-child,th:first-child{text-align:le
 <div class="grid">
 <section class="card">
 <div class="row"><h2>Facility traffic</h2><div class="foot"><select id="robot" aria-label="Follow a robot"></select><span id="readout"></span></div></div>
-<canvas width="1408" height="800" id="floor" role="img" aria-label="Five warehouse zones with one-way aisles, storage, chargers, pack stations and mobile robots"></canvas>
+<canvas width="1408" height="800" id="floor" role="img" aria-label="Five warehouse zones with one-way aisles, storage, chargers, pack stations and mobile robots. Every robot's state is listed as text below the map."></canvas>
 <div class="legend"><span style="--c:#7794ad">Parking</span><span style="--c:#85c3ff">Picking</span><span style="--c:#64edcd">Loaded</span><span style="--c:#f9c85e">Charging trip</span><span style="--c:#ff858c">Link down</span></div>
-<div class="controls"><button id="play">Play</button><output id="time"></output><input id="seek" aria-label="Shift time" type="range" min="0" step="1">
+<details id="fleet"><summary>Robot states as text</summary><table><thead><tr><th scope="col">Robot</th><th scope="col">State</th><th scope="col">Battery</th></tr></thead><tbody id="robots"></tbody></table></details>
+<div class="controls"><button id="play">Play</button><output id="time" for="seek" aria-label="Shift clock"></output><input id="seek" aria-label="Shift time" type="range" min="0" step="1">
 <select id="speed" aria-label="Playback speed"><option value="6">60×</option><option value="18" selected>180×</option><option value="60">600×</option><option value="120">1,200×</option></select></div>
 </section>
-<aside class="card"><h2>Disruptions</h2><p class="muted">Jump to the first affected interval.</p>
+<aside class="card" aria-labelledby="disruptions"><h2 id="disruptions">Disruptions</h2><p class="muted">Jump to the first affected interval.</p>
 <div id="incidents"></div>
 <div id="focus" aria-live="polite"></div></aside>
 </div>
@@ -122,7 +124,7 @@ function paint(){
  const run=data[policy],v=run.frames;
  const [physical,verified,ready]=run.totals[tick];
  $('delivered').textContent=physical;$('confirmed').textContent=verified;$('ready').textContent=ready;
- $('seek').value=tick;$('time').textContent=clock(tick+1);
+ $('seek').value=tick;$('time').textContent=clock(tick+1);$('seek').setAttribute('aria-valuetext',clock(tick+1));
  let selected=-1;const active=new Set();
  data.incidents.forEach(([a,b,key],i)=>{if(a<=tick)selected=i;if(a<=tick&&tick<b)active.add(key)});
  Array.from($('incidents').children).forEach((e,i)=>e.classList.toggle('selected',i===selected));
@@ -157,8 +159,18 @@ function paint(){
    context.fill();text(i+1,x,y,'#051c2b',18)
  }
  $('busy').textContent=busy+' / '+count;
+ if(!running)roster();
 }
-function pause(){running=false;$('play').textContent='Play'}
+function roster(){
+ if(!$('fleet').open)return;
+ const v=data[policy].frames;
+ for(let i=0;i<count;i++){
+   const index=(tick*count+i)*4,row=$('robots').rows[i]||$('robots').insertRow();
+   while(row.cells.length<3)row.insertCell();
+   [$('robot').options[i].text,states[v[index+2]],v[index+3]+'%'].forEach((c,j)=>{if(row.cells[j].textContent!==c)row.cells[j].textContent=c});
+ }
+}
+function pause(){running=false;$('play').textContent='Play';roster()}
 function step(t){
  if(!running)return;
  elapsed+=Math.min(t-previous,200)*Number($('speed').value)/1000;previous=t;
@@ -167,7 +179,7 @@ function step(t){
  if(tick>=last)pause();else requestAnimationFrame(step)
 }
 $('play').onclick=()=>{if(running){pause();return}if(tick===last)tick=0;previous=performance.now();running=true;$('play').textContent='Pause';requestAnimationFrame(step)};
-$('seek').max=last;$('seek').oninput=()=>{pause();tick=Number($('seek').value);paint()};
+$('fleet').ontoggle=roster;$('seek').max=last;$('seek').oninput=()=>{pause();tick=Number($('seek').value);paint()};
 for(const [key,name,digits] of [
  ['verified','WMS verified',0],['late_per_1000','Verified after cutoff',0],['missed_per_1000','Late or unverified',0],
  ['p95_wait_s','95th percentile dispatch wait (s)',0],['throughput_per_hour','Verified orders per hour',2],

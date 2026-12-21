@@ -66,23 +66,23 @@ PAGE = """<!DOCTYPE html>
 main{max-width:1120px;padding:4vh 24px;margin:auto}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-.045em;line-height:1.2;margin:8px 0}
 p{color:#41596a;margin:4px 0 18px}.eyebrow{color:#11645e;font-weight:700;font-size:12px;letter-spacing:.15em}
 #panels{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-section,nav{background:white;border-radius:14px;overflow:hidden}
-header,nav,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px}
+section{background:white;border-radius:14px;overflow:hidden}
+header,.controls,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px}
 h2{font-size:17px;margin:0}header b{font-size:13px;background:#e0e9ec;color:#2a4557;padding:4px 10px;border-radius:8px}
 header b.good{background:#d6f6ec;color:#075647}header b.bad{background:#ffe5d7;color:#9e3011}
 svg{display:block;width:100%;background:#112c40}svg text{fill:#b8ccdb;font:12px system-ui,sans-serif}
 footer{justify-content:space-around}small{display:block;color:#456277;font-size:13px}strong{font-size:20px}
-nav{margin:16px 0;flex-wrap:wrap}button{border:0;padding:9px 14px;border-radius:6px;color:white;background:#0c6159;cursor:pointer;font:inherit}
+.controls{margin:16px 0;flex-wrap:wrap}button{border:0;padding:9px 14px;border-radius:6px;color:white;background:#0c6159;cursor:pointer;font:inherit}
 button#jump{color:#164353;background:#dfebef}input{min-width:90px;flex:1;accent-color:#0c6159}
-output{width:70px}button:focus-visible,input:focus-visible{outline:3px solid #e47944}
-@media(max-width:760px){#panels{grid-template-columns:1fr}main{padding:14px}nav{position:sticky;bottom:8px;box-shadow:0 4px 16px #001b3522}input{order:4;flex-basis:100%}h2{font-size:15px}}
+output{width:70px}button:focus-visible,input:focus-visible{outline:3px solid #c0521b;outline-offset:2px}
+@media(max-width:760px){#panels{grid-template-columns:1fr}main{padding:14px}.controls{position:sticky;bottom:8px;box-shadow:0 4px 16px #001b3522}input{order:4;flex-basis:100%}h2{font-size:15px}}
 </style></head><body><main>
 <div class="eyebrow">ROBOTICSBOB · MUJOCO REPLAY</div>
 <h1>One socket, two approaches</h1>
 <p>The fixture moved 2 mm along each table axis. Compare the fixed target with a target estimated from a camera marker after calibration.</p>
 <div id="panels"></div>
-<nav><button id="play">Replay</button><button id="jump">First contact</button>
-<input type="range" step="1" aria-label="Simulation time in milliseconds" id="slider"><output id="time"></output></nav>
+<section class="controls" aria-label="Replay controls"><button id="play">Replay</button><button id="jump">First contact</button>
+<input type="range" step="1" aria-label="Simulation time in milliseconds" id="slider"><output id="time" for="slider" aria-label="Simulation time"></output></section>
 <small>The pin is projected from eight measured corners. Gray walls show the socket. Each run freezes at its last sample. Negative depth means the tip is above the rim. The section omits the carrier and gripper.</small>
 </main><script>
 "use strict";
@@ -112,6 +112,7 @@ let playing=false,base=0,start=0,request;
 function display(ms){
  slider.value=ms;
  get("time").textContent=(ms/1000).toFixed(3)+" s";
+ slider.setAttribute("aria-valuetext",(ms/1000).toFixed(3)+" seconds");
  runs.forEach(({frames,passed,contact},i)=>{
   const [stamp,phase,xy,xz,error,depth]=frames.findLast(f=>f[0]<=ms)||frames[0];
   const stop=stamp===frames.at(-1)[0],tag=get("tag"+i);

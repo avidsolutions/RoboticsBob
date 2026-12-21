@@ -22,7 +22,7 @@ button:hover,select:hover{background:#edf5fa}#play{background:#0b5c9a;color:#fff
 input{accent-color:#146eab;width:100%;min-width:50px;cursor:pointer}#time{white-space:nowrap;font-size:14px}
 #phases{display:flex;gap:5px;margin-top:14px;flex-wrap:wrap}#phases button{font-size:13px;text-transform:capitalize;padding:6px;flex:1;border:0;background:#ebf0f4}
 #phases button:hover{background:#d4e7ef}#phases [aria-current=true]{background:#caece3;color:#0c5546;font-weight:700}
-footer{margin-top:15px;font-size:13px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e6793d;outline-offset:2px}
+footer{margin-top:15px;font-size:13px}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c0521b;outline-offset:2px}
 @media(max-width:820px){main{padding:16px}.board{grid-template-columns:1fr}.scene,.detail{padding:16px}#view{height:310px}.buttons{gap:8px;flex-wrap:wrap}input{order:5}.playback{padding:13px}.detail{gap:12px}#chart{max-height:152px}#phases button{min-width:21%}}
 </style></head><body>
 <main>
@@ -56,7 +56,7 @@ footer{margin-top:15px;font-size:13px}button:focus-visible,input:focus-visible,s
 <svg id="chart" viewBox="0 0 390 115" role="img" aria-label="Lift above the rest height over elapsed simulation time">
 <g font-size="11" fill="#48667a"><text x="0" y="13">40</text><text x="0" y="65">15</text><text x="8" y="96">0</text><text x="24" y="113">0 s</text><text x="388" y="113" text-anchor="end" id="end"/></g>
 <path d="M24 10H386M24 62H386M24 93H386" stroke="#d3e0e6" fill="none"/>
-<path d="M24 43.2H386" stroke="#8e9faa" stroke-dasharray="4 4"/>
+<path d="M24 43.2H386" stroke="#6b7f8c" stroke-dasharray="4 4"/>
 <polyline id="profile" fill="none" stroke="#07866f" stroke-width="2.6" stroke-linejoin="round"/>
 <line id="cursor" y1="4" y2="96" stroke="#102c40" stroke-width="1.2"/><circle id="point" r="4" fill="#102c40"/>
 </svg></div>
@@ -70,7 +70,7 @@ footer{margin-top:15px;font-size:13px}button:focus-visible,input:focus-visible,s
 <div class="buttons"><button id="play" type="button">Play</button>
 <input id="seek" aria-label="Frame" type="range" min="0" value="0" step="1">
 <span id="time"></span><select id="speed" aria-label="Playback rate"><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></div>
-<div id="phases"></div></section>
+<div id="phases" role="group" aria-label="Jump to phase"></div></section>
 <footer>Simulation only. The cutaway shows measured jaw and cube motion. The dashed line marks minimum lift during transfer. Replay has no equipment connection.</footer>
 <noscript>Open this local file in a JavaScript-enabled browser or read telemetry.csv.</noscript></main>
 <script>
@@ -115,6 +115,7 @@ function show(i){
   attr('trace',{points:path.slice(0,i+1).join(' ')});
   attr('cursor',{x1:x(t),x2:x(t)});attr('point',{cx:x(t),cy:z(k*1000-10)});
   text('height',mm(Math.max(0,k-.01)));text('time',t.toFixed(2)+' / '+dur.toFixed(2)+' s');text('stage',phase);
+  by('seek').setAttribute('aria-valuetext',t.toFixed(2)+' of '+dur.toFixed(2)+' seconds, '+phase);
   for(let j=0;j<4;j++){
     const r=by('joints').rows[j],fmt=j<2?v=>v.toFixed(3)+' rad':mm;
     r.cells[1].textContent=fmt(rows[i][12+j]);r.cells[2].textContent=fmt(rows[i][2+j]);

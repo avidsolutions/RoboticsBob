@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'sha256-hbWqxLCvkF7BcC6lp7mn3v98gMMHztBIZRjd9p0oa1A='; script-src 'sha256-IwG7hlt2iuFZcfucOaTtUHM7Ir5JZExoSUlfvj3yCVk='">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src data:; style-src 'sha256-hbWqxLCvkF7BcC6lp7mn3v98gMMHztBIZRjd9p0oa1A='; script-src 'sha256-m+9w65jxz3/WBlyPckJdOGRGi0YvQwZJIqnGbRkAF1Q='">
 <title>Robotics evidence · Project guide</title>
 <link rel="icon" href="data:,">
 <style>
@@ -185,7 +185,7 @@ if (served) {
     button.className = 'control';
     button.dataset.copy = link.dataset.path;
     button.textContent = link.dataset.path === 'lab-path' ? 'Copy lab path' : 'Copy path';
-    button.setAttribute('aria-label', 'Copy path for ' + link.dataset.name);
+    button.setAttribute('aria-label', button.textContent + ' for ' + link.dataset.name);
     link.replaceWith(button);
   });
 }

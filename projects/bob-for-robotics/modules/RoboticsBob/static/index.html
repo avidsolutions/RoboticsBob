@@ -113,7 +113,7 @@ footer {padding:16px 0 26px; font-size:.84rem; color:var(--quiet)}
 }
 </style>
 </head>
-<body><div class="wrap" style="padding:12px 0"><b>PicoSCARA engineering preview</b> · <a href="../README.md">Start here</a> · <a href="../docs/quickstart.md">Run the arm</a> · <a href="../docs/safety.md">Review boundaries</a><br>Use this guide for the five original diagnostic workflows.</div>
+<body><nav class="wrap" aria-label="Engineering preview" style="padding:12px 0"><b>PicoSCARA engineering preview</b> · <a href="../README.md">Start here</a> · <a href="../docs/quickstart.md">Run the arm</a> · <a href="../docs/safety.md">Review boundaries</a><br>Use this guide for the five original diagnostic workflows.</nav>
 <div class="wrap">
   <header class="mast">
     <div class="brand"><b>IBM Bob</b><span>Offline guide</span></div>
@@ -125,7 +125,7 @@ footer {padding:16px 0 26px; font-size:.84rem; color:var(--quiet)}
       <a href="../ASSURANCE.md">Testing</a>
     </nav>
   </header>
-  <div class="intro">
+  <section class="intro" aria-label="Introduction">
     <div class="identity">
       <svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor"
            stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 38V16H40V38Z M24 16V9 M24 4a2.5 2.5 0 1 0 .1 0 M16 23V26 M32 23V26 M19 32H29 M3 23V31 M45 23V31"/></svg>
@@ -134,9 +134,9 @@ footer {padding:16px 0 26px; font-size:.84rem; color:var(--quiet)}
     <p>Open the project in IBM Bob and select <strong>RoboticsBob</strong>. Enter a slash command to try its
     bundled example, or run the terminal command from the project folder. Compare your result with the
     expected check, then try the hold example.</p>
-  </div>
+  </section>
   <main>
-    <aside id="start">
+    <aside id="start" aria-label="Find a workflow">
       <div class="search">
         <label for="query">Find a workflow</label>
         <input id="query" type="search" placeholder="Search by task, role or command" autocomplete="off">
